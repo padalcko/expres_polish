@@ -55,7 +55,7 @@ def strip_integration(source):
     return re.sub(re.escape(BEGIN)+r'.*?'+re.escape(END)+r'\n?', '', source, flags=re.S)
 
 def md_path(path):
-    return path.with_suffix('.md')
+    return path.with_suffix('.md') if path.name != 'index.html' else path.with_name('index.md')
 
 def integrate(source, path):
     source = strip_integration(source)
@@ -134,9 +134,9 @@ def markdown(p):
     out+='Language versions: '+', '.join(f'[{lang}]({url})' for lang,url in p['alternates'].items() if lang!='x-default')+'\n\n'
     out+='> '+p['meta'].get('description','')+'\n\n'
     out += clean(render(p['main'],p))+'\n'
-    if p['path'].name in ('blog-krainy-ta-mista-polskoiu.html','blog-strany-i-goroda-na-polskom.html','blog-falshyvi-druzi-perekladacha.html','blog-lozhnye-druzya-perevodchika.html'):
+    if p['canonical'].rstrip('/').split('/')[-1] in ('krainy-ta-mista-polskoiu','strany-i-goroda-na-polskom','falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika'):
         out+='\n'+('Автор і видавець' if p['lang']=='uk' else 'Автор и издатель')+': Expres Polish\n'
-        data_file='false-friends-data.js' if p['path'].name in ('blog-falshyvi-druzi-perekladacha.html','blog-lozhnye-druzya-perevodchika.html') else 'geography-data.js'
+        data_file='false-friends-data.js' if p['canonical'].rstrip('/').split('/')[-1] in ('falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika') else 'geography-data.js'
         raw=(ROOT/'scripts'/data_file).read_text().removeprefix('export const quizData = ').strip().removesuffix(';')
         quiz=json.loads(raw); lang=p['lang']
         out+='\n## '+quiz['title'][lang]+'\n\n'
@@ -164,7 +164,7 @@ def outputs():
     out['llms-full.txt']='# Expres Polish — full text\n\nGenerated from canonical HTML. Each section identifies its source and language.\n\n'+'\n---\n\n'.join(out[md_path(p['path']).as_posix()] for p in pages)
     out['ai-catalog.json']=json.dumps({'site':BASE,'name':'Expres Polish','languages':['uk','ru'],'source':BASE+'/sitemap.xml','pages':catalog},ensure_ascii=False,indent=2)+'\n'
     # Preserve existing resource URLs, replacing manually maintained summaries with source-derived text.
-    aliases={'exams':['ispyty.html','ru/ekzameny.html'],'b1-exam':['derzhavnyi-ispyt-b1.html','ru/gosudarstvennyj-ekzamen-b1.html'],'telc-exam':['telc-polskyi.html','ru/telc-polskij.html']}
+    aliases={'exams':['ispyty/index.html','ru/ekzameny/index.html'],'b1-exam':['derzhavnyi-ispyt-b1/index.html','ru/gosudarstvennyj-ekzamen-b1/index.html'],'telc-exam':['telc-polskyi/index.html','ru/telc-polskij/index.html']}
     for name,paths in aliases.items():out['ai/'+name+'.md']='\n---\n\n'.join(out[md_path(Path(path)).as_posix()] for path in paths)
     start,end='# BEGIN GENERATED AI HEADERS','# END GENERATED AI HEADERS'
     old=(ROOT/'_headers').read_text() if (ROOT/'_headers').exists() else ''

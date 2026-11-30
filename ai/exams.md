@@ -1,10 +1,10 @@
 # Іспити з польської мови — підготовка у Вроцлаві та онлайн
 
-Джерело HTML: https://expres-polish.pl/ispyty.html
+Джерело HTML: https://expres-polish.pl/ispyty/
 
 Language: uk
 
-Language versions: [uk](https://expres-polish.pl/ispyty.html), [ru](https://expres-polish.pl/ru/ekzameny.html)
+Language versions: [uk](https://expres-polish.pl/ispyty/), [ru](https://expres-polish.pl/ru/ekzameny/)
 
 > Підготовка до іспитів з польської мови у Вроцлаві та онлайн. Порівняйте державний B1 і TELC та оберіть формат підготовки з Expres Polish.
 
@@ -12,7 +12,7 @@ Expres Polish · Wrocław · Online
 
 Expres Polish готує до державного іспиту B1 та TELC з польської мови. На заняттях у Вроцлаві й онлайн працюємо з мовними навичками та завданнями обраного іспиту. Почніть із мети: який документ, для кого і до якого терміну вам потрібен?
 
-[Записатися на консультацію](https://expres-polish.pl/ispyty.html#cta)[Оберіть напрямок підготовки](https://expres-polish.pl/ispyty.html#directions)
+[Записатися на консультацію](https://expres-polish.pl/ispyty/#cta)[Оберіть напрямок підготовки](https://expres-polish.pl/ispyty/#directions)
 
 ## Навіщо підтверджувати знання польської?
 
@@ -24,13 +24,13 @@ Expres Polish готує до державного іспиту B1 та TELC з 
 
 Підготовка до державного іспиту B1: практичні завдання, тренування письма й говоріння та підтримка викладачів.
 
-Дізнатися про іспит B1](https://expres-polish.pl/derzhavnyi-ispyt-b1.html)
+Дізнатися про іспит B1](https://expres-polish.pl/derzhavnyi-ispyt-b1/)
 
 [### Іспит TELC з польської мови
 
 Підготовка до TELC: знайомство з форматом тестування, практичні завдання та розвиток мовних навичок.
 
-Дізнатися про TELC](https://expres-polish.pl/telc-polskyi.html)
+Дізнатися про TELC](https://expres-polish.pl/telc-polskyi/)
 
 ## Як вибрати іспит і почати підготовку?
 
@@ -58,11 +58,11 @@ Expres Polish готує до державного іспиту B1 та TELC з 
 
 # Экзамены по польскому языку — подготовка во Вроцлаве и онлайн
 
-Источник HTML: https://expres-polish.pl/ru/ekzameny.html
+Источник HTML: https://expres-polish.pl/ru/ekzameny/
 
 Language: ru
 
-Language versions: [uk](https://expres-polish.pl/ispyty.html), [ru](https://expres-polish.pl/ru/ekzameny.html)
+Language versions: [uk](https://expres-polish.pl/ispyty/), [ru](https://expres-polish.pl/ru/ekzameny/)
 
 > Подготовка к экзаменам по польскому языку во Вроцлаве и онлайн. Сравните государственный B1 и TELC и выберите подготовку с Expres Polish.
 
@@ -70,7 +70,7 @@ Expres Polish · Wrocław · Online
 
 Expres Polish готовит к государственному экзамену B1 и TELC по польскому языку. На занятиях во Вроцлаве и онлайн работаем с языковыми навыками и заданиями выбранного экзамена. Начните с цели: какой документ, для кого и к какому сроку вам нужен?
 
-[Записаться на консультацию](https://expres-polish.pl/ru/ekzameny.html#cta)[Выберите направление подготовки](https://expres-polish.pl/ru/ekzameny.html#directions)
+[Записаться на консультацию](https://expres-polish.pl/ru/ekzameny/#cta)[Выберите направление подготовки](https://expres-polish.pl/ru/ekzameny/#directions)
 
 ## Зачем подтверждать знание польского?
 
@@ -82,13 +82,13 @@ Expres Polish готовит к государственному экзамен�
 
 Подготовка к государственному экзамену B1: практические задания, тренировка письма и говорения и поддержка преподавателей.
 
-Узнать об экзамене B1](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1.html)
+Узнать об экзамене B1](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/)
 
 [### Экзамен TELC по польскому языку
 
 Подготовка к TELC: знакомство с форматом тестирования, практические задания и развитие языковых навыков.
 
-Узнать о TELC](https://expres-polish.pl/ru/telc-polskij.html)
+Узнать о TELC](https://expres-polish.pl/ru/telc-polskij/)
 
 ## Как выбрать экзамен и начать подготовку?
 

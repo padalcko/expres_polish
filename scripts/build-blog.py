@@ -7,6 +7,7 @@ from html import escape
 import json,re,sys
 sys.dont_write_bytecode=True
 from ai_resources import integrate, strip_integration
+from url_routes import clean_path, html_path, redirects
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://expres-polish.pl'
 ARTICLES=[
@@ -29,6 +30,12 @@ ARTICLES=[
 LOCALES={
  'uk':{'source':'ispyty.html','index':'blog.html','title':'Блог школи польської мови','description':'Корисні матеріали про вивчення польської мови, підготовку до іспитів B1 і TELC, сертифікацію та практичне використання польської мови.','home':'Головна','root':'/','crumb':'Навігаційний шлях','read':'Читати статтю','back':'Повернутися до блогу','skip':'Перейти до змісту'},
  'ru':{'source':'ru/ekzameny.html','index':'ru/blog.html','title':'Блог школы польского языка','description':'Полезные материалы об изучении польского языка, подготовке к экзаменам B1 и TELC, сертификации и практическом использовании польского языка.','home':'Главная','root':'/ru/','crumb':'Навигационный путь','read':'Читать статью','back':'Вернуться в блог','skip':'Перейти к содержанию'}}
+for article in ARTICLES:
+ for language in ('uk', 'ru'):
+  article[language]['path'] = clean_path(article[language]['path']).lstrip('/')
+for locale in LOCALES.values():
+ locale['source'] = html_path(clean_path(locale['source']))
+ locale['index'] = clean_path(locale['index']).lstrip('/')
 def ld(data):return '<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org',**data},ensure_ascii=False,indent=2)+'</script>'
 BLOG_MOTIVATION={
  'uk': ('Ви вже почали вивчати польську мову!',
@@ -123,8 +130,8 @@ def render(lang, item=None):
 def outputs():
  out={}
  for lang,cfg in LOCALES.items():
-  out[cfg['index']]=render(lang)
-  for a in ARTICLES:out[a[lang]['path']]=render(lang,a)
+  out[html_path('/'+cfg['index'])]=render(lang)
+  for a in ARTICLES:out[html_path('/'+a[lang]['path'])]=render(lang,a)
  sitemap=(ROOT/'sitemap.xml').read_text()
  sitemap=re.sub(r'\s*<!-- BLOG START -->.*?<!-- BLOG END -->','',sitemap,flags=re.S)
  block='\n  <!-- BLOG START -->\n'
@@ -138,23 +145,7 @@ def outputs():
  out['sitemap.xml']=sitemap.replace('</urlset>',block+'</urlset>')
  # Stable output on repeated builds.
  out['sitemap.xml']=re.sub(r'\n+  <!-- BLOG START -->','\n  <!-- BLOG START -->',out['sitemap.xml'])
- # Keep clean aliases for every generated blog page aligned with its canonical.
- redirects=(ROOT/'_redirects').read_text()
- rules={line.split()[0]:line.split()[1:] for line in redirects.splitlines() if line.strip() and not line.lstrip().startswith('#')}
- for name in out:
-  if not name.endswith('.html'):continue
-  alias='/'+name.removesuffix('.html');target='/'+name
-  if alias in rules:
-   if rules[alias]!=[target,'301!']:raise ValueError(f'Conflicting redirect for {alias}')
-  else:redirects=redirects.rstrip()+'\n'+f'{alias} {target} 301!\n'
- for article in ARTICLES:
-  for lang in LOCALES:
-   for alias in article[lang].get('aliases', []):
-    target='/'+article[lang]['path']
-    if alias in rules:
-     if rules[alias]!=[target,'301!']:raise ValueError(f'Conflicting redirect for {alias}')
-    else:redirects=redirects.rstrip()+'\n'+f'{alias} {target} 301!\n'
- out['_redirects']=redirects
+ out['_redirects']=redirects(out['sitemap.xml'])
  return out
 if __name__=='__main__':
  stale=[]
@@ -162,6 +153,6 @@ if __name__=='__main__':
   p=ROOT/name
   if '--check' in sys.argv:
    if not p.exists() or p.read_text()!=html:stale.append(name)
-  else:p.write_text(html)
+  else:p.parent.mkdir(parents=True,exist_ok=True);p.write_text(html)
  if stale:raise SystemExit('Stale: '+', '.join(stale))
  print('Blog: '+('fresh' if '--check' in sys.argv else 'generated')+f' ({len(LOCALES)*(1+len(ARTICLES))} pages + sitemap)')

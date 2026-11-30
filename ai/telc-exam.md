@@ -1,10 +1,10 @@
 # Іспит TELC з польської мови B1·B2
 
-Джерело HTML: https://expres-polish.pl/telc-polskyi.html
+Джерело HTML: https://expres-polish.pl/telc-polskyi/
 
 Language: uk
 
-Language versions: [uk](https://expres-polish.pl/telc-polskyi.html), [ru](https://expres-polish.pl/ru/telc-polskij.html)
+Language versions: [uk](https://expres-polish.pl/telc-polskyi/), [ru](https://expres-polish.pl/ru/telc-polskij/)
 
 > Іспит TELC з польської B1·B2: структура, оцінювання, реєстрація та відмінності від державного B1. Підготовка в Expres Polish у Вроцлаві та онлайн.
 
@@ -12,7 +12,7 @@ Language versions: [uk](https://expres-polish.pl/telc-polskyi.html), [ru](https:
 
 Готуйтеся до TELC B1·B2 з Expres Polish: розбирайте формат завдань, практикуйте письмо й говоріння та розвивайте розуміння польської. Нижче — перевірена структура польського іспиту й пояснення, як обрати підготовку відповідно до вашої мети.
 
-[Підготуватися до TELC](https://expres-polish.pl/telc-polskyi.html#cta) [Як проходить іспит](https://expres-polish.pl/telc-polskyi.html#exam-structure)
+[Підготуватися до TELC](https://expres-polish.pl/telc-polskyi/#cta) [Як проходить іспит](https://expres-polish.pl/telc-polskyi/#exam-structure)
 
 Підготовка до TELC онлайн та у Вроцлаві.
 
@@ -144,7 +144,7 @@ TELC — система мовних іспитів The European Language Certif
 
 Онлайн можна тренувати ті самі навички: слухати польську, читати тексти, виконувати письмові завдання та практикувати усні відповіді. Цей формат підходить, якщо ви живете поза Вроцлавом або хочете навчатися без поїздок до школи.
 
-[Підготуватися до TELC](https://expres-polish.pl/telc-polskyi.html#cta)
+[Підготуватися до TELC](https://expres-polish.pl/telc-polskyi/#cta)
 
 ## Як зареєструватися на TELC?
 
@@ -271,7 +271,7 @@ TELC чи державний B1 — що обрати?
 
 Державна система сертифікації польської мови. На сторінці B1 описано підготовку до конкретного рівня: аудіювання, читання, граматика, письмо та говоріння. Якщо вам потрібен саме державний сертифікат, готуйтеся до цього формату.
 
-[Дізнатися про іспит B1](https://expres-polish.pl/derzhavnyi-ispyt-b1.html)
+[Дізнатися про іспит B1](https://expres-polish.pl/derzhavnyi-ispyt-b1/)
 
 ### Іспит TELC з польської мови
 
@@ -281,11 +281,11 @@ TELC чи державний B1 — що обрати?
 
 # Экзамен TELC по польскому языку B1·B2
 
-Источник HTML: https://expres-polish.pl/ru/telc-polskij.html
+Источник HTML: https://expres-polish.pl/ru/telc-polskij/
 
 Language: ru
 
-Language versions: [uk](https://expres-polish.pl/telc-polskyi.html), [ru](https://expres-polish.pl/ru/telc-polskij.html)
+Language versions: [uk](https://expres-polish.pl/telc-polskyi/), [ru](https://expres-polish.pl/ru/telc-polskij/)
 
 > Экзамен TELC по польскому B1·B2: структура, оценивание, регистрация и отличия от государственного B1. Подготовка в Expres Polish во Вроцлаве и онлайн.
 
@@ -293,7 +293,7 @@ Language versions: [uk](https://expres-polish.pl/telc-polskyi.html), [ru](https:
 
 Готовьтесь к TELC B1·B2 с Expres Polish: разбирайте формат заданий, практикуйте письмо и говорение и развивайте понимание польского. Ниже — проверенная структура польского экзамена и объяснение, как выбрать подготовку в соответствии с вашей целью.
 
-[Подготовиться к TELC](https://expres-polish.pl/ru/telc-polskij.html#cta) [Как проходит экзамен](https://expres-polish.pl/ru/telc-polskij.html#exam-structure)
+[Подготовиться к TELC](https://expres-polish.pl/ru/telc-polskij/#cta) [Как проходит экзамен](https://expres-polish.pl/ru/telc-polskij/#exam-structure)
 
 Подготовка к TELC онлайн и во Вроцлаве.
 
@@ -425,7 +425,7 @@ TELC — система языковых экзаменов The European Languag
 
 Онлайн можно тренировать те же навыки: слушать польскую речь, читать тексты, выполнять письменные задания и практиковать устные ответы. Этот формат подходит, если вы живёте за пределами Вроцлава или хотите учиться без поездок в школу.
 
-[Подготовиться к TELC](https://expres-polish.pl/ru/telc-polskij.html#cta)
+[Подготовиться к TELC](https://expres-polish.pl/ru/telc-polskij/#cta)
 
 ## Как зарегистрироваться на TELC?
 
@@ -552,7 +552,7 @@ TELC или государственный B1 — что выбрать?
 
 Государственная система сертификации польского языка. На странице B1 описана подготовка к конкретному уровню: аудирование, чтение, грамматика, письмо и говорение. Если вам нужен именно государственный сертификат, готовьтесь к этому формату.
 
-[Узнать об экзамене B1](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1.html)
+[Узнать об экзамене B1](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/)
 
 ### Экзамен TELC по польскому языку
 

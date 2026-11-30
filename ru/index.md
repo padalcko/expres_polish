@@ -34,7 +34,7 @@ Expres Polish помогает уверенно заговорить по-пол
 
 Готовим к структуре государственного сертификационного экзамена и отрабатываем чтение, аудирование, письмо, грамматику и устную речь.
 
-[Подробнее об экзамене B1](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1.html)
+[Подробнее об экзамене B1](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/)
 
 ### Виртуальный класс
 
@@ -152,7 +152,7 @@ Expres Polish помогает уверенно заговорить по-пол
 
 Готовиться к B1 можно офлайн во Вроцлаве или дистанционно онлайн.
 
-[Всё о государственном экзамене B1](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1.html)
+[Всё о государственном экзамене B1](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/)
 
 ## Отзывы студентов
 

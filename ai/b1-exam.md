@@ -1,10 +1,10 @@
 # Державний іспит з польської мови B1 у Польщі
 
-Джерело HTML: https://expres-polish.pl/derzhavnyi-ispyt-b1.html
+Джерело HTML: https://expres-polish.pl/derzhavnyi-ispyt-b1/
 
 Language: uk
 
-Language versions: [uk](https://expres-polish.pl/derzhavnyi-ispyt-b1.html), [ru](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1.html)
+Language versions: [uk](https://expres-polish.pl/derzhavnyi-ispyt-b1/), [ru](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/)
 
 > Державний іспит з польської мови B1 у Польщі: структура, вимоги, реєстрація та підготовка. Курси підготовки до B1 у Вроцлаві та онлайн в Expres Polish.
 
@@ -12,7 +12,7 @@ Language versions: [uk](https://expres-polish.pl/derzhavnyi-ispyt-b1.html), [ru]
 
 Готуєтесь до державного сертифікаційного іспиту з польської мови? Розповідаємо, як проходить іспит B1, з яких частин він складається, як зареєструватися та як системно підготуватися до складання.
 
-[Підготуватися до іспиту B1](https://expres-polish.pl/derzhavnyi-ispyt-b1.html#cta) [Як проходить іспит](https://expres-polish.pl/derzhavnyi-ispyt-b1.html#exam-structure)
+[Підготуватися до іспиту B1](https://expres-polish.pl/derzhavnyi-ispyt-b1/#cta) [Як проходить іспит](https://expres-polish.pl/derzhavnyi-ispyt-b1/#exam-structure)
 
 Підготовка до B1 онлайн та офлайн у Вроцлаві.
 
@@ -217,17 +217,17 @@ Psie Budy 18/19
 
 Порівняйте формати та перевірте, який сертифікат потрібен для вашої мети.
 
-[Дізнатися про TELC](https://expres-polish.pl/telc-polskyi.html)
+[Дізнатися про TELC](https://expres-polish.pl/telc-polskyi/)
 
 ---
 
 # Государственный экзамен по польскому языку B1 в Польше
 
-Источник HTML: https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1.html
+Источник HTML: https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/
 
 Language: ru
 
-Language versions: [uk](https://expres-polish.pl/derzhavnyi-ispyt-b1.html), [ru](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1.html)
+Language versions: [uk](https://expres-polish.pl/derzhavnyi-ispyt-b1/), [ru](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/)
 
 > Государственный экзамен по польскому языку B1 в Польше: структура, требования, регистрация и подготовка. Подготовка к B1 во Вроцлаве и онлайн в Expres Polish.
 
@@ -235,7 +235,7 @@ Language versions: [uk](https://expres-polish.pl/derzhavnyi-ispyt-b1.html), [ru]
 
 Готовитесь к государственному сертификационному экзамену по польскому языку? Рассказываем, как проходит экзамен B1, из каких частей он состоит, как зарегистрироваться и как системно подготовиться к сдаче.
 
-[Подготовиться к экзамену B1](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1.html#cta) [Как проходит экзамен](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1.html#exam-structure)
+[Подготовиться к экзамену B1](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/#cta) [Как проходит экзамен](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/#exam-structure)
 
 Подготовка к B1 онлайн и офлайн во Вроцлаве.
 
@@ -440,4 +440,4 @@ Psie Budy 18/19
 
 Сравните форматы и проверьте, какой сертификат нужен для вашей цели.
 
-[Узнать о TELC](https://expres-polish.pl/ru/telc-polskij.html)
+[Узнать о TELC](https://expres-polish.pl/ru/telc-polskij/)
