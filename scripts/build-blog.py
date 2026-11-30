@@ -91,7 +91,7 @@ def render(lang, item=None):
   schema.update(author=org,publisher=org,educationalLevel='A1–B1')
  if item and item['id']=='telc-retelling':
   org={'@type':'Organization','name':'Expres Polish','url':BASE+'/'}
-  schema.update(author=org,publisher=org)
+  schema['publisher']=org
   if lang=='uk':
    schema['audio']={'@type':'AudioObject','name':'Чому ми розуміємо польську мову, але не говоримо?','description':'Додатковий аудіоматеріал про труднощі переходу від розуміння іноземної мови до активного мовлення.','contentUrl':BASE+'/audio/chomu-my-rozumiyemo-movu-ale-movchymo.m4a','encodingFormat':'audio/mp4','inLanguage':'uk'}
  if item and item.get('modified'):

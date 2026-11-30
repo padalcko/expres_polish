@@ -48,7 +48,8 @@ for name,expected in blog.outputs().items():
   permitted_author=any(s in name for s in ('krainy-ta-mista-polskoiu','strany-i-goroda-na-polskom','falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika','rizdvo-novyi-rik-u-polshchi','rozhdestvo-novyy-god-v-polshe'))
   permitted_image=any(s in name for s in ('krainy-ta-mista-polskoiu','strany-i-goroda-na-polskom','falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika'))
   forbidden=['aggregateRating']+([] if permitted_author else ['author'])+([] if permitted_image else ['image'])
-  check(not any(k in d for k in forbidden),name+': invented schema fields')
+  invented=[k for k in forbidden if k in d]
+  check(not invented,name+': invented schema fields: '+', '.join(invented))
   if 'datePublished' in d:
    check(any(a.get('published')==d['datePublished'] and html_path('/'+a[lang]['path'])==name for a in blog.ARTICLES),name+': unapproved publication date')
  if 'filmy' in name:
