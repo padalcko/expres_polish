@@ -180,6 +180,8 @@ Expres Polish предлагает подготовку. Заявка на за�
 
 Тренируйте задания по времени. Расписание дня и допуск к сессии подтверждает центр.
 
+[Практикум B1–B2: пересказ текстов на польском](https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/)
+
 ### Официальные материалы и правила
 
 [telc Język polski B1·B2 Szkoła](https://www.telc.net/en/language-examinations/certificate-exams/polish/telc-polish-b1b2-school/) · [Пробный тест (ZIP)](https://www.telc.net/fileadmin/user_upload/mock_exams/Polnisch/Polnisch_B1_B2_Schule.zip) · [TELC — правила экзаменов](https://www.telc.net/en/terms-conditions-and-examination-regulations/)

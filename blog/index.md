@@ -24,6 +24,12 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## [Як навчитися переказувати тексти польською мовою та підготуватися до усної частини TELC B1–B2](https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/)
+
+Навчіться переказувати польські тексти, формулювати власну думку та впевнено відповідати на запитання. Практична методика підготовки до TELC.
+
+[Читати статтю](https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/)
+
 ## [Різдво та Новий рік у Польщі: традиції та привітання](https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/)
 
 Дізнайтеся, як поляки святкують Різдво та Новий рік, як привітати друзів і колег польською та що говорити за святковим столом.

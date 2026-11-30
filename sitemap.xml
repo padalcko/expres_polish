@@ -286,6 +286,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/" />
   </url>
   <url>
+    <loc>https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/" />
+  </url>
+  <url>
     <loc>https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/" />

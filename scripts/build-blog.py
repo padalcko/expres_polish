@@ -11,6 +11,9 @@ from url_routes import clean_path, html_path, redirects
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://expres-polish.pl'
 ARTICLES=[
+ {'id': 'telc-retelling', 'published': '2026-11-30', 'badge': 'Практикум B1–B2',
+  'uk': {'path': 'blog-pidgotovka-do-telc-perekaz-tekstiv.html', 'title': 'Як навчитися переказувати тексти польською мовою та підготуватися до усної частини TELC B1–B2', 'seo': 'Підготовка до TELC B1–B2: переказ текстів польською', 'description': 'Як навчитися переказувати тексти польською мовою та підготуватися до TELC B1–B2. Методика навчання, приклади відповідей, корисні фрази та практичні вправи.', 'card': 'Навчіться переказувати польські тексти, формулювати власну думку та впевнено відповідати на запитання. Практична методика підготовки до TELC.', 'category': 'Підготовка до іспитів'},
+  'ru': {'path': 'ru/blog-podgotovka-k-telc-pereskaz-tekstov.html', 'title': 'Как научиться пересказывать тексты на польском языке и подготовиться к устной части TELC B1–B2', 'seo': 'Подготовка к TELC B1–B2: пересказ текстов на польском', 'description': 'Как научиться пересказывать тексты на польском языке и подготовиться к TELC B1–B2. Методика обучения, примеры ответов, полезные фразы и практические упражнения.', 'card': 'Научитесь пересказывать польские тексты, формулировать собственное мнение и уверенно отвечать на вопросы. Практическая методика подготовки к TELC.', 'category': 'Подготовка к экзаменам'}},
  {'id': 'christmas-new-year', 'published': '2026-11-30', 'badges': {'uk': 'Свята', 'ru': 'Праздники'},
   'uk': {'path': 'blog-rizdvo-novyi-rik-u-polshchi.html', 'title': 'Різдво та Новий рік у Польщі: привітання, традиції та корисні фрази', 'card_title': 'Різдво та Новий рік у Польщі: традиції та привітання', 'seo': 'Різдво та Новий рік у Польщі: привітання польською', 'description': 'Як святкують Різдво та Новий рік у Польщі? Польські традиції, різдвяні страви, привітання та корисні фрази з українським перекладом.', 'card': 'Дізнайтеся, як поляки святкують Різдво та Новий рік, як привітати друзів і колег польською та що говорити за святковим столом.', 'category': 'Польська мова та культура'},
   'ru': {'path': 'ru/blog-rozhdestvo-novyy-god-v-polshe.html', 'title': 'Рождество и Новый год в Польше: поздравления, традиции и полезные фразы', 'card_title': 'Рождество и Новый год в Польше: традиции и поздравления', 'seo': 'Рождество и Новый год в Польше: поздравления на польском', 'description': 'Как празднуют Рождество и Новый год в Польше? Польские традиции, праздничные блюда, поздравления и полезные фразы с русским переводом.', 'card': 'Узнайте, как поляки празднуют Рождество и Новый год, как поздравить друзей и коллег на польском и что говорить за праздничным столом.', 'category': 'Польский язык и культура'}},
@@ -86,6 +89,11 @@ def render(lang, item=None):
  if item and item['id']=='christmas-new-year':
   org={'@type':'Organization','name':'Expres Polish','url':BASE+'/'}
   schema.update(author=org,publisher=org,educationalLevel='A1–B1')
+ if item and item['id']=='telc-retelling':
+  org={'@type':'Organization','name':'Expres Polish','url':BASE+'/'}
+  schema.update(author=org,publisher=org)
+  if lang=='uk':
+   schema['audio']={'@type':'AudioObject','name':'Чому ми розуміємо польську мову, але не говоримо?','description':'Додатковий аудіоматеріал про труднощі переходу від розуміння іноземної мови до активного мовлення.','contentUrl':BASE+'/audio/chomu-my-rozumiyemo-movu-ale-movchymo.m4a','encodingFormat':'audio/mp4','inLanguage':'uk'}
  if item and item.get('modified'):
   schema['dateModified']=item['modified']
   for k,v in {'card':'summary','title':data['seo'],'description':desc}.items():head+=f'<meta name="twitter:{k}" content="{escape(v,quote=True)}">\n'
@@ -101,6 +109,8 @@ def render(lang, item=None):
  if item and item.get("interactive"):
   widget=item.get('widget','introduction')
   head+=f'<link rel="stylesheet" href="/styles/learning-widgets.css">\n<script type="module" src="/scripts/{widget}.js"></script>\n'
+ if item and item['id']=='telc-retelling':
+  head+='<script type="module" src="/scripts/telc-checklist.js"></script>\n'
  head+=ld(schema)
  chrome=source.split('<body',1)[1].split('>',1)[1].split('<main>',1)[0]
  gtm_match=re.match(r'\s*(<!-- Google Tag Manager \(noscript\) -->.*?<!-- End Google Tag Manager \(noscript\) -->)\s*',chrome,re.S)

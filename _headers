@@ -40,6 +40,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
+/blog/pidgotovka-do-telc-perekaz-tekstiv/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /blog/pidhotovka-do-b1/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -172,6 +177,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/ru/blog/podgotovka-k-b1/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/blog/podgotovka-k-telc-pereskaz-tekstov/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
 /ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/index.md
   Content-Type: text/markdown; charset=utf-8

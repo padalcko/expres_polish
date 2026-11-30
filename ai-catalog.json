@@ -31,7 +31,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "97aed7f337d7386324bdabd7b552803e1bef84bd6e0a108a7545b53e699d8f70"
+      "content_sha256": "df9801bb760f3adc50ee603f4d3db48b37a45ec4510c052b7736a50db006c8c3"
     },
     {
       "url": "https://expres-polish.pl/blog/b1-chy-telc-2026/",
@@ -71,6 +71,19 @@
         "x-default": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/"
       },
       "content_sha256": "d8cf9cae8f067cc971af0c196034d569ccb1195ff62dbafa775c7e0f412e5756"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/",
+      "markdown": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/index.md",
+      "language": "uk",
+      "title": "Як навчитися переказувати тексти польською мовою та підготуватися до усної частини TELC B1–B2",
+      "description": "Як навчитися переказувати тексти польською мовою та підготуватися до TELC B1–B2. Методика навчання, приклади відповідей, корисні фрази та практичні вправи.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/",
+        "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/",
+        "x-default": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/"
+      },
+      "content_sha256": "ac23b7b9b65cc619e5bdfbfd1cb14cb6b128f838d3155855c9a298509a9472bc"
     },
     {
       "url": "https://expres-polish.pl/blog/pidhotovka-do-b1/",
@@ -291,7 +304,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "dc078caeb118b2b768f0c39c1e2d6873463faa7db313ea5025370341357ebfc7"
+      "content_sha256": "3ff7f1a8c114c5e951f2af427ef92c10b7f844eceae40ad7ec598528b1bc5b9a"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/",
@@ -396,6 +409,19 @@
         "x-default": "https://expres-polish.pl/blog/pidhotovka-do-b1/"
       },
       "content_sha256": "020cf220f7922b3f88e9e18868f35c4f94673b551683504653b80ba1cb5a1f59"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/",
+      "markdown": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/index.md",
+      "language": "ru",
+      "title": "Как научиться пересказывать тексты на польском языке и подготовиться к устной части TELC B1–B2",
+      "description": "Как научиться пересказывать тексты на польском языке и подготовиться к TELC B1–B2. Методика обучения, примеры ответов, полезные фразы и практические упражнения.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/",
+        "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/",
+        "x-default": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/"
+      },
+      "content_sha256": "3240b52c1ce3f41740360134c5398311e5145f4634a67f7f5d84baa73bb59370"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/",
@@ -538,7 +564,7 @@
         "ru": "https://expres-polish.pl/ru/telc-polskij/",
         "x-default": "https://expres-polish.pl/telc-polskyi/"
       },
-      "content_sha256": "025c00c3b05fdfbe6c92ff87abf36c90f55d0ef57e9bbaa50028a8a79a6d9b02"
+      "content_sha256": "b06b56ca0eb3d1d58cd49f173bd91557a4bc8d9d37b516824fcd5723ce01dd33"
     },
     {
       "url": "https://expres-polish.pl/telc-polskyi/",
@@ -551,7 +577,7 @@
         "ru": "https://expres-polish.pl/ru/telc-polskij/",
         "x-default": "https://expres-polish.pl/telc-polskyi/"
       },
-      "content_sha256": "54f1108fdd01cc5fad081426d7f172643f532638e51e78c251d0ba877e1a9935"
+      "content_sha256": "15f316ef767f76ca78be096970500be48921f7c4f8e82c8b41134ff1e4b54e9b"
     }
   ]
 }
