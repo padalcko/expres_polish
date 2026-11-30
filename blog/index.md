@@ -24,6 +24,12 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## [Різдво та Новий рік у Польщі: традиції та привітання](https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/)
+
+Дізнайтеся, як поляки святкують Різдво та Новий рік, як привітати друзів і колег польською та що говорити за святковим столом.
+
+[Читати статтю](https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/)
+
 ## [Польський молодіжний сленг: 20 слів покоління Z](https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/)
 
 Що означають essa, rel, sigma та bambik? Знайомимося з польським молодіжним сленгом і живою мовою покоління Z.

@@ -65,6 +65,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
+/blog/rizdvo-novyi-rik-u-polshchi/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /blog/yak-rozpovisty-pro-sebe-polskoyu/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -187,6 +192,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/blog/rozhdestvo-novyy-god-v-polshe/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
 /ru/blog/strany-i-goroda-na-polskom/index.md
   Content-Type: text/markdown; charset=utf-8

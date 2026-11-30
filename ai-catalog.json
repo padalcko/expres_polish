@@ -31,7 +31,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "f3cbca3685c57070571a8ccf1f0d3e105d73849b8a9e1ed6a331361991b9427c"
+      "content_sha256": "97aed7f337d7386324bdabd7b552803e1bef84bd6e0a108a7545b53e699d8f70"
     },
     {
       "url": "https://expres-polish.pl/blog/b1-chy-telc-2026/",
@@ -136,6 +136,19 @@
         "x-default": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/"
       },
       "content_sha256": "594a7592d09091a59cb278b7c9a1d2aff088adbc757ed4d6ca8fc320487205f3"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/",
+      "markdown": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/index.md",
+      "language": "uk",
+      "title": "Різдво та Новий рік у Польщі: привітання, традиції та корисні фрази",
+      "description": "Як святкують Різдво та Новий рік у Польщі? Польські традиції, різдвяні страви, привітання та корисні фрази з українським перекладом.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/",
+        "ru": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
+        "x-default": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/"
+      },
+      "content_sha256": "4794a5bef49c592763924ac799d83588cb613e008eb7964e4dea673f68d500ec"
     },
     {
       "url": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/",
@@ -278,7 +291,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "2ff6b3671c5f955d5beca9a653b28e0c78be9308e650d39356bdedc0d340101c"
+      "content_sha256": "dc078caeb118b2b768f0c39c1e2d6873463faa7db313ea5025370341357ebfc7"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/",
@@ -435,6 +448,19 @@
         "x-default": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/"
       },
       "content_sha256": "a04d14edc90cebacd6fe04be75e5deaa66f32d36bbad3211abdc1d83d42291ae"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
+      "markdown": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/index.md",
+      "language": "ru",
+      "title": "Рождество и Новый год в Польше: поздравления, традиции и полезные фразы",
+      "description": "Как празднуют Рождество и Новый год в Польше? Польские традиции, праздничные блюда, поздравления и полезные фразы с русским переводом.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/",
+        "ru": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
+        "x-default": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/"
+      },
+      "content_sha256": "6e6364988f591f4a0cd1c575baeb6d57dca9250610f725d02c8cb6d1fa7d1357"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
