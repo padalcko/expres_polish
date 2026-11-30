@@ -23,6 +23,8 @@ assert actual_rules == expected_rules, 'Redirect table differs from canonical si
 rules = dict(line.split()[:2] for line in actual_rules.splitlines() if line and not line.startswith('#'))
 assert len(rules) == len(set(rules))
 assert all(target not in rules for target in rules.values()), 'Redirect chain or cycle'
+assert all(source.rstrip('/') != target.rstrip('/') for source, target in rules.items()), 'Netlify slash-normalized redirect loop'
+assert not any(source.endswith('/index.html') for source in rules if source not in ('/index.html', '/ru/index.html')), 'Directory index redirect loop'
 assert all(line.endswith(' 301!') for line in actual_rules.splitlines() if line and not line.startswith('#'))
 assert not any(source in ('/*', '/ru/*') for source in rules), '404 fallback redirect'
 

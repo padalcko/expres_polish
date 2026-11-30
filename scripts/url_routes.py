@@ -38,10 +38,12 @@ def redirects(sitemap):
         old = legacy_path(url)
         rules[old] = url
         rules[old.removesuffix('.html') + '.md'] = url + 'index.md'
-        rules[old.removesuffix('.html')] = url
-        rules[url.rstrip('/')] = url
-        # Netlify resolves directory URLs through index.html; a forced redirect
-        # on that file also matches the directory URL and redirects it to itself.
+        old_stem = old.removesuffix('.html')
+        if old_stem != url.rstrip('/'):
+            rules[old_stem] = url
+        # Netlify matches /path and /path/ as the same source. Pretty URLs
+        # canonicalize the slash; a forced rule between them loops forever.
+        # Directory index.html redirects also match the canonical directory.
     return '# Permanent, direct redirects to canonical directory URLs. Netlify preserves query strings.\n' + ''.join(
         f'{source} {target} 301!\n' for source, target in sorted(rules.items()) if source != target
     )
