@@ -125,7 +125,7 @@ def render(lang, item=None):
   for a in ARTICLES:
    d=a[lang]; card_title=d.get('card_title',d['title']);badge="Тест 🔥" if a.get("interactive") else a.get("badges", {}).get(lang, a.get("badge", "Важливо" if lang=="uk" else "Важно"));cards+=f'<article class="card blog-card"><div class="blog-card-top"><p class="blog-category">{d["category"]}</p><span class="blog-badge">{badge}</span></div><h2><a href="/{d["path"]}">{escape(card_title)}</a></h2><p class="blog-card-description">{d["card"]}</p><a class="blog-read" href="/{d["path"]}" aria-label="{escape(cfg["read"]+": "+card_title,quote=True)}">{cfg["read"]}</a></article>\n'
   main=f'<div class="container">{breadcrumb}<header class="blog-intro"><h1>{title}</h1><p>{desc}</p></header>{blog_motivation(lang)}<div class="cards blog-grid">{cards}</div></div>'
- return integrate('<!doctype html>\n<html lang="'+lang+'">\n<head>'+head+'</head>\n<body id="top" class="has-social-menu blog-page">\n'+gtm_noscript+'\n<a class="blog-skip" href="#blog-main">'+cfg['skip']+'</a>'+chrome+'<main id="blog-main" class="blog-main">'+main+'</main>'+tail, path)
+ return integrate('<!doctype html>\n<html lang="'+lang+'">\n<head>'+head+'</head>\n<body id="top" class="has-social-menu blog-page">\n'+gtm_noscript+'\n<a class="blog-skip" href="#blog-main">'+cfg['skip']+'</a>'+chrome+'<main id="blog-main" class="blog-main">'+main+'</main>'+tail, html_path('/'+path))
 
 def outputs():
  out={}

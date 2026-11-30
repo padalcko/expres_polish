@@ -45,7 +45,7 @@ for name,expected in blog.outputs().items():
  check('<img' not in main and '<svg' not in main,name+': decorative main image')
  for raw in re.findall(r'<script type="application/ld\+json">(.*?)</script>',s,re.S):
   d=json.loads(raw);check(d['@type'] in ['Blog','BlogPosting','BreadcrumbList'],name+': schema type')
-   check(not any(k in d for k in (['aggregateRating'] if any(s in name for s in ('krainy-ta-mista-polskoiu','strany-i-goroda-na-polskom','falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika')) else ['image','author','aggregateRating'])),name+': invented schema fields')
+  check(not any(k in d for k in (['aggregateRating'] if any(s in name for s in ('krainy-ta-mista-polskoiu','strany-i-goroda-na-polskom','falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika')) else ['image','author','aggregateRating'])),name+': invented schema fields')
   if 'datePublished' in d:
    check(any(a.get('published')==d['datePublished'] and html_path('/'+a[lang]['path'])==name for a in blog.ARTICLES),name+': unapproved publication date')
  if 'filmy' in name:
