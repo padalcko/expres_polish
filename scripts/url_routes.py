@@ -40,7 +40,8 @@ def redirects(sitemap):
         rules[old.removesuffix('.html') + '.md'] = url + 'index.md'
         rules[old.removesuffix('.html')] = url
         rules[url.rstrip('/')] = url
-        rules[url + 'index.html'] = url
+        # Netlify resolves directory URLs through index.html; a forced redirect
+        # on that file also matches the directory URL and redirects it to itself.
     return '# Permanent, direct redirects to canonical directory URLs. Netlify preserves query strings.\n' + ''.join(
         f'{source} {target} 301!\n' for source, target in sorted(rules.items()) if source != target
     )

@@ -13,9 +13,10 @@ from url_routes import html_path, legacy_path, redirects
 
 sitemap = (ROOT / 'sitemap.xml').read_text()
 urls = [n.text for n in ET.fromstring(sitemap).findall('{*}url/{*}loc')]
-assert len(urls) == len(set(urls)) == 40
-assert set(urls) == {BASE + '/' + p.parent.relative_to(ROOT).as_posix().removeprefix('./').strip('/') + '/'
-                     for p in ROOT.rglob('index.html') if p.parent != ROOT} | {BASE + '/'}
+expected_urls = {BASE + '/' + p.parent.relative_to(ROOT).as_posix().removeprefix('./').strip('/') + '/'
+                 for p in ROOT.rglob('index.html') if p.parent != ROOT} | {BASE + '/'}
+assert len(urls) == len(set(urls)), 'Duplicate canonical URL in sitemap'
+assert set(urls) == expected_urls, 'Sitemap differs from published canonical pages'
 expected_rules = redirects(sitemap)
 actual_rules = (ROOT / '_redirects').read_text()
 assert actual_rules == expected_rules, 'Redirect table differs from canonical sitemap'
@@ -72,4 +73,4 @@ for file in ROOT.rglob('*.md'):
     if 'docs' not in file.parts:
         assert not re.search(r'https://expres-polish\.pl/[^\s"<>)]*\.html', file.read_text()), file
 assert {p['url'] for p in json.loads((ROOT / 'ai-catalog.json').read_text())['pages']} == set(urls)
-print(f'PASS: {len(urls)-2} moved pages, {len(rules)} direct 301 rules, canonical/locale pairs, AI/SEO URLs, local references and no catch-all.')
+print(f'PASS: {len(expected_urls - {BASE + "/", BASE + "/ru/"})} moved pages, {len(rules)} direct 301 rules, canonical/locale pairs, AI/SEO URLs, local references and no catch-all.')
