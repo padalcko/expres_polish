@@ -271,14 +271,14 @@
       "url": "https://expres-polish.pl/nasha-komanda/",
       "markdown": "https://expres-polish.pl/nasha-komanda/index.md",
       "language": "uk",
-      "title": "Наша команда викладачів польської мови",
+      "title": "Наші викладачі",
       "description": "Викладачі Expres Polish з вищою філологічною освітою. Польська мова від A0 до C1, підготовка до державних іспитів, TELC та egzamin ósmoklasisty.",
       "alternates": {
         "uk": "https://expres-polish.pl/nasha-komanda/",
         "ru": "https://expres-polish.pl/ru/nasha-komanda/",
         "x-default": "https://expres-polish.pl/nasha-komanda/"
       },
-      "content_sha256": "707a9cc8261b5bcf973cdd3c6d5806ff5e7c4bf98c8d525e56baf2caf4f52e0c"
+      "content_sha256": "05a6517484174bde3e9e5962f413c005779b70177ac0bda2dfbf487958716f7e"
     },
     {
       "url": "https://expres-polish.pl/ru/",
@@ -544,14 +544,14 @@
       "url": "https://expres-polish.pl/ru/nasha-komanda/",
       "markdown": "https://expres-polish.pl/ru/nasha-komanda/index.md",
       "language": "ru",
-      "title": "Наша команда преподавателей польского языка",
+      "title": "Наши преподаватели",
       "description": "Преподаватели Expres Polish с высшим филологическим образованием. Польский язык от A0 до C1, подготовка к государственным экзаменам, TELC и egzamin ósmoklasisty.",
       "alternates": {
         "uk": "https://expres-polish.pl/nasha-komanda/",
         "ru": "https://expres-polish.pl/ru/nasha-komanda/",
         "x-default": "https://expres-polish.pl/nasha-komanda/"
       },
-      "content_sha256": "4279a6eed03be4f574a3ab28dce0240fd5890b0d50ae05bf0a958f73e7893a82"
+      "content_sha256": "125b326ba3a4832c4e6df825c974845f2adf0113c041231c575c3c53eec07625"
     },
     {
       "url": "https://expres-polish.pl/ru/telc-polskij/",

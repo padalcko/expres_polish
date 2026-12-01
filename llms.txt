@@ -26,7 +26,7 @@ Canonical HTML pages are the source of truth. Markdown preserves their language 
 - [Державний іспит з польської мови B1 у Польщі](https://expres-polish.pl/derzhavnyi-ispyt-b1/index.md): Державний іспит з польської мови B1 у Польщі: структура, вимоги, реєстрація та підготовка. Курси підготовки до B1 у Вроцлаві та онлайн в Expres Polish.
 - [Іспити з польської мови — підготовка у Вроцлаві та онлайн](https://expres-polish.pl/ispyty/index.md): Підготовка до іспитів з польської мови у Вроцлаві та онлайн. Порівняйте державний B1 і TELC та оберіть формат підготовки з Expres Polish.
 - [Хочете нарешті вільно говорити польською?](https://expres-polish.pl/kontakty/index.md): Контакти Expres Polish — школи польської мови у Вроцлаві та онлайн. Зателефонуйте, напишіть у WhatsApp, Instagram або email. Адреса школи: Psie Budy 18/19, Wrocław.
-- [Наша команда викладачів польської мови](https://expres-polish.pl/nasha-komanda/index.md): Викладачі Expres Polish з вищою філологічною освітою. Польська мова від A0 до C1, підготовка до державних іспитів, TELC та egzamin ósmoklasisty.
+- [Наші викладачі](https://expres-polish.pl/nasha-komanda/index.md): Викладачі Expres Polish з вищою філологічною освітою. Польська мова від A0 до C1, підготовка до державних іспитів, TELC та egzamin ósmoklasisty.
 - [Іспит TELC з польської мови B1·B2](https://expres-polish.pl/telc-polskyi/index.md): Іспит TELC з польської B1·B2: структура, оцінювання, реєстрація та відмінності від державного B1. Підготовка в Expres Polish у Вроцлаві та онлайн.
 
 ## На русском
@@ -51,7 +51,7 @@ Canonical HTML pages are the source of truth. Markdown preserves their language 
 - [Экзамены по польскому языку — подготовка во Вроцлаве и онлайн](https://expres-polish.pl/ru/ekzameny/index.md): Подготовка к экзаменам по польскому языку во Вроцлаве и онлайн. Сравните государственный B1 и TELC и выберите подготовку с Expres Polish.
 - [Государственный экзамен по польскому языку B1 в Польше](https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/index.md): Государственный экзамен по польскому языку B1 в Польше: структура, требования, регистрация и подготовка. Подготовка к B1 во Вроцлаве и онлайн в Expres Polish.
 - [Хотите наконец свободно говорить по-польски?](https://expres-polish.pl/ru/kontakty/index.md): Контакты Expres Polish — школы польского языка во Вроцлаве и онлайн. Позвоните, напишите в WhatsApp, Instagram или по email. Адрес школы: Psie Budy 18/19, Wrocław.
-- [Наша команда преподавателей польского языка](https://expres-polish.pl/ru/nasha-komanda/index.md): Преподаватели Expres Polish с высшим филологическим образованием. Польский язык от A0 до C1, подготовка к государственным экзаменам, TELC и egzamin ósmoklasisty.
+- [Наши преподаватели](https://expres-polish.pl/ru/nasha-komanda/index.md): Преподаватели Expres Polish с высшим филологическим образованием. Польский язык от A0 до C1, подготовка к государственным экзаменам, TELC и egzamin ósmoklasisty.
 - [Экзамен TELC по польскому языку B1·B2](https://expres-polish.pl/ru/telc-polskij/index.md): Экзамен TELC по польскому B1·B2: структура, оценивание, регистрация и отличия от государственного B1. Подготовка в Expres Polish во Вроцлаве и онлайн.
 
 ## Resources
