@@ -271,14 +271,14 @@
       "url": "https://expres-polish.pl/nasha-komanda/",
       "markdown": "https://expres-polish.pl/nasha-komanda/index.md",
       "language": "uk",
-      "title": "Наша команда",
-      "description": "Познайомтеся з командою Expres Polish. Викладачі польської мови у Вроцлаві та онлайн. Індивідуальний підхід, розмовна практика та підготовка до іспитів.",
+      "title": "Наша команда викладачів польської мови",
+      "description": "Викладачі Expres Polish з вищою філологічною освітою. Польська мова від A0 до C1, підготовка до державних іспитів, TELC та egzamin ósmoklasisty.",
       "alternates": {
         "uk": "https://expres-polish.pl/nasha-komanda/",
         "ru": "https://expres-polish.pl/ru/nasha-komanda/",
         "x-default": "https://expres-polish.pl/nasha-komanda/"
       },
-      "content_sha256": "580e8ba1fc0b034a4770f8f9a35091e8ca5550bddfb1e6bc80a3fb6a941a43f0"
+      "content_sha256": "707a9cc8261b5bcf973cdd3c6d5806ff5e7c4bf98c8d525e56baf2caf4f52e0c"
     },
     {
       "url": "https://expres-polish.pl/ru/",
@@ -544,14 +544,14 @@
       "url": "https://expres-polish.pl/ru/nasha-komanda/",
       "markdown": "https://expres-polish.pl/ru/nasha-komanda/index.md",
       "language": "ru",
-      "title": "Наши учителя",
-      "description": "Познакомьтесь с преподавателями Expres Polish. Учителя польского языка во Вроцлаве и онлайн. Индивидуальный подход, разговорная практика и подготовка к экзаменам.",
+      "title": "Наша команда преподавателей польского языка",
+      "description": "Преподаватели Expres Polish с высшим филологическим образованием. Польский язык от A0 до C1, подготовка к государственным экзаменам, TELC и egzamin ósmoklasisty.",
       "alternates": {
         "uk": "https://expres-polish.pl/nasha-komanda/",
         "ru": "https://expres-polish.pl/ru/nasha-komanda/",
         "x-default": "https://expres-polish.pl/nasha-komanda/"
       },
-      "content_sha256": "f04668355e0adbdd079f5f215717ba95a3d030fe9633dedb228ac3ca4891aa56"
+      "content_sha256": "4279a6eed03be4f574a3ab28dce0240fd5890b0d50ae05bf0a958f73e7893a82"
     },
     {
       "url": "https://expres-polish.pl/ru/telc-polskij/",
