@@ -1,0 +1,583 @@
+{
+  "site": "https://expres-polish.pl",
+  "name": "Expres Polish",
+  "languages": [
+    "uk",
+    "ru"
+  ],
+  "source": "https://expres-polish.pl/sitemap.xml",
+  "pages": [
+    {
+      "url": "https://expres-polish.pl/",
+      "markdown": "https://expres-polish.pl/index.md",
+      "language": "uk",
+      "title": "Курси польської мови у Вроцлаві та онлайн",
+      "description": "Expres Polish — курси польської мови у Вроцлаві та онлайн. Міні-групи, індивідуальні та парні заняття, польська для життя і роботи, підготовка до державного іспиту B1.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/",
+        "ru": "https://expres-polish.pl/ru/",
+        "x-default": "https://expres-polish.pl/"
+      },
+      "content_sha256": "664ab8b06acefcbf1bd94fafb979bc5f4b092b7022bb47fae971696bed58e5ca"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/",
+      "markdown": "https://expres-polish.pl/blog/index.md",
+      "language": "uk",
+      "title": "Блог школи польської мови",
+      "description": "Корисні матеріали про вивчення польської мови, підготовку до іспитів B1 і TELC, сертифікацію та практичне використання польської мови.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/",
+        "ru": "https://expres-polish.pl/ru/blog/",
+        "x-default": "https://expres-polish.pl/blog/"
+      },
+      "content_sha256": "df9801bb760f3adc50ee603f4d3db48b37a45ec4510c052b7736a50db006c8c3"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/b1-chy-telc-2026/",
+      "markdown": "https://expres-polish.pl/blog/b1-chy-telc-2026/index.md",
+      "language": "uk",
+      "title": "Державний іспит B1 чи TELC у 2026 році: у чому різниця та який сертифікат обрати",
+      "description": "Порівняння державного B1 і польського TELC: формат, визнання для громадянства, резидентства та навчання, оплата й строки результатів.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/b1-chy-telc-2026/",
+        "ru": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/",
+        "x-default": "https://expres-polish.pl/blog/b1-chy-telc-2026/"
+      },
+      "content_sha256": "806742d84e9e90dbfe5c3ba684846ade3d8f1484982a119443922b221d58d2c1"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/",
+      "markdown": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/index.md",
+      "language": "uk",
+      "title": "Фальшиві друзі перекладача: 30 польських слів, які легко зрозуміти неправильно",
+      "description": "30 польських слів, які легко зрозуміти неправильно. Переклади, приклади речень, практичні діалоги та інтерактивний тест від Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/",
+        "ru": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/",
+        "x-default": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/"
+      },
+      "content_sha256": "0cbe0ef6e8eadb4cc47d57b24ac6aee78fa52c5171d436997484d04663ab720d"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/",
+      "markdown": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/index.md",
+      "language": "uk",
+      "title": "Чому Італія польською Włochy, а Німеччина Niemcy? Вивчаємо географічні назви польською мовою",
+      "description": "Вивчайте назви країн і міст польською, правильне відмінювання та прийменники. Таблиці, приклади й тест із 10 запитань від Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/",
+        "ru": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
+        "x-default": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/"
+      },
+      "content_sha256": "d8cf9cae8f067cc971af0c196034d569ccb1195ff62dbafa775c7e0f412e5756"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/",
+      "markdown": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/index.md",
+      "language": "uk",
+      "title": "Як навчитися переказувати тексти польською мовою та підготуватися до усної частини TELC B1–B2",
+      "description": "Як навчитися переказувати тексти польською мовою та підготуватися до TELC B1–B2. Методика навчання, приклади відповідей, корисні фрази та практичні вправи.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/",
+        "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/",
+        "x-default": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/"
+      },
+      "content_sha256": "ac23b7b9b65cc619e5bdfbfd1cb14cb6b128f838d3155855c9a298509a9472bc"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/pidhotovka-do-b1/",
+      "markdown": "https://expres-polish.pl/blog/pidhotovka-do-b1/index.md",
+      "language": "uk",
+      "title": "Як підготуватися до державного іспиту з польської мови B1: повний посібник",
+      "description": "Як готуватися до державного B1 з польської: структура, оцінювання, робота з п’ятьма навичками та адаптивний план на 10 тижнів.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/pidhotovka-do-b1/",
+        "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-b1/",
+        "x-default": "https://expres-polish.pl/blog/pidhotovka-do-b1/"
+      },
+      "content_sha256": "8db8968972da181f7f63350742ce80da34246535609ec5f14f938b7f672e8a09"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/",
+      "markdown": "https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/index.md",
+      "language": "uk",
+      "title": "Які польські фільми та серіали дивитися, щоб швидше вивчити польську мову",
+      "description": "Які польські фільми та серіали допоможуть вивчити мову? Добірка для рівнів A1, A2 і B1, поради щодо перегляду та навчання від Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/",
+        "ru": "https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/",
+        "x-default": "https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/"
+      },
+      "content_sha256": "c9b31428b5dc415c0692a80d6578883a3cd712cf6dc5476c5b801ee455cbde70"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/",
+      "markdown": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/index.md",
+      "language": "uk",
+      "title": "Польські свята очима українців: традиції, звичаї та особливості життя в Польщі",
+      "description": "Дізнайтеся про польські свята, Різдво, Великдень, День незалежності, majówkę та інші традиції. Корисні польські слова й поради від Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/",
+        "ru": "https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/",
+        "x-default": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/"
+      },
+      "content_sha256": "38a40238ce5a3550642e1587ca57bd4aaf37b9fd3f1c22019a0eff5f97e7486d"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/",
+      "markdown": "https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/index.md",
+      "language": "uk",
+      "title": "Польський молодіжний сленг: як спілкується покоління Z у Польщі",
+      "description": "Що означають essa, rel, sigma, bambik та інші слова польського молодіжного сленгу? 20 виразів із поясненнями, прикладами та перекладом.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-molodezhnyj-sleng/",
+        "x-default": "https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/"
+      },
+      "content_sha256": "be7e95e0a90dd653759ce296a90bf93a150358f38d2c966fbbfe137d98aaef94"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/",
+      "markdown": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/index.md",
+      "language": "uk",
+      "title": "Польський сленг: слова та вирази, які ви почуєте в повсякденному житті",
+      "description": "Популярний польський сленг: spoko, ogarniać, ziomek, sztos, masakra та інші вирази. Значення, переклад і приклади живої польської мови.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/",
+        "x-default": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/"
+      },
+      "content_sha256": "594a7592d09091a59cb278b7c9a1d2aff088adbc757ed4d6ca8fc320487205f3"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/",
+      "markdown": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/index.md",
+      "language": "uk",
+      "title": "Різдво та Новий рік у Польщі: привітання, традиції та корисні фрази",
+      "description": "Як святкують Різдво та Новий рік у Польщі? Польські традиції, різдвяні страви, привітання та корисні фрази з українським перекладом.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/",
+        "ru": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
+        "x-default": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/"
+      },
+      "content_sha256": "4794a5bef49c592763924ac799d83588cb613e008eb7964e4dea673f68d500ec"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/",
+      "markdown": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/index.md",
+      "language": "uk",
+      "title": "Як розповісти про себе польською мовою: фрази, приклади та тест",
+      "description": "Фрази та приклади самопрезентації польською, типові помилки, тест із 10 запитань і конструктор власної розповіді.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/",
+        "ru": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/",
+        "x-default": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/"
+      },
+      "content_sha256": "f94404fa0f86fd9e7a7420d878ea16f27ba8f75641e154fdd0675d0021f2a320"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/",
+      "markdown": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/index.md",
+      "language": "uk",
+      "title": "Як спілкуватися в ужонді польською: PESEL, meldunek, документи та корисні фрази",
+      "description": "Вчимо польську для візиту до ужонду: PESEL, meldunek, документи, заяви, корисні діалоги та тест із 10 запитань від Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/",
+        "ru": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
+        "x-default": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/"
+      },
+      "content_sha256": "24a7992f050dbf5258185fe43f49e637a401dd7c17d98f1e91612cc838f40a25"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/",
+      "markdown": "https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/index.md",
+      "language": "uk",
+      "title": "Як самостійно вивчати польську мову вдома та не втратити мотивацію",
+      "description": "Як самостійно вивчити польську мову вдома? Простий план занять, корисні звички, типові помилки та поради викладачів Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/",
+        "ru": "https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/",
+        "x-default": "https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/"
+      },
+      "content_sha256": "c2757bee32e830527c351f84b57c59f363d2b5bab11097086ed6698b7c2fe643"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/",
+      "markdown": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/index.md",
+      "language": "uk",
+      "title": "Як замовити їжу в ресторані польською: меню, діалоги та корисні фрази",
+      "description": "Вчимося замовляти їжу в Польщі: польські фрази для ресторану, меню, спілкування з офіціантом, оплата рахунку та тест із 10 запитань.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/",
+        "ru": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/",
+        "x-default": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/"
+      },
+      "content_sha256": "20367d2723a5f74e23879d929ec96ed6eb7ad7362ac0f450d3a6a448197d6ecd"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/",
+      "markdown": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/index.md",
+      "language": "uk",
+      "title": "Як записатися до лікаря в Польщі: корисні польські фрази та діалоги",
+      "description": "Вчимося записуватися до лікаря польською. Корисні слова, діалоги в реєстратурі, NFZ, опис симптомів і тест із 10 запитань.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/",
+        "ru": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
+        "x-default": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/"
+      },
+      "content_sha256": "b2c57c3016145fb07a142ff5f2cd33636a0de5b24cb416f6393e1d2ff04d37a7"
+    },
+    {
+      "url": "https://expres-polish.pl/derzhavnyi-ispyt-b1/",
+      "markdown": "https://expres-polish.pl/derzhavnyi-ispyt-b1/index.md",
+      "language": "uk",
+      "title": "Державний іспит з польської мови B1 у Польщі",
+      "description": "Державний іспит з польської мови B1 у Польщі: структура, вимоги, реєстрація та підготовка. Курси підготовки до B1 у Вроцлаві та онлайн в Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/derzhavnyi-ispyt-b1/",
+        "x-default": "https://expres-polish.pl/derzhavnyi-ispyt-b1/",
+        "ru": "https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/"
+      },
+      "content_sha256": "8253aa6e5118d5ff2e0c373f693a3f7d624afaedc41476632d9394cc3f20fc7a"
+    },
+    {
+      "url": "https://expres-polish.pl/ispyty/",
+      "markdown": "https://expres-polish.pl/ispyty/index.md",
+      "language": "uk",
+      "title": "Іспити з польської мови — підготовка у Вроцлаві та онлайн",
+      "description": "Підготовка до іспитів з польської мови у Вроцлаві та онлайн. Порівняйте державний B1 і TELC та оберіть формат підготовки з Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/ispyty/",
+        "ru": "https://expres-polish.pl/ru/ekzameny/",
+        "x-default": "https://expres-polish.pl/ispyty/"
+      },
+      "content_sha256": "e75927d0d346850636b601a553f8e43c5f1ba78c1c4cb5e395729e0763bf7a27"
+    },
+    {
+      "url": "https://expres-polish.pl/kontakty/",
+      "markdown": "https://expres-polish.pl/kontakty/index.md",
+      "language": "uk",
+      "title": "Хочете нарешті вільно говорити польською?",
+      "description": "Контакти Expres Polish — школи польської мови у Вроцлаві та онлайн. Зателефонуйте, напишіть у WhatsApp, Instagram або email. Адреса школи: Psie Budy 18/19, Wrocław.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/kontakty/",
+        "ru": "https://expres-polish.pl/ru/kontakty/",
+        "x-default": "https://expres-polish.pl/kontakty/"
+      },
+      "content_sha256": "cfe49fc74abfb55b125b2736dbbb6d9f6861d94fc33ab063867a1da2c96f9737"
+    },
+    {
+      "url": "https://expres-polish.pl/nasha-komanda/",
+      "markdown": "https://expres-polish.pl/nasha-komanda/index.md",
+      "language": "uk",
+      "title": "Наші викладачі",
+      "description": "Викладачі Expres Polish з вищою філологічною освітою. Польська мова від A0 до C1, підготовка до державних іспитів, TELC та egzamin ósmoklasisty.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/nasha-komanda/",
+        "ru": "https://expres-polish.pl/ru/nasha-komanda/",
+        "x-default": "https://expres-polish.pl/nasha-komanda/"
+      },
+      "content_sha256": "dcc769364c71b9521cf2487e2dbfcf4bc10a89eb3ae43e0cc2225e8220025678"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/",
+      "markdown": "https://expres-polish.pl/ru/index.md",
+      "language": "ru",
+      "title": "Курсы польского языка во Вроцлаве и онлайн",
+      "description": "Expres Polish — курсы польского языка во Вроцлаве и онлайн. Мини-группы, индивидуальные и парные занятия, польский для жизни и работы, подготовка к государственному экзамену B1.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/",
+        "ru": "https://expres-polish.pl/ru/",
+        "x-default": "https://expres-polish.pl/"
+      },
+      "content_sha256": "01a298533d66c6517f04d752cef15c4a5a20971a9ff8ab1261193951ca60f3c4"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/",
+      "markdown": "https://expres-polish.pl/ru/blog/index.md",
+      "language": "ru",
+      "title": "Блог школы польского языка",
+      "description": "Полезные материалы об изучении польского языка, подготовке к экзаменам B1 и TELC, сертификации и практическом использовании польского языка.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/",
+        "ru": "https://expres-polish.pl/ru/blog/",
+        "x-default": "https://expres-polish.pl/blog/"
+      },
+      "content_sha256": "3ff7f1a8c114c5e951f2af427ef92c10b7f844eceae40ad7ec598528b1bc5b9a"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/",
+      "markdown": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/index.md",
+      "language": "ru",
+      "title": "Государственный экзамен B1 или TELC в 2026 году: в чём разница и какой сертификат выбрать",
+      "description": "Государственный B1 и польский TELC: формат, признание для гражданства, резидентства и учёбы, стоимость и ожидание результатов.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/b1-chy-telc-2026/",
+        "ru": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/",
+        "x-default": "https://expres-polish.pl/blog/b1-chy-telc-2026/"
+      },
+      "content_sha256": "eee6492e56586c303133075730f5220ef58fd3e8d2e27f9735311b2b54f29cac"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
+      "markdown": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/index.md",
+      "language": "ru",
+      "title": "Как общаться в польском ужонде: PESEL, meldunek, документы и полезные фразы",
+      "description": "Учим польский для посещения ужонда: PESEL, meldunek, документы, заявления, полезные диалоги и тест из 10 вопросов от Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/",
+        "ru": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
+        "x-default": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/"
+      },
+      "content_sha256": "2796acb7bfc267590ed4a8a638c78cd23a30572829d2557030a124451f0a2efb"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/",
+      "markdown": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/index.md",
+      "language": "ru",
+      "title": "Как рассказать о себе на польском языке: фразы, примеры и тест",
+      "description": "Фразы и примеры самопрезентации на польском, типичные ошибки, тест из 10 вопросов и конструктор собственного рассказа.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/",
+        "ru": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/",
+        "x-default": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/"
+      },
+      "content_sha256": "b88c4ae83cd1eb15f7a7ddd685cfac4b203a1519053b17f73cdcc1a93d2a7d2c"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/",
+      "markdown": "https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/index.md",
+      "language": "ru",
+      "title": "Как самостоятельно выучить польский язык дома и не потерять мотивацию",
+      "description": "Как самостоятельно выучить польский язык дома? Простой план занятий, полезные привычки, распространённые ошибки и советы школы Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/",
+        "ru": "https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/",
+        "x-default": "https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/"
+      },
+      "content_sha256": "de7c5d18cd832ed21f63d805da8946c059ec7f9827735961718a193153746f08"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/",
+      "markdown": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/index.md",
+      "language": "ru",
+      "title": "Как заказать еду в ресторане на польском: меню, диалоги и полезные фразы",
+      "description": "Учимся заказывать еду в Польше: польские фразы для ресторана, меню, общение с официантом, оплата счёта и тест из 10 вопросов.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/",
+        "ru": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/",
+        "x-default": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/"
+      },
+      "content_sha256": "bf4baad7c2fb0267e28c5d62ad1017a346f4547154613840be2c786245cd1e31"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
+      "markdown": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/index.md",
+      "language": "ru",
+      "title": "Как записаться к врачу в Польше: полезные польские фразы и диалоги",
+      "description": "Учимся записываться к врачу на польском языке. Полезные слова, диалоги, запись через NFZ, описание симптомов и тест из 10 вопросов.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/",
+        "ru": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
+        "x-default": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/"
+      },
+      "content_sha256": "569db5dc817f87d635b38b758cd0534a79d07b5857cc82b6e147b2ffe8a93a89"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/",
+      "markdown": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/index.md",
+      "language": "ru",
+      "title": "Ложные друзья переводчика: 30 польских слов, которые легко понять неправильно",
+      "description": "30 польских слов, которые легко понять неправильно. Переводы, примеры предложений, практические диалоги и интерактивный тест от Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/",
+        "ru": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/",
+        "x-default": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/"
+      },
+      "content_sha256": "b10ed57b349455268113481a5daad076bb36b6bcf1099a022810392e9f762afb"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/podgotovka-k-b1/",
+      "markdown": "https://expres-polish.pl/ru/blog/podgotovka-k-b1/index.md",
+      "language": "ru",
+      "title": "Как подготовиться к государственному экзамену по польскому языку B1: полное руководство",
+      "description": "Подготовка к государственному B1 по польскому: структура экзамена, оценивание, пять навыков и практический план занятий на 10 недель.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/pidhotovka-do-b1/",
+        "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-b1/",
+        "x-default": "https://expres-polish.pl/blog/pidhotovka-do-b1/"
+      },
+      "content_sha256": "020cf220f7922b3f88e9e18868f35c4f94673b551683504653b80ba1cb5a1f59"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/",
+      "markdown": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/index.md",
+      "language": "ru",
+      "title": "Как научиться пересказывать тексты на польском языке и подготовиться к устной части TELC B1–B2",
+      "description": "Как научиться пересказывать тексты на польском языке и подготовиться к TELC B1–B2. Методика обучения, примеры ответов, полезные фразы и практические упражнения.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/",
+        "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/",
+        "x-default": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/"
+      },
+      "content_sha256": "3240b52c1ce3f41740360134c5398311e5145f4634a67f7f5d84baa73bb59370"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/",
+      "markdown": "https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/index.md",
+      "language": "ru",
+      "title": "Какие польские фильмы и сериалы смотреть, чтобы быстрее выучить польский язык",
+      "description": "Какие фильмы и сериалы помогут выучить польский язык? Подборка для уровней A1, A2 и B1, советы по просмотру и изучению польского с Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/",
+        "ru": "https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/",
+        "x-default": "https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/"
+      },
+      "content_sha256": "4bd798f283d758d04ab4075fc63d1af8351528b3bfa7ab437335997e7cd8b522"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/",
+      "markdown": "https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/index.md",
+      "language": "ru",
+      "title": "Польские праздники глазами украинцев: традиции, обычаи и особенности жизни в Польше",
+      "description": "Узнайте о польских праздниках, Рождестве, Пасхе, Дне независимости, majówka и других традициях. Полезные польские фразы и советы от Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/",
+        "ru": "https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/",
+        "x-default": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/"
+      },
+      "content_sha256": "e607015e2b8d1e9422ec24095197cfed343d81fb8f7ee32e8b5a802d6fd073a9"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/polskij-molodezhnyj-sleng/",
+      "markdown": "https://expres-polish.pl/ru/blog/polskij-molodezhnyj-sleng/index.md",
+      "language": "ru",
+      "title": "Польский молодёжный сленг: как общается поколение Z в Польше",
+      "description": "Что означают essa, rel, sigma, bambik и другие слова польского молодёжного сленга? 20 выражений с объяснениями, примерами и переводом.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-molodezhnyj-sleng/",
+        "x-default": "https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/"
+      },
+      "content_sha256": "d6df6fe48353a6faf999e833c4114796458fca6edafd978a64a1153acd87d2b4"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/",
+      "markdown": "https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/index.md",
+      "language": "ru",
+      "title": "Польский сленг: слова и выражения, которые вы услышите в повседневной жизни",
+      "description": "Популярный польский сленг: spoko, ogarniać, ziomek, sztos, masakra и другие выражения. Значение, перевод и примеры живого польского языка.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/",
+        "x-default": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/"
+      },
+      "content_sha256": "a04d14edc90cebacd6fe04be75e5deaa66f32d36bbad3211abdc1d83d42291ae"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
+      "markdown": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/index.md",
+      "language": "ru",
+      "title": "Рождество и Новый год в Польше: поздравления, традиции и полезные фразы",
+      "description": "Как празднуют Рождество и Новый год в Польше? Польские традиции, праздничные блюда, поздравления и полезные фразы с русским переводом.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/",
+        "ru": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
+        "x-default": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/"
+      },
+      "content_sha256": "6e6364988f591f4a0cd1c575baeb6d57dca9250610f725d02c8cb6d1fa7d1357"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
+      "markdown": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/index.md",
+      "language": "ru",
+      "title": "Почему Италия по-польски Włochy, а Германия Niemcy? Изучаем географические названия на польском языке",
+      "description": "Названия стран и городов на польском языке, правила склонения, предлоги и примеры. Интерактивный тест из 10 вопросов от Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/",
+        "ru": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
+        "x-default": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/"
+      },
+      "content_sha256": "d97ff507db344182d00e6d81e43510c4070e21c531465b4ab1eda5f9a29647f9"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/ekzameny/",
+      "markdown": "https://expres-polish.pl/ru/ekzameny/index.md",
+      "language": "ru",
+      "title": "Экзамены по польскому языку — подготовка во Вроцлаве и онлайн",
+      "description": "Подготовка к экзаменам по польскому языку во Вроцлаве и онлайн. Сравните государственный B1 и TELC и выберите подготовку с Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/ispyty/",
+        "ru": "https://expres-polish.pl/ru/ekzameny/",
+        "x-default": "https://expres-polish.pl/ispyty/"
+      },
+      "content_sha256": "77e7d787f7e9414141bc7405a2613ae1b19a59f2d67af21d146c9c3ff83c7a2b"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/",
+      "markdown": "https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/index.md",
+      "language": "ru",
+      "title": "Государственный экзамен по польскому языку B1 в Польше",
+      "description": "Государственный экзамен по польскому языку B1 в Польше: структура, требования, регистрация и подготовка. Подготовка к B1 во Вроцлаве и онлайн в Expres Polish.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/derzhavnyi-ispyt-b1/",
+        "ru": "https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/",
+        "x-default": "https://expres-polish.pl/derzhavnyi-ispyt-b1/"
+      },
+      "content_sha256": "31f67f03062c02fbf27abd014538c7e63c685c26bcaa5ae05a6cbc6b128170e8"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/kontakty/",
+      "markdown": "https://expres-polish.pl/ru/kontakty/index.md",
+      "language": "ru",
+      "title": "Хотите наконец свободно говорить по-польски?",
+      "description": "Контакты Expres Polish — школы польского языка во Вроцлаве и онлайн. Позвоните, напишите в WhatsApp, Instagram или по email. Адрес школы: Psie Budy 18/19, Wrocław.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/kontakty/",
+        "ru": "https://expres-polish.pl/ru/kontakty/",
+        "x-default": "https://expres-polish.pl/kontakty/"
+      },
+      "content_sha256": "c5394d2b5855d9ba48fb92937f2f092a8d26a5b20d9e22d6b557f3b5805ce379"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/nasha-komanda/",
+      "markdown": "https://expres-polish.pl/ru/nasha-komanda/index.md",
+      "language": "ru",
+      "title": "Наши преподаватели",
+      "description": "Преподаватели Expres Polish с высшим филологическим образованием. Польский язык от A0 до C1, подготовка к государственным экзаменам, TELC и egzamin ósmoklasisty.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/nasha-komanda/",
+        "ru": "https://expres-polish.pl/ru/nasha-komanda/",
+        "x-default": "https://expres-polish.pl/nasha-komanda/"
+      },
+      "content_sha256": "7b550f4f3c49929f4240c07d47cba2fd2ab2b65680a9cc7a828ecf8401f2c21f"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/telc-polskij/",
+      "markdown": "https://expres-polish.pl/ru/telc-polskij/index.md",
+      "language": "ru",
+      "title": "Экзамен TELC по польскому языку B1·B2",
+      "description": "Экзамен TELC по польскому B1·B2: структура, оценивание, регистрация и отличия от государственного B1. Подготовка в Expres Polish во Вроцлаве и онлайн.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/telc-polskyi/",
+        "ru": "https://expres-polish.pl/ru/telc-polskij/",
+        "x-default": "https://expres-polish.pl/telc-polskyi/"
+      },
+      "content_sha256": "b06b56ca0eb3d1d58cd49f173bd91557a4bc8d9d37b516824fcd5723ce01dd33"
+    },
+    {
+      "url": "https://expres-polish.pl/telc-polskyi/",
+      "markdown": "https://expres-polish.pl/telc-polskyi/index.md",
+      "language": "uk",
+      "title": "Іспит TELC з польської мови B1·B2",
+      "description": "Іспит TELC з польської B1·B2: структура, оцінювання, реєстрація та відмінності від державного B1. Підготовка в Expres Polish у Вроцлаві та онлайн.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/telc-polskyi/",
+        "ru": "https://expres-polish.pl/ru/telc-polskij/",
+        "x-default": "https://expres-polish.pl/telc-polskyi/"
+      },
+      "content_sha256": "15f316ef767f76ca78be096970500be48921f7c4f8e82c8b41134ff1e4b54e9b"
+    }
+  ]
+}

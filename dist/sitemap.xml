@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+>
+
+  <!-- =====================================================
+       ГОЛОВНА — УКРАЇНСЬКА
+  ====================================================== -->
+
+  <url>
+    <loc>https://expres-polish.pl/</loc>
+    <lastmod>2026-09-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="uk"
+      href="https://expres-polish.pl/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://expres-polish.pl/ru/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://expres-polish.pl/"
+    />
+  </url>
+
+
+  <!-- =====================================================
+       ГОЛОВНА — РОСІЙСЬКА
+  ====================================================== -->
+
+  <url>
+    <loc>https://expres-polish.pl/ru/</loc>
+    <lastmod>2026-09-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="uk"
+      href="https://expres-polish.pl/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://expres-polish.pl/ru/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://expres-polish.pl/"
+    />
+  </url>
+
+
+  <!-- =====================================================
+       ВИКЛАДАЧІ — УКРАЇНСЬКА
+  ====================================================== -->
+
+  <url>
+    <loc>https://expres-polish.pl/nasha-komanda/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="uk"
+      href="https://expres-polish.pl/nasha-komanda/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://expres-polish.pl/ru/nasha-komanda/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://expres-polish.pl/nasha-komanda/"
+    />
+  </url>
+
+
+  <!-- =====================================================
+       ВИКЛАДАЧІ — РОСІЙСЬКА
+  ====================================================== -->
+
+  <url>
+    <loc>https://expres-polish.pl/ru/nasha-komanda/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="uk"
+      href="https://expres-polish.pl/nasha-komanda/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://expres-polish.pl/ru/nasha-komanda/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://expres-polish.pl/nasha-komanda/"
+    />
+  </url>
+
+
+  <!-- =====================================================
+       ІСПИТ B1 — УКРАЇНСЬКА
+  ====================================================== -->
+
+  <url>
+    <loc>https://expres-polish.pl/derzhavnyi-ispyt-b1/</loc>
+    <lastmod>2026-09-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="uk"
+      href="https://expres-polish.pl/derzhavnyi-ispyt-b1/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://expres-polish.pl/derzhavnyi-ispyt-b1/"
+    />
+  </url>
+
+
+  <!-- =====================================================
+       ІСПИТ B1 — РОСІЙСЬКА
+  ====================================================== -->
+
+  <url>
+    <loc>https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/</loc>
+    <lastmod>2026-09-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="uk"
+      href="https://expres-polish.pl/derzhavnyi-ispyt-b1/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://expres-polish.pl/derzhavnyi-ispyt-b1/"
+    />
+  </url>
+
+
+  <!-- =====================================================
+       КОНТАКТИ — УКРАЇНСЬКА
+  ====================================================== -->
+
+  <url>
+    <loc>https://expres-polish.pl/kontakty/</loc>
+    <lastmod>2026-09-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="uk"
+      href="https://expres-polish.pl/kontakty/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://expres-polish.pl/ru/kontakty/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://expres-polish.pl/kontakty/"
+    />
+  </url>
+
+
+  <!-- =====================================================
+       КОНТАКТИ — РОСІЙСЬКА
+  ====================================================== -->
+
+  <url>
+    <loc>https://expres-polish.pl/ru/kontakty/</loc>
+    <lastmod>2026-09-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="uk"
+      href="https://expres-polish.pl/kontakty/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://expres-polish.pl/ru/kontakty/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://expres-polish.pl/kontakty/"
+    />
+  </url>
+
+  <url>
+    <loc>https://expres-polish.pl/ispyty/</loc>
+    <lastmod>2026-10-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/ispyty/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/ekzameny/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/ispyty/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/ekzameny/</loc>
+    <lastmod>2026-10-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/ispyty/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/ekzameny/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/ispyty/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/telc-polskyi/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/telc-polskyi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/telc-polskij/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/telc-polskyi/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/telc-polskij/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/telc-polskyi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/telc-polskij/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/telc-polskyi/" />
+  </url>
+  <!-- BLOG START -->
+  <url>
+    <loc>https://expres-polish.pl/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-molodezhnyj-sleng/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/polskij-molodezhnyj-sleng/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-molodezhnyj-sleng/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/pidhotovka-do-b1/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/pidhotovka-do-b1/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/podgotovka-k-b1/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/pidhotovka-do-b1/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/podgotovka-k-b1/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/pidhotovka-do-b1/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/podgotovka-k-b1/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/pidhotovka-do-b1/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/b1-chy-telc-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/b1-chy-telc-2026/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/b1-ili-telc-2026/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/b1-chy-telc-2026/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/b1-ili-telc-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/b1-chy-telc-2026/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/b1-ili-telc-2026/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/b1-chy-telc-2026/" />
+  </url>
+  <!-- BLOG END -->
+</urlset>
