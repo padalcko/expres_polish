@@ -31,7 +31,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "df9801bb760f3adc50ee603f4d3db48b37a45ec4510c052b7736a50db006c8c3"
+      "content_sha256": "820702db44658f98ea5d15cee153d0e16d65118ca5c145141f851e112fb8a34f"
     },
     {
       "url": "https://expres-polish.pl/blog/b1-chy-telc-2026/",
@@ -354,6 +354,41 @@
       "dateModified": "2026-11-30"
     },
     {
+      "url": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/",
+      "markdown": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/index.md",
+      "language": "uk",
+      "title": "Як пройти співбесіду польською мовою: 25 запитань роботодавця та готові відповіді",
+      "description": "Як пройти співбесіду польською мовою? 25 запитань роботодавця, готові відповіді, професійна лексика, діалог та інтерактивний тест A2–B1.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/",
+        "ru": "https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/",
+        "x-default": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/"
+      },
+      "content_sha256": "3a5d85cab0e6c9d813b04f0be38df8fa8049ba931c8fef51e5d018676663e73e",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарія",
+        "jobTitle": "Засновниця школи та викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "educationalLevel": "A2–B1",
+      "articleSection": "Практична польська мова",
+      "interactiveQuiz": true
+    },
+    {
       "url": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/",
       "markdown": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/index.md",
       "language": "uk",
@@ -589,7 +624,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "3ff7f1a8c114c5e951f2af427ef92c10b7f844eceae40ad7ec598528b1bc5b9a"
+      "content_sha256": "dedac1aa5899d36701ef6423099f194b4f9523bd1c574a2aff07afbe497cb650"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/",
@@ -1038,6 +1073,41 @@
       },
       "datePublished": "2026-11-30",
       "dateModified": "2026-11-30"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/",
+      "markdown": "https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/index.md",
+      "language": "ru",
+      "title": "Как пройти собеседование на польском языке: 25 вопросов работодателя и готовые ответы",
+      "description": "Как пройти собеседование на польском языке? 25 вопросов работодателя, примеры ответов, профессиональная лексика, диалог и интерактивный тест A2–B1.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/",
+        "ru": "https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/",
+        "x-default": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/"
+      },
+      "content_sha256": "2461bb95c5413dd0b9ba61e26f821b923997c54478046b31d622078263494298",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарья",
+        "jobTitle": "Основательница школы и преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "educationalLevel": "A2–B1",
+      "articleSection": "Практический польский язык",
+      "interactiveQuiz": true
     },
     {
       "url": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",

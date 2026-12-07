@@ -13,6 +13,9 @@ ROOT=Path(__file__).resolve().parents[1]
 BASE='https://expres-polish.pl'
 PUBLISHER = {'@type': 'EducationalOrganization', '@id': BASE+'/#organization', 'name': 'Expres Polish', 'url': BASE+'/'}
 ARTICLES=[
+ {'id': 'job-interview', 'author': 'person-daria', 'published': '2026-12-07', 'level': 'A2–B1', 'faq': True, 'interactive': True, 'widget': 'job-interview',
+  'uk': {'path': 'blog/rozmova-na-spivbesidi-polskoiu/', 'title': 'Як пройти співбесіду польською мовою: 25 запитань роботодавця та готові відповіді', 'seo': 'Співбесіда польською: 25 запитань і відповідей', 'description': 'Як пройти співбесіду польською мовою? 25 запитань роботодавця, готові відповіді, професійна лексика, діалог та інтерактивний тест A2–B1.', 'card_title': 'Як пройти співбесіду польською мовою', 'card': 'Підготуйтеся до співбесіди в Польщі: 25 запитань роботодавця, приклади відповідей, корисні фрази та інтерактивний тест.', 'category': 'Практична польська мова'},
+  'ru': {'path': 'ru/blog/sobesedovanie-na-polskom-yazyke/', 'title': 'Как пройти собеседование на польском языке: 25 вопросов работодателя и готовые ответы', 'seo': 'Собеседование на польском: 25 вопросов и ответов', 'description': 'Как пройти собеседование на польском языке? 25 вопросов работодателя, примеры ответов, профессиональная лексика, диалог и интерактивный тест A2–B1.', 'card_title': 'Как пройти собеседование на польском языке', 'card': 'Подготовьтесь к собеседованию в Польше: 25 вопросов работодателя, примеры ответов, полезные фразы и интерактивный тест.', 'category': 'Практический польский язык'}},
  {'id': 'telc-retelling', 'author': 'person-daria', 'published': '2026-11-30', 'badge': 'Практикум B1–B2',
   'uk': {'path': 'blog-pidgotovka-do-telc-perekaz-tekstiv.html', 'title': 'Як навчитися переказувати тексти польською мовою та підготуватися до усної частини TELC B1–B2', 'seo': 'Підготовка до TELC B1–B2: переказ текстів польською', 'description': 'Як навчитися переказувати тексти польською мовою та підготуватися до TELC B1–B2. Методика навчання, приклади відповідей, корисні фрази та практичні вправи.', 'card': 'Навчіться переказувати польські тексти, формулювати власну думку та впевнено відповідати на запитання. Практична методика підготовки до TELC.', 'category': 'Підготовка до іспитів'},
   'ru': {'path': 'ru/blog-podgotovka-k-telc-pereskaz-tekstov.html', 'title': 'Как научиться пересказывать тексты на польском языке и подготовиться к устной части TELC B1–B2', 'seo': 'Подготовка к TELC B1–B2: пересказ текстов на польском', 'description': 'Как научиться пересказывать тексты на польском языке и подготовиться к TELC B1–B2. Методика обучения, примеры ответов, полезные фразы и практические упражнения.', 'card': 'Научитесь пересказывать польские тексты, формулировать собственное мнение и уверенно отвечать на вопросы. Практическая методика подготовки к TELC.', 'category': 'Подготовка к экзаменам'}},
@@ -106,6 +109,17 @@ def article_byline(lang, author, dates):
             f'<div>{"".join(lines)}</div></div>')
 
 
+def faq_schema(body, lang):
+    faq = next(node for node in Parser(body).root.all('section') if node.has('blog-faq'))
+    entries = [node for node in faq.children if node.tag in ('h3', 'p')]
+    questions = [
+        {'@type': 'Question', 'name': question.text(),
+         'acceptedAnswer': {'@type': 'Answer', 'text': answer.text()}}
+        for question, answer in zip(entries[::2], entries[1::2], strict=True)
+    ]
+    return {'@type': 'FAQPage', 'inLanguage': lang, 'mainEntity': questions}
+
+
 def render(lang, item=None):
  cfg=LOCALES[lang]; source=(ROOT/cfg['source']).read_text()
  data=item[lang] if item else {'path':cfg['index'],'title':cfg['title'],'seo':cfg['title']+' | Expres Polish','description':cfg['description']}
@@ -131,6 +145,8 @@ def render(lang, item=None):
   credits=article_credit(lang,item)
   author=credits['author']
   schema.update(headline=title,mainEntityOfPage=url,isPartOf={'@id':BASE+'/'+cfg['index']+'#blog'},articleSection=data['category'],publisher=PUBLISHER,**dates,**credits)
+  if item.get('level'):
+   schema['educationalLevel']=item['level']
   head+=f'<meta name="author" content="{escape(author["name"],quote=True)}">\n'
   head+=f'<meta property="article:author" content="{escape(author["url"],quote=True)}">\n'
   for key, prop in (('datePublished','published_time'),('dateModified','modified_time')):
@@ -175,6 +191,8 @@ def render(lang, item=None):
  breadcrumb+='</ol></nav>'
  if item:
   body=(ROOT/'content/blog'/f'{item["id"]}-{lang}.html').read_text()
+  if item.get('faq'):
+   head+=ld(faq_schema(body,lang))
   main=f'<div class="container"><div class="blog-reading">{breadcrumb}<article><header class="blog-intro"><p class="blog-category">{data["category"]}</p><h1>{escape(title)}</h1>{article_byline(lang,author,dates)}</header><div class="blog-prose">{body}</div></article><p class="blog-back"><a href="/{cfg["index"]}">{cfg["back"]}</a></p></div></div>'
  else:
   cards=''

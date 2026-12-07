@@ -24,6 +24,12 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## [Как пройти собеседование на польском языке](https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/)
+
+Подготовьтесь к собеседованию в Польше: 25 вопросов работодателя, примеры ответов, полезные фразы и интерактивный тест.
+
+[Читать статью](https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/)
+
 ## [Как научиться пересказывать тексты на польском языке и подготовиться к устной части TELC B1–B2](https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/)
 
 Научитесь пересказывать польские тексты, формулировать собственное мнение и уверенно отвечать на вопросы. Практическая методика подготовки к TELC.

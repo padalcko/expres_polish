@@ -14,6 +14,13 @@ ARTICLE_LABELS = {
            'datePublished': 'Опубликовано', 'dateModified': 'Обновлено'},
 }
 ARTICLE_FIELDS = ('author', 'editor', 'publisher', 'datePublished', 'dateModified')
+LEARNING_LABELS = {
+    'uk': {'educationalLevel': 'Рівень', 'articleSection': 'Категорія', 'interactiveQuiz': 'Інтерактивний тест'},
+    'ru': {'educationalLevel': 'Уровень', 'articleSection': 'Категория', 'interactiveQuiz': 'Интерактивный тест'},
+}
+QUIZ_EXPORTS = {
+    'geography': 'geography-data.js', 'false-friends': 'false-friends-data.js',
+}
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 BEGIN, END = '<!-- AI resources: generated -->', '<!-- /AI resources -->'
 class Node:
@@ -127,7 +134,7 @@ def render(n,p):
     if n.tag in ('strong','b'):return '**'+body.strip()+'**' if body.strip() else ''
     if n.tag in ('em','i'):return '*'+body.strip()+'*' if body.strip() else ''
     if n.tag=='li':return '\n- '+body.strip()+'\n'
-    if n.tag=='ol':return '\n\n'+'\n'.join(str(i)+'. '+clean(''.join(render(c,p) for c in child.children)) for i,child in enumerate((c for c in n.children if c.tag=='li'),1))+'\n\n'
+    if n.tag=='ol':return '\n\n'+'\n'.join(str(i)+'. '+clean(''.join(render(c,p) for c in child.children)) for i,child in enumerate((c for c in n.children if c.tag=='li'),int(n.attrs.get('start',1))))+'\n\n'
     if n.tag=='br':return '\n'
     if n.tag in ('p','div','section','header','main','article','figure','figcaption','address','details','summary','dl','dt','dd','ul'):
         return '\n\n'+body.strip()+'\n\n' if body.strip() else ''
@@ -150,8 +157,10 @@ def markdown(p):
     if (modified := article.get('dateModified')) and modified == article.get('datePublished'):
         out += f'{ARTICLE_LABELS[p["lang"]]["dateModified"]}: {modified}\n\n'
     out += clean(render(p['main'],p))+'\n'
-    if p['canonical'].rstrip('/').split('/')[-1] in ('krainy-ta-mista-polskoiu','strany-i-goroda-na-polskom','falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika'):
-        data_file='false-friends-data.js' if p['canonical'].rstrip('/').split('/')[-1] in ('falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika') else 'geography-data.js'
+    quiz_ids = {node.attrs.get('data-quiz') for node in p['main'].all()}
+    for quiz_id, data_file in QUIZ_EXPORTS.items():
+        if quiz_id not in quiz_ids:
+            continue
         raw=(ROOT/'scripts'/data_file).read_text().removeprefix('export const quizData = ').strip().removesuffix(';')
         quiz=json.loads(raw); lang=p['lang']
         out+='\n## '+quiz['title'][lang]+'\n\n'
@@ -162,13 +171,31 @@ def markdown(p):
             out+=label+': '+', '.join(q['correct'])+'. '+q['explanation'][lang]+'\n\n'
     return out
 
+def learning_metadata(p):
+    if any(n.attrs.get('data-quiz') == 'job-interview' for n in p['main'].all()):
+        article = p['article']
+        return {'educationalLevel': article['educationalLevel'], 'articleSection': article['articleSection'],
+                'interactiveQuiz': True}
+    return {}
+
+
+def learning_summary(p, metadata):
+    labels = LEARNING_LABELS[p['lang']]
+    return [labels[key] if value is True else f'{labels[key]}: {value}' for key, value in metadata.items()]
+
+
 def outputs():
     pages=discover(); out={}; catalog=[]
     for p in pages:
-        md=markdown(p);out[md_path(p['path']).as_posix()]=md
+        learning = learning_metadata(p)
+        md=markdown(p)
+        if learning:
+            title, rest = md.split('\n\n',1)
+            md = title + '\n\n' + ' · '.join(learning_summary(p,learning)) + '\n\n' + rest
+        out[md_path(p['path']).as_posix()]=md
         out[p['path'].as_posix()]=integrate(p['source'],p['path'])
         catalog.append({'url':p['canonical'],'markdown':p['md'],'language':p['lang'],'title':p['title'],'description':p['meta'].get('description',''),'alternates':p['alternates'],'content_sha256':hashlib.sha256(md.encode()).hexdigest(),
-                        **{key: p['article'][key] for key in ARTICLE_FIELDS if key in p['article']}})
+                        **{key: p['article'][key] for key in ARTICLE_FIELDS if key in p['article']}, **learning})
     llms='# Expres Polish\n\n> Polish language school in Wrocław and online. Website languages: Ukrainian and Russian.\n\nCanonical HTML pages are the source of truth. Markdown preserves their language and public text; navigation, forms and interactive controls are omitted. Course enrolment is not exam registration.\n\n'
     for lang,label in [('uk','Українською'),('ru','На русском')]:
         llms+='## '+label+'\n\n'
@@ -184,6 +211,7 @@ def outputs():
                     name = value['name']
                     value = f'[{name}]({value["url"]}) (`{value["@id"]}`)' if value['@type'] == 'Person' else name
                 article_info.append(f'{ARTICLE_LABELS[lang][key]}: {value}')
+            article_info.extend(learning_summary(p, learning_metadata(p)))
             suffix = ' (' + ', '.join(article_info) + ')' if article_info else ''
             llms+=f'- [{p["title"]}]({p["md"]}): {p["meta"].get("description", "")}{suffix}\n'
         llms+='\n'

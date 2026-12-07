@@ -286,6 +286,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/" />
   </url>
   <url>
+    <loc>https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/" />
+  </url>
+  <url>
     <loc>https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/" />

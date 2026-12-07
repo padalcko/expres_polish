@@ -66,7 +66,11 @@ for name,expected in blog.outputs().items():
  if 'datePublished' in dates:
   check(any(node.attrs.get('datetime')==dates['datePublished'] for byline in bylines for node in byline.all('time')),name+': visible publication date')
  for raw in re.findall(r'<script type="application/ld\+json">(.*?)</script>',s,re.S):
-  d=json.loads(raw);check(d['@type'] in ['Blog','BlogPosting','BreadcrumbList'],name+': schema type')
+  d=json.loads(raw)
+  schema_types=['Blog','BlogPosting','BreadcrumbList']
+  if article and article.get('faq'):
+   schema_types.append('FAQPage')
+  check(d['@type'] in schema_types,name+': schema type')
   permitted_image=any(s in name for s in ('krainy-ta-mista-polskoiu','strany-i-goroda-na-polskom','falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika'))
   forbidden=['aggregateRating']+([] if permitted_image else ['image'])
   invented=[k for k in forbidden if k in d]

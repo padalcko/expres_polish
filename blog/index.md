@@ -24,6 +24,12 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## [Як пройти співбесіду польською мовою](https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/)
+
+Підготуйтеся до співбесіди в Польщі: 25 запитань роботодавця, приклади відповідей, корисні фрази та інтерактивний тест.
+
+[Читати статтю](https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/)
+
 ## [Як навчитися переказувати тексти польською мовою та підготуватися до усної частини TELC B1–B2](https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/)
 
 Навчіться переказувати польські тексти, формулювати власну думку та впевнено відповідати на запитання. Практична методика підготовки до TELC.
