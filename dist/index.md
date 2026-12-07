@@ -44,6 +44,54 @@ Expres Polish допомагає заговорити польською впе�
 
 Практичний підхід до польської мови, невеликі групи та підтримка під час навчання.
 
+## Наші викладачі
+
+Познайомтеся з командою Expres Polish.
+
+### Дарія
+
+Досвід з 2018 року
+
+[Детальніше](https://expres-polish.pl/nasha-komanda/#person-daria)
+
+### Нікола
+
+Досвід з 2016 року
+
+[Детальніше](https://expres-polish.pl/nasha-komanda/#person-nikola)
+
+### Оля
+
+Досвід з 2016 року
+
+[Детальніше](https://expres-polish.pl/nasha-komanda/#person-ola)
+
+### Світлана Загвоздкіна
+
+20 років досвіду
+
+[Детальніше](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)
+
+### Віка
+
+Досвід з 2018 року
+
+[Детальніше](https://expres-polish.pl/nasha-komanda/#teachers)
+
+### Катажина
+
+Досвід з 2020 року
+
+[Детальніше](https://expres-polish.pl/nasha-komanda/#teachers)
+
+### Анна
+
+Досвід з 2021 року
+
+[Детальніше](https://expres-polish.pl/nasha-komanda/#teachers)
+
+[Усі викладачі школи](https://expres-polish.pl/nasha-komanda/)
+
 ## Як проходить навчання
 
 Від першої консультації до системного навчання польської мови.
@@ -153,6 +201,36 @@ Expres Polish допомагає заговорити польською впе�
 Підготуватися до B1 можна офлайн у Вроцлаві або дистанційно онлайн.
 
 [Все про державний іспит B1](https://expres-polish.pl/derzhavnyi-ispyt-b1/)
+
+## Перевірте свою польську
+
+320 завдань · Безкоштовно · Без реєстрації
+
+### Пробний тест B1
+
+40 запитань · 30 хв
+
+[Розпочати](https://expres-polish.pl/testuvannia/b1/)
+
+### Пробний тест B2
+
+40 запитань · 35 хв
+
+[Розпочати](https://expres-polish.pl/testuvannia/b2/)
+
+### Визначення рівня
+
+A1–B2 · 40 запитань
+
+[Розпочати](https://expres-polish.pl/testuvannia/vyznachennia-rivnia/)
+
+### Польська за 5 хвилин
+
+10 запитань
+
+[Розпочати](https://expres-polish.pl/testuvannia/shvydkyi-test/)
+
+[Усі онлайн-тести](https://expres-polish.pl/testuvannia/)
 
 ## Відгуки студентів
 

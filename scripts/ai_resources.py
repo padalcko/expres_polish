@@ -186,8 +186,25 @@ def learning_summary(p, metadata):
     return [labels[key] if value is True else f'{labels[key]}: {value}' for key, value in metadata.items()]
 
 
+def home_navigation(p):
+    sections = []
+    for node in p['main'].all('section'):
+        if 'data-home-navigation' not in node.attrs:
+            continue
+        hub = next(link for link in node.all('a') if 'data-home-hub' in link.attrs)
+        sections.append({
+            'title': next(node.all('h2')).text(),
+            'url': absolute(hub.attrs['href'], p['canonical']),
+            'items': [{'title': next(card.all('h3')).text(),
+                       'url': absolute(next(card.all('a')).attrs['href'], p['canonical'])}
+                      for card in node.all('article')],
+        })
+    return sections
+
+
 def outputs():
     pages=discover(); out={}; catalog=[]
+    navigation = {p['canonical']: home_navigation(p) for p in pages}
     for p in pages:
         learning = learning_metadata(p)
         md=markdown(p)
@@ -198,7 +215,8 @@ def outputs():
         out[p['path'].as_posix()]=integrate(p['source'],p['path'])
         catalog.append({'url':p['canonical'],'markdown':p['md'],'language':p['lang'],'title':p['title'],'description':p['meta'].get('description',''),'alternates':p['alternates'],'content_sha256':hashlib.sha256(md.encode()).hexdigest(),
                         **{key: p['article'][key] for key in ARTICLE_FIELDS if key in p['article']}, **learning,
-                        **(p['testing'] or {})})
+                        **(p['testing'] or {}),
+                        **({'homeNavigation': navigation[p['canonical']]} if navigation[p['canonical']] else {})})
     llms='# Expres Polish\n\n> Polish language school in Wrocław and online. Website languages: Ukrainian and Russian.\n\nCanonical HTML pages are the source of truth. Markdown preserves their language and public text; navigation, forms and interactive controls are omitted. Course enrolment is not exam registration.\n\n'
     for lang,label in [('uk','Українською'),('ru','На русском')]:
         llms+='## '+label+'\n\n'
@@ -215,6 +233,8 @@ def outputs():
                     value = f'[{name}]({value["url"]}) (`{value["@id"]}`)' if value['@type'] == 'Person' else name
                 article_info.append(f'{ARTICLE_LABELS[lang][key]}: {value}')
             article_info.extend(learning_summary(p, learning_metadata(p)))
+            article_info.extend(f'[{section["title"]}]({section["url"]})'
+                                for section in navigation[p['canonical']])
             suffix = ' (' + ', '.join(article_info) + ')' if article_info else ''
             llms+=f'- [{p["title"]}]({p["md"]}): {p["meta"].get("description", "")}{suffix}\n'
         llms+='\n'

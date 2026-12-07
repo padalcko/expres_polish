@@ -172,6 +172,7 @@
       {
         "@context": "https://schema.org",
         "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
         "taxID": "8992926465",
         "identifier": {
           "@type": "PropertyValue",
@@ -192,6 +193,81 @@
         "sameAs": ["https://www.instagram.com/expres.polish"]
       }
     </script>
+      <!-- HOME NAVIGATION ASSETS -->
+    <link rel="stylesheet" href="/styles/home-navigation.css">
+    <script defer src="/scripts/home-navigation.js"></script>
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://expres-polish.pl/#webpage",
+      "url": "https://expres-polish.pl/",
+      "inLanguage": "uk",
+      "about": {
+        "@id": "https://expres-polish.pl/#organization"
+      },
+      "mentions": [
+        {
+          "@id": "https://expres-polish.pl/#person-daria"
+        },
+        {
+          "@id": "https://expres-polish.pl/#person-nikola"
+        },
+        {
+          "@id": "https://expres-polish.pl/#person-ola"
+        },
+        {
+          "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina"
+        },
+        {
+          "@id": "https://expres-polish.pl/#person-vika"
+        },
+        {
+          "@id": "https://expres-polish.pl/#person-katarzyna"
+        },
+        {
+          "@id": "https://expres-polish.pl/#person-anna"
+        },
+        {
+          "@id": "https://expres-polish.pl/#home-tests-title"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://expres-polish.pl/#home-tests-title",
+      "name": "Перевірте свою польську",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Пробний тест B1",
+          "url": "https://expres-polish.pl/testuvannia/b1/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Пробний тест B2",
+          "url": "https://expres-polish.pl/testuvannia/b2/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Визначення рівня",
+          "url": "https://expres-polish.pl/testuvannia/vyznachennia-rivnia/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Польська за 5 хвилин",
+          "url": "https://expres-polish.pl/testuvannia/shvydkyi-test/"
+        }
+      ]
+    }
+  ]
+}</script>
+      <!-- /HOME NAVIGATION ASSETS -->
       <!-- AI resources: generated -->
 <link rel="alternate" type="text/markdown" href="/index.md">
 <link rel="describedby" href="/llms.txt">
@@ -726,6 +802,67 @@
         </div>
       </section>
 
+      <!-- HOME NAVIGATION TEACHERS -->
+      <section class="section section--soft home-nav" data-home-navigation="teachers" aria-labelledby="home-teachers-title">
+        <div class="container">
+          <h2 class="section__title" id="home-teachers-title">Наші викладачі</h2>
+          <p class="section__subtitle">Познайомтеся з командою Expres Polish.</p>
+          <div class="home-nav-carousel">
+          <div class="cards home-nav-list" id="home-teacher-list">
+            <article class="card card__front home-nav-card">
+              <span class="card__icon" aria-hidden="true"><img src="/img/home-teachers/Daria.webp" alt="" width="224" height="224" loading="lazy" decoding="async"></span>
+              <h3 class="card__title" id="home-person-daria">Дарія</h3>
+              <p>Досвід з 2018 року</p>
+              <a class="home-nav-link" href="/nasha-komanda/#person-daria" data-home-item="person-daria" aria-labelledby="home-person-daria-action home-person-daria"><span id="home-person-daria-action">Детальніше</span><span aria-hidden="true"> →</span></a>
+            </article>
+            <article class="card card__front home-nav-card">
+              <span class="card__icon" aria-hidden="true"><img src="/img/home-teachers/Nikola.webp" alt="" width="224" height="224" loading="lazy" decoding="async"></span>
+              <h3 class="card__title" id="home-person-nikola">Нікола</h3>
+              <p>Досвід з 2016 року</p>
+              <a class="home-nav-link" href="/nasha-komanda/#person-nikola" data-home-item="person-nikola" aria-labelledby="home-person-nikola-action home-person-nikola"><span id="home-person-nikola-action">Детальніше</span><span aria-hidden="true"> →</span></a>
+            </article>
+            <article class="card card__front home-nav-card">
+              <span class="card__icon" aria-hidden="true"><img src="/img/home-teachers/Ola.webp" alt="" width="224" height="224" loading="lazy" decoding="async"></span>
+              <h3 class="card__title" id="home-person-ola">Оля</h3>
+              <p>Досвід з 2016 року</p>
+              <a class="home-nav-link" href="/nasha-komanda/#person-ola" data-home-item="person-ola" aria-labelledby="home-person-ola-action home-person-ola"><span id="home-person-ola-action">Детальніше</span><span aria-hidden="true"> →</span></a>
+            </article>
+            <article class="card card__front home-nav-card">
+              <span class="card__icon" aria-hidden="true"><img src="/img/home-teachers/svitlana-zahvozdkina.webp" alt="" width="224" height="224" loading="lazy" decoding="async"></span>
+              <h3 class="card__title" id="home-person-svitlana-zahvozdkina">Світлана Загвоздкіна</h3>
+              <p>20 років досвіду</p>
+              <a class="home-nav-link" href="/nasha-komanda/#person-svitlana-zahvozdkina" data-home-item="person-svitlana-zahvozdkina" aria-labelledby="home-person-svitlana-zahvozdkina-action home-person-svitlana-zahvozdkina"><span id="home-person-svitlana-zahvozdkina-action">Детальніше</span><span aria-hidden="true"> →</span></a>
+            </article>
+            <article class="card card__front home-nav-card">
+              <span class="card__icon" aria-hidden="true"><img src="/img/home-teachers/Vika.webp" alt="" width="224" height="224" loading="lazy" decoding="async"></span>
+              <h3 class="card__title" id="home-person-vika">Віка</h3>
+              <p>Досвід з 2018 року</p>
+              <a class="home-nav-link" href="/nasha-komanda/#teachers" data-home-item="person-vika" aria-labelledby="home-person-vika-action home-person-vika"><span id="home-person-vika-action">Детальніше</span><span aria-hidden="true"> →</span></a>
+            </article>
+            <article class="card card__front home-nav-card">
+              <span class="card__icon" aria-hidden="true"><img src="/img/home-teachers/Kasia.webp" alt="" width="224" height="224" loading="lazy" decoding="async"></span>
+              <h3 class="card__title" id="home-person-katarzyna">Катажина</h3>
+              <p>Досвід з 2020 року</p>
+              <a class="home-nav-link" href="/nasha-komanda/#teachers" data-home-item="person-katarzyna" aria-labelledby="home-person-katarzyna-action home-person-katarzyna"><span id="home-person-katarzyna-action">Детальніше</span><span aria-hidden="true"> →</span></a>
+            </article>
+            <article class="card card__front home-nav-card">
+              <span class="card__icon" aria-hidden="true"><img src="/img/home-teachers/Anna.webp" alt="" width="224" height="224" loading="lazy" decoding="async"></span>
+              <h3 class="card__title" id="home-person-anna">Анна</h3>
+              <p>Досвід з 2021 року</p>
+              <a class="home-nav-link" href="/nasha-komanda/#teachers" data-home-item="person-anna" aria-labelledby="home-person-anna-action home-person-anna"><span id="home-person-anna-action">Детальніше</span><span aria-hidden="true"> →</span></a>
+            </article>
+          </div>
+          <div class="home-nav-controls" hidden>
+            <button class="btn btn--ghost" type="button" aria-label="Попередній викладач" aria-controls="home-teacher-list" data-home-scroll="previous"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+            <button class="btn btn--ghost" type="button" aria-label="Наступний викладач" aria-controls="home-teacher-list" data-home-scroll="next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+          </div>
+          </div>
+          <div class="home-nav-cta">
+            <a class="btn btn--primary" href="/nasha-komanda/" data-home-hub>Усі викладачі школи</a>
+          </div>
+        </div>
+      </section>
+      <!-- /HOME NAVIGATION TEACHERS -->
       <!-- =====================================================
       HOW
       ====================================================== -->
@@ -962,6 +1099,43 @@
         </div>
       </section>
 
+      <!-- HOME NAVIGATION TESTS -->
+      <section class="section home-nav" data-home-navigation="tests" aria-labelledby="home-tests-title">
+        <div class="container">
+          <h2 class="section__title" id="home-tests-title">Перевірте свою польську</h2>
+          <p class="section__subtitle">320 завдань · Безкоштовно · Без реєстрації</p>
+          <div class="steps home-nav-list">
+            <article class="step home-nav-card">
+              <span class="step__number" aria-hidden="true"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c3 3 9 3 12 0v-5m4-2v7"/></svg></span>
+              <h3 class="step__title" id="home-b1">Пробний тест B1</h3>
+              <p class="step__text">40 запитань · 30 хв</p>
+              <a class="home-nav-link" href="/testuvannia/b1/" data-home-item="b1" aria-labelledby="home-b1-action home-b1"><span id="home-b1-action">Розпочати</span><span aria-hidden="true"> →</span></a>
+            </article>
+            <article class="step home-nav-card">
+              <span class="step__number" aria-hidden="true"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c3 3 9 3 12 0v-5m4-2v7"/></svg></span>
+              <h3 class="step__title" id="home-b2">Пробний тест B2</h3>
+              <p class="step__text">40 запитань · 35 хв</p>
+              <a class="home-nav-link" href="/testuvannia/b2/" data-home-item="b2" aria-labelledby="home-b2-action home-b2"><span id="home-b2-action">Розпочати</span><span aria-hidden="true"> →</span></a>
+            </article>
+            <article class="step home-nav-card">
+              <span class="step__number" aria-hidden="true"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21v-7h4v7Zm7 0V9h4v12Zm7 0V3h4v18Z"/></svg></span>
+              <h3 class="step__title" id="home-placement">Визначення рівня</h3>
+              <p class="step__text">A1–B2 · 40 запитань</p>
+              <a class="home-nav-link" href="/testuvannia/vyznachennia-rivnia/" data-home-item="placement" aria-labelledby="home-placement-action home-placement"><span id="home-placement-action">Розпочати</span><span aria-hidden="true"> →</span></a>
+            </article>
+            <article class="step home-nav-card">
+              <span class="step__number" aria-hidden="true"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h8l-1 8 11-12h-8l1-8Z"/></svg></span>
+              <h3 class="step__title" id="home-quick">Польська за 5 хвилин</h3>
+              <p class="step__text">10 запитань</p>
+              <a class="home-nav-link" href="/testuvannia/shvydkyi-test/" data-home-item="quick" aria-labelledby="home-quick-action home-quick"><span id="home-quick-action">Розпочати</span><span aria-hidden="true"> →</span></a>
+            </article>
+          </div>
+          <div class="home-nav-cta">
+            <a class="btn btn--primary" href="/testuvannia/" data-home-hub>Усі онлайн-тести</a>
+          </div>
+        </div>
+      </section>
+      <!-- /HOME NAVIGATION TESTS -->
       <!-- =====================================================
       MODAL
       ====================================================== -->

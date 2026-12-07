@@ -18,7 +18,65 @@
         "ru": "https://expres-polish.pl/ru/",
         "x-default": "https://expres-polish.pl/"
       },
-      "content_sha256": "664ab8b06acefcbf1bd94fafb979bc5f4b092b7022bb47fae971696bed58e5ca"
+      "content_sha256": "64a691e494ed08c51951ee77807641ede3cdfe53070163584912ff8944d62dc6",
+      "homeNavigation": [
+        {
+          "title": "Наші викладачі",
+          "url": "https://expres-polish.pl/nasha-komanda/",
+          "items": [
+            {
+              "title": "Дарія",
+              "url": "https://expres-polish.pl/nasha-komanda/#person-daria"
+            },
+            {
+              "title": "Нікола",
+              "url": "https://expres-polish.pl/nasha-komanda/#person-nikola"
+            },
+            {
+              "title": "Оля",
+              "url": "https://expres-polish.pl/nasha-komanda/#person-ola"
+            },
+            {
+              "title": "Світлана Загвоздкіна",
+              "url": "https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina"
+            },
+            {
+              "title": "Віка",
+              "url": "https://expres-polish.pl/nasha-komanda/#teachers"
+            },
+            {
+              "title": "Катажина",
+              "url": "https://expres-polish.pl/nasha-komanda/#teachers"
+            },
+            {
+              "title": "Анна",
+              "url": "https://expres-polish.pl/nasha-komanda/#teachers"
+            }
+          ]
+        },
+        {
+          "title": "Перевірте свою польську",
+          "url": "https://expres-polish.pl/testuvannia/",
+          "items": [
+            {
+              "title": "Пробний тест B1",
+              "url": "https://expres-polish.pl/testuvannia/b1/"
+            },
+            {
+              "title": "Пробний тест B2",
+              "url": "https://expres-polish.pl/testuvannia/b2/"
+            },
+            {
+              "title": "Визначення рівня",
+              "url": "https://expres-polish.pl/testuvannia/vyznachennia-rivnia/"
+            },
+            {
+              "title": "Польська за 5 хвилин",
+              "url": "https://expres-polish.pl/testuvannia/shvydkyi-test/"
+            }
+          ]
+        }
+      ]
     },
     {
       "url": "https://expres-polish.pl/blog/",
@@ -611,7 +669,65 @@
         "ru": "https://expres-polish.pl/ru/",
         "x-default": "https://expres-polish.pl/"
       },
-      "content_sha256": "01a298533d66c6517f04d752cef15c4a5a20971a9ff8ab1261193951ca60f3c4"
+      "content_sha256": "1ae3db1a1de671171770740dba68364bf887e85f062821093ff8ebeb55950705",
+      "homeNavigation": [
+        {
+          "title": "Наши преподаватели",
+          "url": "https://expres-polish.pl/ru/nasha-komanda/",
+          "items": [
+            {
+              "title": "Дарья",
+              "url": "https://expres-polish.pl/ru/nasha-komanda/#person-daria"
+            },
+            {
+              "title": "Никола",
+              "url": "https://expres-polish.pl/ru/nasha-komanda/#person-nikola"
+            },
+            {
+              "title": "Оля",
+              "url": "https://expres-polish.pl/ru/nasha-komanda/#person-ola"
+            },
+            {
+              "title": "Светлана Загвоздкина",
+              "url": "https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina"
+            },
+            {
+              "title": "Вика",
+              "url": "https://expres-polish.pl/ru/nasha-komanda/#teachers"
+            },
+            {
+              "title": "Катажина",
+              "url": "https://expres-polish.pl/ru/nasha-komanda/#teachers"
+            },
+            {
+              "title": "Анна",
+              "url": "https://expres-polish.pl/ru/nasha-komanda/#teachers"
+            }
+          ]
+        },
+        {
+          "title": "Проверьте свой польский",
+          "url": "https://expres-polish.pl/ru/testirovanie/",
+          "items": [
+            {
+              "title": "Пробный тест B1",
+              "url": "https://expres-polish.pl/ru/testirovanie/b1/"
+            },
+            {
+              "title": "Пробный тест B2",
+              "url": "https://expres-polish.pl/ru/testirovanie/b2/"
+            },
+            {
+              "title": "Определение уровня",
+              "url": "https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/"
+            },
+            {
+              "title": "Польский за 5 минут",
+              "url": "https://expres-polish.pl/ru/testirovanie/bystryy-test/"
+            }
+          ]
+        }
+      ]
     },
     {
       "url": "https://expres-polish.pl/ru/blog/",

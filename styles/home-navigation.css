@@ -1,0 +1,125 @@
+.section.home-nav { padding-block: clamp(20px, 2vw, 24px); }
+.home-nav .section__subtitle { margin-bottom: 18px; }
+
+.home-nav-carousel { position: relative; }
+#home-teacher-list {
+  --visible-teachers: 1;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% + 24px) / var(--visible-teachers) - 24px);
+  grid-template-rows: repeat(4, auto);
+  row-gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+#home-teacher-list::-webkit-scrollbar { display: none; }
+#home-teacher-list > .home-nav-card {
+  inset: auto;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  justify-content: stretch;
+  padding: 12px;
+  scroll-snap-align: start;
+}
+#home-teacher-list > .home-nav-card:hover {
+  transform: none;
+  border-color: #00b8c8;
+  box-shadow: none;
+}
+.home-nav .card__icon { margin: 0; }
+
+.home-nav-controls:not([hidden]) {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+.home-nav-controls .btn {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: #fff;
+}
+.home-nav-controls button:disabled { opacity: .45; cursor: default; }
+.home-nav-controls button:disabled:hover {
+  color: #0a4d8c;
+  border-color: #d9e6f3;
+}
+.home-nav-controls button:focus-visible { outline: 2px solid #0a4d8c; outline-offset: 2px; }
+
+.home-nav .home-nav-card {
+  position: relative;
+  display: grid;
+  align-items: start;
+  justify-items: center;
+  min-width: 0;
+  gap: 4px;
+  text-align: center;
+}
+.home-nav .home-nav-card h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.home-nav .steps {
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: 1fr;
+}
+.home-nav .step {
+  grid-template-rows: auto 1fr auto auto;
+  padding: 16px clamp(16px, 2vw, 24px);
+}
+.home-nav .step__number {
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+.home-nav .step__number svg { width: 22px; height: 22px; }
+.home-nav-link {
+  border-radius: inherit;
+  color: #0a4d8c;
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+.home-nav-card:hover .home-nav-link,
+.home-nav-link:focus-visible { text-decoration: underline; }
+.home-nav-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+.home-nav-link:focus-visible { outline: none; }
+.home-nav-link:focus-visible::after { outline: 2px solid #0a4d8c; outline-offset: -3px; }
+.home-nav-cta { display: flex; justify-content: center; margin-top: 16px; }
+
+@media (max-width: 659px) {
+  .home-nav .card__icon { width: 88px; height: 88px; }
+}
+@media (min-width: 380px) {
+  #home-teacher-list { --visible-teachers: 2; }
+  .home-nav .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 660px) {
+  #home-teacher-list { --visible-teachers: 3; }
+}
+@media (min-width: 1024px) {
+  #home-teacher-list { --visible-teachers: 4; }
+  .home-nav .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 1280px) {
+  .home-nav-controls:not([hidden]) {
+    position: absolute;
+    inset-inline: -48px;
+    top: 50%;
+    z-index: 1;
+    justify-content: space-between;
+    margin: 0;
+    transform: translateY(-50%);
+    pointer-events: none;
+  }
+  .home-nav-controls .btn { pointer-events: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #home-teacher-list { scroll-behavior: auto; }
+}
