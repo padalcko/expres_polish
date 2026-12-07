@@ -89,7 +89,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "820702db44658f98ea5d15cee153d0e16d65118ca5c145141f851e112fb8a34f"
+      "content_sha256": "ad548390679a4272843fddfa8bfb4a04a1e36247fc956c7a6572b3d397480283"
     },
     {
       "url": "https://expres-polish.pl/blog/b1-chy-telc-2026/",
@@ -186,6 +186,146 @@
       },
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/onlain-testy-polskoi-movy/",
+      "markdown": "https://expres-polish.pl/blog/onlain-testy-polskoi-movy/index.md",
+      "language": "uk",
+      "title": "Вивчайте, практикуйте, перевіряйте себе: Expres Polish запускає центр онлайн-тестування польської мови",
+      "description": "Expres Polish у співпраці з Raccoon SEO Studio створила безкоштовний центр онлайн-тестування польської мови. Платформа містить 320 навчальних завдань рівнів A1–B2, пробні тести B1 і B2, визначення рівня та короткі щоденні тренування. Тестування доступне без реєстрації та може використовуватися для самоперевірки й додаткової підготовки до державного іспиту B1 та TELC.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/onlain-testy-polskoi-movy/",
+        "ru": "https://expres-polish.pl/ru/blog/onlain-testy-polskogo-yazyka/",
+        "x-default": "https://expres-polish.pl/blog/onlain-testy-polskoi-movy/"
+      },
+      "content_sha256": "9b9ab3518537b5d2742416797d27f8165dcf1fc0651e828f5f461bedade1d3fe",
+      "author": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "id": "testing-launch",
+      "type": "BlogPosting",
+      "articleSection": "Новини школи",
+      "about": [
+        "Польська мова",
+        "Онлайн-тестування",
+        "Визначення рівня володіння польською мовою",
+        "Підготовка до державного іспиту B1",
+        "Підготовка до TELC"
+      ],
+      "mentions": [
+        {
+          "@type": "Organization",
+          "name": "Raccoon SEO Studio",
+          "url": "https://raccoon-studio.com.ua/"
+        },
+        {
+          "@id": "https://expres-polish.pl/testuvannia/#webpage",
+          "url": "https://expres-polish.pl/testuvannia/"
+        }
+      ],
+      "relatedResources": [
+        {
+          "url": "https://expres-polish.pl/testuvannia/b1/",
+          "title": "Пробний тест з польської мови B1"
+        },
+        {
+          "url": "https://expres-polish.pl/derzhavnyi-ispyt-b1/",
+          "title": "державного сертифікаційного іспиту B1"
+        },
+        {
+          "url": "https://expres-polish.pl/telc-polskyi/",
+          "title": "іспиту TELC"
+        },
+        {
+          "url": "https://expres-polish.pl/testuvannia/b2/",
+          "title": "Пробний тест з польської мови B2"
+        },
+        {
+          "url": "https://expres-polish.pl/testuvannia/vyznachennia-rivnia/",
+          "title": "Визначення рівня польської мови"
+        },
+        {
+          "url": "https://expres-polish.pl/#programs",
+          "title": "мовного курсу"
+        },
+        {
+          "url": "https://expres-polish.pl/testuvannia/shvydkyi-test/",
+          "title": "Польська за 5 хвилин"
+        },
+        {
+          "url": "https://expres-polish.pl/nasha-komanda/",
+          "title": "викладачів"
+        },
+        {
+          "url": "https://expres-polish.pl/blog/",
+          "title": "тематичні навчальні матеріали"
+        },
+        {
+          "url": "https://expres-polish.pl/testuvannia/",
+          "title": "Центр онлайн-тестування"
+        }
+      ],
+      "faq": [
+        {
+          "@type": "Question",
+          "name": "Чи безкоштовні онлайн-тести польської мови?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Усі доступні онлайн-тести Expres Polish можна проходити безкоштовно та без реєстрації."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна проходити один тест декілька разів?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Повторне проходження тестів допомагає закріплювати матеріал, аналізувати помилки та спостерігати за власним прогресом."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна визначити свій рівень польської мови онлайн?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. У нашому центрі тестування доступний спеціальний тест для орієнтовного визначення рівня від A1 до B2. Для повної оцінки мовних навичок рекомендуємо також консультацію викладача."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи підходять тести для підготовки до TELC та державного іспиту B1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так, як додатковий інструмент самопідготовки. Вони допомагають тренувати розуміння текстів, граматику та словниковий запас, але не замінюють комплексної підготовки до офіційного іспиту."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна проходити тести зі смартфона?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Центр онлайн-тестування адаптований для комп'ютерів, планшетів та смартфонів."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Коли я отримаю результат тестування?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Результат доступний одразу після завершення тесту. Для його отримання не потрібно залишати контактні дані."
+          }
+        }
+      ]
     },
     {
       "url": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/",
@@ -740,7 +880,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "dedac1aa5899d36701ef6423099f194b4f9523bd1c574a2aff07afbe497cb650"
+      "content_sha256": "e0258c202eb314c654f5e00edd5e86c2ca23bfca59dbbd384273b12a405869df"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/",
@@ -965,6 +1105,146 @@
       },
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/onlain-testy-polskogo-yazyka/",
+      "markdown": "https://expres-polish.pl/ru/blog/onlain-testy-polskogo-yazyka/index.md",
+      "language": "ru",
+      "title": "Изучайте, практикуйтесь, проверяйте себя: Expres Polish запускает центр онлайн-тестирования польского языка",
+      "description": "Expres Polish в сотрудничестве с Raccoon SEO Studio создала бесплатный центр онлайн-тестирования польского языка. Платформа содержит 320 учебных заданий уровней A1–B2, пробные тесты B1 и B2, определение уровня и короткие ежедневные тренировки. Тестирование доступно без регистрации и может использоваться для самопроверки и дополнительной подготовки к государственному экзамену B1 и TELC.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/onlain-testy-polskoi-movy/",
+        "ru": "https://expres-polish.pl/ru/blog/onlain-testy-polskogo-yazyka/",
+        "x-default": "https://expres-polish.pl/blog/onlain-testy-polskoi-movy/"
+      },
+      "content_sha256": "cf67e3c775f62f4b3b64c3c1aafd5c519ad716c8f2a13fe5572b5aec862a05f3",
+      "author": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "id": "testing-launch",
+      "type": "BlogPosting",
+      "articleSection": "Новости школы",
+      "about": [
+        "Польский язык",
+        "Онлайн-тестирование",
+        "Определение уровня владения польским языком",
+        "Подготовка к государственному экзамену B1",
+        "Подготовка к TELC"
+      ],
+      "mentions": [
+        {
+          "@type": "Organization",
+          "name": "Raccoon SEO Studio",
+          "url": "https://raccoon-studio.com.ua/"
+        },
+        {
+          "@id": "https://expres-polish.pl/ru/testirovanie/#webpage",
+          "url": "https://expres-polish.pl/ru/testirovanie/"
+        }
+      ],
+      "relatedResources": [
+        {
+          "url": "https://expres-polish.pl/ru/testirovanie/b1/",
+          "title": "Пробный тест по польскому языку B1"
+        },
+        {
+          "url": "https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/",
+          "title": "государственному сертификационному экзамену B1"
+        },
+        {
+          "url": "https://expres-polish.pl/ru/telc-polskij/",
+          "title": "экзамену TELC"
+        },
+        {
+          "url": "https://expres-polish.pl/ru/testirovanie/b2/",
+          "title": "Пробный тест по польскому языку B2"
+        },
+        {
+          "url": "https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/",
+          "title": "Определение уровня польского языка"
+        },
+        {
+          "url": "https://expres-polish.pl/ru/#programs",
+          "title": "языкового курса"
+        },
+        {
+          "url": "https://expres-polish.pl/ru/testirovanie/bystryy-test/",
+          "title": "Польский за 5 минут"
+        },
+        {
+          "url": "https://expres-polish.pl/ru/nasha-komanda/",
+          "title": "преподавателей"
+        },
+        {
+          "url": "https://expres-polish.pl/ru/blog/",
+          "title": "тематические учебные материалы"
+        },
+        {
+          "url": "https://expres-polish.pl/ru/testirovanie/",
+          "title": "Центр онлайн-тестирования"
+        }
+      ],
+      "faq": [
+        {
+          "@type": "Question",
+          "name": "Бесплатны ли онлайн-тесты по польскому языку?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Все доступные онлайн-тесты Expres Polish можно проходить бесплатно и без регистрации."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли проходить один тест несколько раз?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Повторное прохождение тестов помогает закреплять материал, анализировать ошибки и наблюдать за собственным прогрессом."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли определить свой уровень польского языка онлайн?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. В нашем центре тестирования доступен специальный тест для приблизительного определения уровня от A1 до B2. Для полной оценки языковых навыков рекомендуем также консультацию преподавателя."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Подходят ли тесты для подготовки к TELC и государственному экзамену B1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, в качестве дополнительного инструмента самостоятельной подготовки. Они помогают тренировать понимание текстов, грамматику и словарный запас, но не заменяют комплексной подготовки к официальному экзамену."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли проходить тесты со смартфона?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Центр онлайн-тестирования адаптирован для компьютеров, планшетов и смартфонов."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Когда я получу результат тестирования?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Результат доступен сразу после завершения теста. Для его получения не нужно оставлять контактные данные."
+          }
+        }
+      ]
     },
     {
       "url": "https://expres-polish.pl/ru/blog/podgotovka-k-b1/",

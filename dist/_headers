@@ -40,6 +40,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
+/blog/onlain-testy-polskoi-movy/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/blog/onlain-testy-polskoi-movy/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /blog/pidgotovka-do-telc-perekaz-tekstiv/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -177,6 +182,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/blog/onlain-testy-polskogo-yazyka/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/blog/onlain-testy-polskogo-yazyka/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
 /ru/blog/podgotovka-k-b1/index.md
   Content-Type: text/markdown; charset=utf-8

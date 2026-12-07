@@ -7,6 +7,7 @@ import re, json, hashlib
 import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://expres-polish.pl'
+TESTING_LAUNCH = json.loads((ROOT / 'content/blog/testing-launch.json').read_text())
 ARTICLE_LABELS = {
     'uk': {'author': 'Автор', 'editor': 'Редактор', 'publisher': 'Видавець',
            'datePublished': 'Опубліковано', 'dateModified': 'Оновлено'},
@@ -205,6 +206,8 @@ def home_navigation(p):
 def outputs():
     pages=discover(); out={}; catalog=[]
     navigation = {p['canonical']: home_navigation(p) for p in pages}
+    launch_locales = {BASE + '/' + TESTING_LAUNCH[lang]['path']: TESTING_LAUNCH[lang]
+                      for lang in ('uk', 'ru')}
     for p in pages:
         learning = learning_metadata(p)
         md=markdown(p)
@@ -213,8 +216,26 @@ def outputs():
             md = title + '\n\n' + ' · '.join(learning_summary(p,learning)) + '\n\n' + rest
         out[md_path(p['path']).as_posix()]=md
         out[p['path'].as_posix()]=integrate(p['source'],p['path'])
-        catalog.append({'url':p['canonical'],'markdown':p['md'],'language':p['lang'],'title':p['title'],'description':p['meta'].get('description',''),'alternates':p['alternates'],'content_sha256':hashlib.sha256(md.encode()).hexdigest(),
+        launch = launch_locales.get(p['canonical'])
+        article_details = {}
+        description = p['meta'].get('description', '')
+        if launch:
+            description = launch['catalog_description']
+            article = p['article']
+            faq = next(schema for schema in p['schemas'] if schema['@type'] == 'FAQPage')
+            prose = next(node for node in p['main'].all('div') if node.has('blog-prose'))
+            resources = {absolute(link.attrs['href'], p['canonical']): link.text()
+                         for link in prose.all('a') if link.attrs['href'].startswith('/')
+                         and 'data-testing-article' not in link.attrs}
+            article_details = {
+                'id': TESTING_LAUNCH['id'], 'type': article['@type'],
+                **{key: article[key] for key in ('articleSection', 'about', 'mentions')},
+                'relatedResources': [{'url': url, 'title': title} for url, title in resources.items()],
+                'faq': faq['mainEntity'],
+            }
+        catalog.append({'url':p['canonical'],'markdown':p['md'],'language':p['lang'],'title':p['title'],'description':description,'alternates':p['alternates'],'content_sha256':hashlib.sha256(md.encode()).hexdigest(),
                         **{key: p['article'][key] for key in ARTICLE_FIELDS if key in p['article']}, **learning,
+                        **article_details,
                         **(p['testing'] or {}),
                         **({'homeNavigation': navigation[p['canonical']]} if navigation[p['canonical']] else {})})
     llms='# Expres Polish\n\n> Polish language school in Wrocław and online. Website languages: Ukrainian and Russian.\n\nCanonical HTML pages are the source of truth. Markdown preserves their language and public text; navigation, forms and interactive controls are omitted. Course enrolment is not exam registration.\n\n'
@@ -236,7 +257,11 @@ def outputs():
             article_info.extend(f'[{section["title"]}]({section["url"]})'
                                 for section in navigation[p['canonical']])
             suffix = ' (' + ', '.join(article_info) + ')' if article_info else ''
-            llms+=f'- [{p["title"]}]({p["md"]}): {p["meta"].get("description", "")}{suffix}\n'
+            if launch := launch_locales.get(p['canonical']):
+                title, description = launch['llms_description'].split(': ', 1)
+                llms += f'- [{title}]({p["canonical"]}): {description}{suffix}\n'
+            else:
+                llms+=f'- [{p["title"]}]({p["md"]}): {p["meta"].get("description", "")}{suffix}\n'
         llms+='\n'
     llms+='## Resources\n\n- [Full text](https://expres-polish.pl/llms-full.txt)\n- [JSON catalog](https://expres-polish.pl/ai-catalog.json)\n- [HTML sitemap](https://expres-polish.pl/sitemap.xml)\n'
     out['llms.txt']=llms

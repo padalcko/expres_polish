@@ -24,6 +24,12 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## [Expres Polish запускает центр онлайн-тестирования польского языка](https://expres-polish.pl/ru/blog/onlain-testy-polskogo-yazyka/)
+
+Проверяйте свои знания польского языка бесплатно. Expres Polish представляет центр онлайн-тестирования с 320 заданиями, пробными тестами B1 и B2 и определением уровня A1–B2.
+
+[Читать статью](https://expres-polish.pl/ru/blog/onlain-testy-polskogo-yazyka/)
+
 ## [Как пройти собеседование на польском языке](https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/)
 
 Подготовьтесь к собеседованию в Польше: 25 вопросов работодателя, примеры ответов, полезные фразы и интерактивный тест.

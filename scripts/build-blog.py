@@ -7,12 +7,14 @@ from html import escape
 from functools import lru_cache
 import json,re,sys
 sys.dont_write_bytecode=True
-from ai_resources import ARTICLE_LABELS, Parser, integrate, strip_integration
+from ai_resources import ARTICLE_LABELS, TESTING_LAUNCH, Parser, integrate, strip_integration
 from url_routes import clean_path, html_path, redirects
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://expres-polish.pl'
 PUBLISHER = {'@type': 'EducationalOrganization', '@id': BASE+'/#organization', 'name': 'Expres Polish', 'url': BASE+'/'}
+SCHOOL_BYLINE_IMAGE = '/img/nasha-komanda/expres-polish-byline.png'
 ARTICLES=[
+ TESTING_LAUNCH,
  {'id': 'job-interview', 'author': 'person-daria', 'published': '2026-12-07', 'level': 'A2–B1', 'faq': True, 'interactive': True, 'widget': 'job-interview',
   'uk': {'path': 'blog/rozmova-na-spivbesidi-polskoiu/', 'title': 'Як пройти співбесіду польською мовою: 25 запитань роботодавця та готові відповіді', 'seo': 'Співбесіда польською: 25 запитань і відповідей', 'description': 'Як пройти співбесіду польською мовою? 25 запитань роботодавця, готові відповіді, професійна лексика, діалог та інтерактивний тест A2–B1.', 'card_title': 'Як пройти співбесіду польською мовою', 'card': 'Підготуйтеся до співбесіди в Польщі: 25 запитань роботодавця, приклади відповідей, корисні фрази та інтерактивний тест.', 'category': 'Практична польська мова'},
   'ru': {'path': 'ru/blog/sobesedovanie-na-polskom-yazyke/', 'title': 'Как пройти собеседование на польском языке: 25 вопросов работодателя и готовые ответы', 'seo': 'Собеседование на польском: 25 вопросов и ответов', 'description': 'Как пройти собеседование на польском языке? 25 вопросов работодателя, примеры ответов, профессиональная лексика, диалог и интерактивный тест A2–B1.', 'card_title': 'Как пройти собеседование на польском языке', 'card': 'Подготовьтесь к собеседованию в Польше: 25 вопросов работодателя, примеры ответов, полезные фразы и интерактивный тест.', 'category': 'Практический польский язык'}},
@@ -82,6 +84,8 @@ def team_profiles(lang):
 
 
 def article_credit(lang, item):
+    if item[lang].get('byline'):
+        return {'author': PUBLISHER}
     return {'author': team_profiles(lang)[item['author']]}
 
 
@@ -92,19 +96,23 @@ def article_dates(lang, item):
     return {key: value for key, value in (('datePublished', published), ('dateModified', modified)) if value}
 
 
-def article_byline(lang, author, dates):
+def article_byline(lang, author, dates, byline=None):
     labels = ARTICLE_LABELS[lang]
-    name = escape(author['name'])
-    photo = escape(author['image'].removeprefix(BASE), quote=True)
+    name = escape(byline or author['name'])
+    photo = SCHOOL_BYLINE_IMAGE if byline else escape(author['image'].removeprefix(BASE), quote=True)
     url = escape(author['url'].removeprefix(BASE), quote=True)
-    title = escape(author['jobTitle'])
-    lines = [f'<p>{labels["author"]}: <a href="{url}" rel="author">{name}</a></p>', f'<p>{title}</p>']
+    if byline:
+        url = LOCALES[lang]['root']
+    lines = [f'<p>{labels["author"]}: <a href="{url}" rel="author">{name}</a></p>']
+    if job_title := author.get('jobTitle'):
+        lines.append(f'<p>{escape(job_title)}</p>')
     for key, date in dates.items():
         if key == 'dateModified' and date == dates.get('datePublished'):
             continue
         display = '.'.join(reversed(date.split('-')))
         lines.append(f'<p>{labels[key]}: <time datetime="{date}">{display}</time></p>')
-    return (f'<div class="blog-byline blog-byline__person">'
+    school_class = ' blog-byline__school' if byline else ''
+    return (f'<div class="blog-byline blog-byline__person{school_class}">'
             f'<img src="{photo}" alt="" width="56" height="56">'
             f'<div>{"".join(lines)}</div></div>')
 
@@ -135,7 +143,7 @@ def render(lang, item=None):
  head+='\n<meta name="description" content="'+escape(desc,quote=True)+'">\n<link rel="canonical" href="'+url+'">\n<link rel="stylesheet" href="/styles/blog.css">\n'
  for l,u in pairs.items():head+=f'<link rel="alternate" hreflang="{l}" href="{u}">\n'
  head+=f'<link rel="alternate" hreflang="x-default" href="{pairs["uk"]}">\n'
- for k,v in {'type':'article' if item else 'website','locale':'uk_UA' if lang=='uk' else 'ru_RU','locale:alternate':'ru_RU' if lang=='uk' else 'uk_UA','site_name':'Expres Polish','title':data['seo'],'description':desc,'url':url}.items():head+=f'<meta property="og:{k}" content="{escape(v,quote=True)}">\n'
+ for k,v in {'type':'article' if item else 'website','locale':'uk_UA' if lang=='uk' else 'ru_RU','locale:alternate':'ru_RU' if lang=='uk' else 'uk_UA','site_name':'Expres Polish','title':data.get('og_title',data['seo']),'description':data.get('og_description',desc),'url':url}.items():head+=f'<meta property="og:{k}" content="{escape(v,quote=True)}">\n'
  crumbs=[(cfg['home'],BASE+cfg['root']),('Блог',BASE+'/'+cfg['index'])]
  if item:crumbs.append((title,url))
  head+=ld({'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':n,'item':u} for i,(n,u) in enumerate(crumbs)]})
@@ -147,7 +155,7 @@ def render(lang, item=None):
   schema.update(headline=title,mainEntityOfPage=url,isPartOf={'@id':BASE+'/'+cfg['index']+'#blog'},articleSection=data['category'],publisher=PUBLISHER,**dates,**credits)
   if item.get('level'):
    schema['educationalLevel']=item['level']
-  head+=f'<meta name="author" content="{escape(author["name"],quote=True)}">\n'
+  head+=f'<meta name="author" content="{escape(data.get("byline",author["name"]),quote=True)}">\n'
   head+=f'<meta property="article:author" content="{escape(author["url"],quote=True)}">\n'
   for key, prop in (('datePublished','published_time'),('dateModified','modified_time')):
    if key in dates:
@@ -164,6 +172,13 @@ def render(lang, item=None):
    schema['audio']={'@type':'AudioObject','name':'Чому ми розуміємо польську мову, але не говоримо?','description':'Додатковий аудіоматеріал про труднощі переходу від розуміння іноземної мови до активного мовлення.','contentUrl':BASE+'/audio/chomu-my-rozumiyemo-movu-ale-movchymo.m4a','encodingFormat':'audio/mp4','inLanguage':'uk'}
  if item and item.get("created"):
   schema["dateCreated"]=item["created"]
+ if item and (hub := data.get('testing_center')):
+  hub_url = BASE + hub
+  schema.update(about=data['about'], mentions=[
+   {'@type':'Organization','name':'Raccoon SEO Studio','url':'https://raccoon-studio.com.ua/'},
+   {'@id':hub_url+'#webpage','url':hub_url},
+  ])
+  head+=f'<meta property="og:image" content="{BASE}/img/og-image.jpg">\n'
  if item and item['id'] not in ('geography','false-friends','b1','compare'):
   for k,v in {'card':'summary','title':data['seo'],'description':desc}.items():head+=f'<meta name="twitter:{k}" content="{escape(v,quote=True)}">\n'
  if item and item.get("interactive"):
@@ -193,11 +208,14 @@ def render(lang, item=None):
   body=(ROOT/'content/blog'/f'{item["id"]}-{lang}.html').read_text()
   if item.get('faq'):
    head+=ld(faq_schema(body,lang))
-  main=f'<div class="container"><div class="blog-reading">{breadcrumb}<article><header class="blog-intro"><p class="blog-category">{data["category"]}</p><h1>{escape(title)}</h1>{article_byline(lang,author,dates)}</header><div class="blog-prose">{body}</div></article><p class="blog-back"><a href="/{cfg["index"]}">{cfg["back"]}</a></p></div></div>'
+  main=f'<div class="container"><div class="blog-reading">{breadcrumb}<article><header class="blog-intro"><p class="blog-category">{data["category"]}</p><h1>{escape(title)}</h1>{article_byline(lang,author,dates,data.get("byline"))}</header><div class="blog-prose">{body}</div></article><p class="blog-back"><a href="/{cfg["index"]}">{cfg["back"]}</a></p></div></div>'
  else:
   cards=''
   for a in ARTICLES:
-   d=a[lang]; card_title=d.get('card_title',d['title']);badge="Тест 🔥" if a.get("interactive") else a.get("badges", {}).get(lang, a.get("badge", "Важливо" if lang=="uk" else "Важно"));cards+=f'<article class="card blog-card"><div class="blog-card-top"><p class="blog-category">{d["category"]}</p><span class="blog-badge">{badge}</span></div><h2><a href="/{d["path"]}">{escape(card_title)}</a></h2><p class="blog-card-description">{d["card"]}</p><a class="blog-read" href="/{d["path"]}" aria-label="{escape(cfg["read"]+": "+card_title,quote=True)}">{cfg["read"]}</a></article>\n'
+   d=a[lang]; card_title=d.get('card_title',d['title'])
+   badge="Тест 🔥" if a.get("interactive") else a.get("badges", {}).get(lang, a.get("badge", "Важливо" if lang=="uk" else "Важно"))
+   badge_html=f'<span class="blog-badge">{badge}</span>' if badge else ''
+   cards+=f'<article class="card blog-card"><div class="blog-card-top"><p class="blog-category">{d["category"]}</p>{badge_html}</div><h2><a href="/{d["path"]}">{escape(card_title)}</a></h2><p class="blog-card-description">{d["card"]}</p><a class="blog-read" href="/{d["path"]}" aria-label="{escape(cfg["read"]+": "+card_title,quote=True)}">{cfg["read"]}</a></article>\n'
   main=f'<div class="container">{breadcrumb}<header class="blog-intro"><h1>{title}</h1><p>{desc}</p></header>{blog_motivation(lang)}<div class="cards blog-grid">{cards}</div></div>'
  return integrate('<!doctype html>\n<html lang="'+lang+'">\n<head>'+head+'</head>\n<body id="top" class="has-social-menu blog-page">\n'+gtm_noscript+'\n<a class="blog-skip" href="#blog-main">'+cfg['skip']+'</a>'+chrome+'<main id="blog-main" class="blog-main">'+main+'</main>'+tail, html_path('/'+path))
 
@@ -213,6 +231,8 @@ def outputs():
   pairs={l:BASE+'/'+(a[l]['path'] if a else LOCALES[l]['index']) for l in LOCALES}
   for u in pairs.values():
    block+='  <url>\n    <loc>'+u+'</loc>\n'
+   if a and a.get('modified'):
+    block+=f'    <lastmod>{a["modified"]}</lastmod>\n'
    for l,v in {**pairs,'x-default':pairs['uk']}.items():block+=f'    <xhtml:link rel="alternate" hreflang="{l}" href="{v}" />\n'
    block+='  </url>\n'
  block+='  <!-- BLOG END -->\n'

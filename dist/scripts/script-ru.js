@@ -62,6 +62,15 @@ document.addEventListener('click', event => {
   const link = event.target.closest('a[href]');
   if (!(link instanceof HTMLAnchorElement)) return;
 
+  if (link.dataset.testingArticle) {
+    pushAnalyticsEvent('testing_center_click', {
+      source: 'blog',
+      article_id: link.dataset.testingArticle,
+      target: 'testing_center',
+    });
+    return;
+  }
+
   let eventName;
   let contactMethod;
   const linkUrl = new URL(link.href);

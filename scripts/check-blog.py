@@ -46,7 +46,9 @@ for name,expected in blog.outputs().items():
  main=s.split('<main',1)[1].split('</main>',1)[0]
  credits=blog.article_credit(lang,article) if article else {}
  dates=blog.article_dates(lang,article) if article else {}
- expected_photos=[credit['image'].removeprefix(blog.BASE) for credit in credits.values() if credit['@type']=='Person']
+ byline_name=article[lang].get('byline') if article else None
+ expected_photos=([blog.SCHOOL_BYLINE_IMAGE] if byline_name else
+                  [credit['image'].removeprefix(blog.BASE) for credit in credits.values() if credit['@type']=='Person'])
  main_tree=Parser('<main'+main+'</main>').root
  bylines=[node for node in main_tree.all() if node.has('blog-byline')]
  main_photos=[node.attrs.get('src') for node in main_tree.all('img')]
@@ -56,9 +58,12 @@ for name,expected in blog.outputs().items():
  if article:
   author=credits['author']
   links=[node for byline in bylines for node in byline.all('a') if node.attrs.get('rel')=='author']
-  check(author['@type']=='Person' and len(links)==1 and links[0].text()==author['name']
-        and links[0].attrs.get('href')==author['url'].removeprefix(blog.BASE),name+': visible author')
-  check([a['content'] for t,a in tags if t=='meta' and a.get('name')=='author']==[author['name']],name+': author meta')
+  author_name=byline_name or author['name']
+  author_href=blog.LOCALES[lang]['root'] if byline_name else author['url'].removeprefix(blog.BASE)
+  check(author['@type']==('EducationalOrganization' if byline_name else 'Person')
+        and len(links)==1 and links[0].text()==author_name
+        and links[0].attrs.get('href')==author_href,name+': visible author')
+  check([a['content'] for t,a in tags if t=='meta' and a.get('name')=='author']==[author_name],name+': author meta')
   check([a['content'] for t,a in tags if t=='meta' and a.get('property')=='article:author']==[author['url']],name+': article:author')
  for key,prop in [('datePublished','published_time'),('dateModified','modified_time')]:
   expected=[dates[key]] if key in dates else []

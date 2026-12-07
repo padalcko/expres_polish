@@ -24,6 +24,12 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## [Expres Polish запускає центр онлайн-тестування польської мови](https://expres-polish.pl/blog/onlain-testy-polskoi-movy/)
+
+Перевіряйте свої знання польської мови безкоштовно. Expres Polish представляє центр онлайн-тестування з 320 завданнями, пробними тестами B1 і B2 та визначенням рівня A1–B2.
+
+[Читати статтю](https://expres-polish.pl/blog/onlain-testy-polskoi-movy/)
+
 ## [Як пройти співбесіду польською мовою](https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/)
 
 Підготуйтеся до співбесіди в Польщі: 25 запитань роботодавця, приклади відповідей, корисні фрази та інтерактивний тест.
