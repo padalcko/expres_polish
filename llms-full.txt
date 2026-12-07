@@ -357,6 +357,18 @@ Language versions: [uk](https://expres-polish.pl/blog/b1-chy-telc-2026/), [ru](h
 
 > Порівняння державного B1 і польського TELC: формат, визнання для громадянства, резидентства та навчання, оплата й строки результатів.
 
+Автор (@id): `https://expres-polish.pl/#person-daria`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-10-26
+
+Автор: [Дарія](https://expres-polish.pl/nasha-komanda/#person-daria)
+
+Засновниця школи та викладачка польської мови
+
+Опубліковано: 26.10.2026
+
 Обирати іспит варто від документа, який прийме конкретна установа. Зручна дата, знайомий формат чи коротша письмова частина мають значення лише після цієї перевірки. Однакове позначення B1 у двох системах не робить сертифікати взаємозамінними в усіх процедурах.
 
 Нижче порівнюємо державний B1 для дорослих та польський TELC B1·B2. Інформацію перевірено за доступними офіційними матеріалами 26 жовтня 2026 року. Визнання документа залежить від процедури, рівня та чинних на момент звернення правил; це не гарантія адміністративного рішення.
@@ -452,6 +464,18 @@ Language: uk
 Language versions: [uk](https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/), [ru](https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/)
 
 > 30 польських слів, які легко зрозуміти неправильно. Переклади, приклади речень, практичні діалоги та інтерактивний тест від Expres Polish.
+
+Автор (@id): `https://expres-polish.pl/#person-ola`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-25
+
+Автор: [Оля](https://expres-polish.pl/nasha-komanda/#person-ola)
+
+Викладачка польської мови
+
+Опубліковано: 25.11.2026
 
 Польська та українська мови мають багато спільного. Саме тому українцям часто здається, що зрозуміти польську можна навіть без спеціального навчання.
 
@@ -935,8 +959,6 @@ Zapomnieć означає забути, а zapamiętać означає запа�
 
 - [Як вивчати польську вдома](https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/)
 
-Автор і видавець: Expres Polish
-
 ## Фальшиві друзі перекладача: перевірте свої знання польської мови.
 
 ### 1. Що означає польське слово owoce?
@@ -1041,6 +1063,18 @@ Language: uk
 Language versions: [uk](https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/), [ru](https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/)
 
 > Вивчайте назви країн і міст польською, правильне відмінювання та прийменники. Таблиці, приклади й тест із 10 запитань від Expres Polish.
+
+Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-25
+
+Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)
+
+Викладачка польської мови
+
+Опубліковано: 25.11.2026
 
 Ви вивчаєте польську мову, плануєте подорож Європою або просто розмовляєте з польськими колегами. І раптом дізнаєтеся, що Мілан називається Mediolan, Мюнхен — Monachium, а Італія взагалі Włochy.
 
@@ -1351,8 +1385,6 @@ Niemcy має історично сформовану форму місцево�
 
 [Фальшиві друзі перекладача: 30 польських слів](https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/)
 
-Автор і видавець: Expres Polish
-
 ## Країни та міста польською мовою: перевірте свої знання
 
 ### 1. Як польською називається Італія?
@@ -1457,6 +1489,16 @@ Language: uk
 Language versions: [uk](https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/), [ru](https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/)
 
 > Як навчитися переказувати тексти польською мовою та підготуватися до TELC B1–B2. Методика навчання, приклади відповідей, корисні фрази та практичні вправи.
+
+Автор (@id): `https://expres-polish.pl/#person-daria`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-30
+
+Автор: [Дарія](https://expres-polish.pl/nasha-komanda/#person-daria)
+
+Засновниця школи та викладачка польської мови
 
 Опубліковано: 30.11.2026
 
@@ -1965,6 +2007,18 @@ Language versions: [uk](https://expres-polish.pl/blog/pidhotovka-do-b1/), [ru](h
 
 > Як готуватися до державного B1 з польської: структура, оцінювання, робота з п’ятьма навичками та адаптивний план на 10 тижнів.
 
+Автор (@id): `https://expres-polish.pl/#person-daria`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-10-26
+
+Автор: [Дарія](https://expres-polish.pl/nasha-komanda/#person-daria)
+
+Засновниця школи та викладачка польської мови
+
+Опубліковано: 26.10.2026
+
 Підготовка до B1 починається не з купівлі збірника, а з перевірки двох речей: чи потрібен вам саме державний сертифікат і що ви вже вмієте робити польською без підказок. Людина може впевнено спілкуватися на роботі й водночас губитися в письмовому завданні. Тому навчальний план варто будувати за окремими навичками, а не за загальним відчуттям «я знаю мову».
 
 Цей посібник присвячено державному іспиту B1 **для дорослих**. Формат для дітей і молоді має інші правила. Відомості звірено з доступними офіційними джерелами 26 жовтня 2026 року; організаційні деталі конкретної сесії перевіряйте у своєму центрі.
@@ -2079,7 +2133,17 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-filmy-ta-serialy-dl
 
 > Які польські фільми та серіали допоможуть вивчити мову? Добірка для рівнів A1, A2 і B1, поради щодо перегляду та навчання від Expres Polish.
 
-Оновлено: 28.10.2026
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-10-28
+
+Автор: [Нікола](https://expres-polish.pl/nasha-komanda/#person-nikola)
+
+Викладачка польської мови
+
+Опубліковано: 28.10.2026
 
 ## Вивчати польську можна не лише за підручниками
 
@@ -2264,6 +2328,16 @@ Language: uk
 Language versions: [uk](https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/), [ru](https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/)
 
 > Дізнайтеся про польські свята, Різдво, Великдень, День незалежності, majówkę та інші традиції. Корисні польські слова й поради від Expres Polish.
+
+Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-05
+
+Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)
+
+Викладачка польської мови
 
 Опубліковано: 05.11.2026
 
@@ -2562,6 +2636,16 @@ Language versions: [uk](https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/
 
 > Що означають essa, rel, sigma, bambik та інші слова польського молодіжного сленгу? 20 виразів із поясненнями, прикладами та перекладом.
 
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-26
+
+Автор: [Нікола](https://expres-polish.pl/nasha-komanda/#person-nikola)
+
+Викладачка польської мови
+
 Опубліковано: 26.11.2026
 
 Можна добре знати польську граматику, вільно спілкуватися з викладачем і навіть скласти державний іспит B1, але не зрозуміти половини розмови польських підлітків.
@@ -2781,6 +2865,16 @@ Language: uk
 Language versions: [uk](https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/), [ru](https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/)
 
 > Популярний польський сленг: spoko, ogarniać, ziomek, sztos, masakra та інші вирази. Значення, переклад і приклади живої польської мови.
+
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-11
+
+Автор: [Нікола](https://expres-polish.pl/nasha-komanda/#person-nikola)
+
+Викладачка польської мови
 
 Опубліковано: 11.11.2026
 
@@ -3043,6 +3137,16 @@ Language: uk
 Language versions: [uk](https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/), [ru](https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/)
 
 > Як святкують Різдво та Новий рік у Польщі? Польські традиції, різдвяні страви, привітання та корисні фрази з українським перекладом.
+
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-30
+
+Автор: [Нікола](https://expres-polish.pl/nasha-komanda/#person-nikola)
+
+Викладачка польської мови
 
 Опубліковано: 30.11.2026
 
@@ -3406,6 +3510,18 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-po
 
 > Фрази та приклади самопрезентації польською, типові помилки, тест із 10 запитань і конструктор власної розповіді.
 
+Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-03
+
+Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)
+
+Викладачка польської мови
+
+Опубліковано: 03.11.2026
+
 Уявіть, що ви прийшли на перше заняття польської мови. Викладач усміхається й запитує: *Opowiedz coś o sobie*. Тобто просить трохи розповісти про себе. Здавалося б, нічого складного. Але саме в цей момент навіть знайомі польські слова іноді вилітають із голови.
 
 Таке трапляється не лише на заняттях. Розповісти про себе польською може знадобитися під час знайомства із сусідами, на роботі, співбесіді, у навчальному закладі або просто в компанії нових друзів.
@@ -3746,6 +3862,16 @@ Language: uk
 Language versions: [uk](https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/), [ru](https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/)
 
 > Вчимо польську для візиту до ужонду: PESEL, meldunek, документи, заяви, корисні діалоги та тест із 10 запитань від Expres Polish.
+
+Автор (@id): `https://expres-polish.pl/#person-ola`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-19
+
+Автор: [Оля](https://expres-polish.pl/nasha-komanda/#person-ola)
+
+Викладачка польської мови
 
 Опубліковано: 19.11.2026
 
@@ -4229,6 +4355,16 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-v
 
 > Як самостійно вивчити польську мову вдома? Простий план занять, корисні звички, типові помилки та поради викладачів Expres Polish.
 
+Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-11
+
+Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)
+
+Викладачка польської мови
+
 Опубліковано: 11.11.2026
 
 ## Польську можна вивчати вдома. Головне знати, з чого почати
@@ -4442,6 +4578,16 @@ Language: uk
 Language versions: [uk](https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/), [ru](https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/)
 
 > Вчимося замовляти їжу в Польщі: польські фрази для ресторану, меню, спілкування з офіціантом, оплата рахунку та тест із 10 запитань.
+
+Автор (@id): `https://expres-polish.pl/#person-ola`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-21
+
+Автор: [Оля](https://expres-polish.pl/nasha-komanda/#person-ola)
+
+Викладачка польської мови
 
 Опубліковано: 21.11.2026
 
@@ -4923,6 +5069,18 @@ Language: uk
 Language versions: [uk](https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/), [ru](https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/)
 
 > Вчимося записуватися до лікаря польською. Корисні слова, діалоги в реєстратурі, NFZ, опис симптомів і тест із 10 запитань.
+
+Автор (@id): `https://expres-polish.pl/#person-ola`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-06
+
+Автор: [Оля](https://expres-polish.pl/nasha-komanda/#person-ola)
+
+Викладачка польської мови
+
+Опубліковано: 06.11.2026
 
 Уявіть звичайний ранок. Ви прокинулися з температурою, болить горло, а попереду робочий день. Потрібно записатися до лікаря, але для цього доведеться телефонувати до польської поліклініки.
 
@@ -6156,6 +6314,18 @@ Language versions: [uk](https://expres-polish.pl/blog/b1-chy-telc-2026/), [ru](h
 
 > Государственный B1 и польский TELC: формат, признание для гражданства, резидентства и учёбы, стоимость и ожидание результатов.
 
+Автор (@id): `https://expres-polish.pl/#person-daria`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-10-26
+
+Автор: [Дарья](https://expres-polish.pl/ru/nasha-komanda/#person-daria)
+
+Основательница школы и преподаватель польского языка
+
+Опубликовано: 26.10.2026
+
 Первый вопрос при выборе экзамена — не «что проще сдать», а «какой документ примут для моей цели». Дата, цена и удобство формата важны, но они не исправят ситуацию, если сертификат не подходит для нужной процедуры. Обозначение B1 описывает уровень языка, а не универсальную юридическую силу документа.
 
 Сравниваем государственный B1 для взрослых и польский TELC B1·B2. Сведения сверены с доступными официальными источниками 26 октября 2026 года. Решение учреждения зависит от процедуры, уровня и действующих на момент обращения правил; статья не обещает положительного административного решения.
@@ -6255,6 +6425,16 @@ Language: ru
 Language versions: [uk](https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/), [ru](https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/)
 
 > Учим польский для посещения ужонда: PESEL, meldunek, документы, заявления, полезные диалоги и тест из 10 вопросов от Expres Polish.
+
+Автор (@id): `https://expres-polish.pl/#person-ola`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-19
+
+Автор: [Оля](https://expres-polish.pl/ru/nasha-komanda/#person-ola)
+
+Преподаватель польского языка
 
 Опубликовано: 19.11.2026
 
@@ -6738,6 +6918,18 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-po
 
 > Фразы и примеры самопрезентации на польском, типичные ошибки, тест из 10 вопросов и конструктор собственного рассказа.
 
+Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-03
+
+Автор: [Светлана Загвоздкина](https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina)
+
+Преподаватель польского языка
+
+Опубликовано: 03.11.2026
+
 Представьте, что вы пришли на первое занятие польского языка. Преподаватель улыбается и говорит: *Opowiedz coś o sobie*. То есть просит немного рассказать о себе. Казалось бы, ничего сложного. Но именно в этот момент даже знакомые польские слова иногда вылетают из головы.
 
 Такая ситуация возникает не только на занятиях. Рассказать о себе на польском может понадобиться при знакомстве с соседями, на работе, собеседовании, в учебном заведении или просто в компании новых друзей.
@@ -7079,6 +7271,16 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-v
 
 > Как самостоятельно выучить польский язык дома? Простой план занятий, полезные привычки, распространённые ошибки и советы школы Expres Polish.
 
+Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-11
+
+Автор: [Светлана Загвоздкина](https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina)
+
+Преподаватель польского языка
+
 Опубликовано: 11.11.2026
 
 ## Польский можно учить дома. Главное понять, с чего начать
@@ -7292,6 +7494,16 @@ Language: ru
 Language versions: [uk](https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/), [ru](https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/)
 
 > Учимся заказывать еду в Польше: польские фразы для ресторана, меню, общение с официантом, оплата счёта и тест из 10 вопросов.
+
+Автор (@id): `https://expres-polish.pl/#person-ola`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-21
+
+Автор: [Оля](https://expres-polish.pl/ru/nasha-komanda/#person-ola)
+
+Преподаватель польского языка
 
 Опубликовано: 21.11.2026
 
@@ -7774,6 +7986,18 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-zapysatysia-do-likaria
 
 > Учимся записываться к врачу на польском языке. Полезные слова, диалоги, запись через NFZ, описание симптомов и тест из 10 вопросов.
 
+Автор (@id): `https://expres-polish.pl/#person-ola`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-06
+
+Автор: [Оля](https://expres-polish.pl/ru/nasha-komanda/#person-ola)
+
+Преподаватель польского языка
+
+Опубликовано: 06.11.2026
+
 Представьте обычное утро. Вы просыпаетесь с температурой, болит горло, а впереди рабочий день. Нужно записаться к врачу, но для этого придётся позвонить в польскую поликлинику.
 
 Казалось бы, ничего сложного. Однако именно во время телефонного разговора даже знакомые польские слова иногда неожиданно забываются. Особенно когда сотрудница регистратуры быстро называет дату, время приёма или просит продиктовать номер PESEL.
@@ -8106,6 +8330,18 @@ Language: ru
 Language versions: [uk](https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/), [ru](https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/)
 
 > 30 польских слов, которые легко понять неправильно. Переводы, примеры предложений, практические диалоги и интерактивный тест от Expres Polish.
+
+Автор (@id): `https://expres-polish.pl/#person-ola`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-25
+
+Автор: [Оля](https://expres-polish.pl/ru/nasha-komanda/#person-ola)
+
+Преподаватель польского языка
+
+Опубликовано: 25.11.2026
 
 Польский и русский языки имеют немало общего. Именно поэтому многим русскоязычным ученикам кажется, что понять польскую речь можно даже без специальной подготовки.
 
@@ -8607,8 +8843,6 @@ Zapomnieć означает забыть, а zapamiętać означает за�
 
 - [Как изучать польский дома](https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/)
 
-Автор и издатель: Expres Polish
-
 ## Ложные друзья переводчика: проверьте свои знания польского языка.
 
 ### 1. Что означает польское слово owoce?
@@ -8713,6 +8947,18 @@ Language: ru
 Language versions: [uk](https://expres-polish.pl/blog/pidhotovka-do-b1/), [ru](https://expres-polish.pl/ru/blog/podgotovka-k-b1/)
 
 > Подготовка к государственному B1 по польскому: структура экзамена, оценивание, пять навыков и практический план занятий на 10 недель.
+
+Автор (@id): `https://expres-polish.pl/#person-daria`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-10-26
+
+Автор: [Дарья](https://expres-polish.pl/ru/nasha-komanda/#person-daria)
+
+Основательница школы и преподаватель польского языка
+
+Опубликовано: 26.10.2026
 
 Чтобы подготовиться к государственному B1, мало решить несколько тестов. Сначала нужно понять, подходит ли этот документ для вашей цели, а затем проверить каждую языковую компетенцию отдельно. Свободный разговор с коллегами не всегда означает, что вы успеете написать связный текст по инструкции или разобраться в грамматическом задании.
 
@@ -8827,6 +9073,16 @@ Language: ru
 Language versions: [uk](https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/), [ru](https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/)
 
 > Как научиться пересказывать тексты на польском языке и подготовиться к TELC B1–B2. Методика обучения, примеры ответов, полезные фразы и практические упражнения.
+
+Автор (@id): `https://expres-polish.pl/#person-daria`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-30
+
+Автор: [Дарья](https://expres-polish.pl/ru/nasha-komanda/#person-daria)
+
+Основательница школы и преподаватель польского языка
 
 Опубликовано: 30.11.2026
 
@@ -9329,7 +9585,17 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-filmy-ta-serialy-dl
 
 > Какие фильмы и сериалы помогут выучить польский язык? Подборка для уровней A1, A2 и B1, советы по просмотру и изучению польского с Expres Polish.
 
-Обновлено: 28.10.2026
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-10-28
+
+Автор: [Никола](https://expres-polish.pl/ru/nasha-komanda/#person-nikola)
+
+Преподаватель польского языка
+
+Опубликовано: 28.10.2026
 
 ## Учить польский можно не только по учебникам
 
@@ -9510,6 +9776,16 @@ Language: ru
 Language versions: [uk](https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/), [ru](https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/)
 
 > Узнайте о польских праздниках, Рождестве, Пасхе, Дне независимости, majówka и других традициях. Полезные польские фразы и советы от Expres Polish.
+
+Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-05
+
+Автор: [Светлана Загвоздкина](https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina)
+
+Преподаватель польского языка
 
 Опубликовано: 05.11.2026
 
@@ -9808,6 +10084,16 @@ Language versions: [uk](https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/
 
 > Что означают essa, rel, sigma, bambik и другие слова польского молодёжного сленга? 20 выражений с объяснениями, примерами и переводом.
 
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-26
+
+Автор: [Никола](https://expres-polish.pl/ru/nasha-komanda/#person-nikola)
+
+Преподаватель польского языка
+
 Опубликовано: 26.11.2026
 
 Можно хорошо знать польскую грамматику, свободно общаться с преподавателем и даже сдать государственный экзамен B1, но не понять половины разговора польских подростков.
@@ -10027,6 +10313,16 @@ Language: ru
 Language versions: [uk](https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/), [ru](https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/)
 
 > Популярный польский сленг: spoko, ogarniać, ziomek, sztos, masakra и другие выражения. Значение, перевод и примеры живого польского языка.
+
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-11
+
+Автор: [Никола](https://expres-polish.pl/ru/nasha-komanda/#person-nikola)
+
+Преподаватель польского языка
 
 Опубликовано: 11.11.2026
 
@@ -10289,6 +10585,16 @@ Language: ru
 Language versions: [uk](https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/), [ru](https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/)
 
 > Как празднуют Рождество и Новый год в Польше? Польские традиции, праздничные блюда, поздравления и полезные фразы с русским переводом.
+
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-30
+
+Автор: [Никола](https://expres-polish.pl/ru/nasha-komanda/#person-nikola)
+
+Преподаватель польского языка
 
 Опубликовано: 30.11.2026
 
@@ -10648,6 +10954,18 @@ Language versions: [uk](https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/)
 
 > Названия стран и городов на польском языке, правила склонения, предлоги и примеры. Интерактивный тест из 10 вопросов от Expres Polish.
 
+Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-25
+
+Автор: [Светлана Загвоздкина](https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina)
+
+Преподаватель польского языка
+
+Опубликовано: 25.11.2026
+
 Вы изучаете польский язык, планируете путешествие по Европе или просто общаетесь с польскими коллегами. И вдруг узнаёте, что Милан называется Mediolan, Мюнхен — Monachium, а Италия вообще Włochy.
 
 Казалось бы, названия стран и городов должны быть понятны без перевода. Однако в польском языке существуют собственные исторические традиции.
@@ -10956,8 +11274,6 @@ Niemcy имеет исторически сложившуюся форму пр�
 - [Курсы польского во Вроцлаве и онлайн](https://expres-polish.pl/ru/#programs)
 
 [Ложные друзья переводчика: 30 польских слов](https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/)
-
-Автор и издатель: Expres Polish
 
 ## Страны и города на польском языке: проверьте свои знания
 

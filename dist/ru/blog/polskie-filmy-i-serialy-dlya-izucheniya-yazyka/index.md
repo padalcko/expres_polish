@@ -8,7 +8,17 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-filmy-ta-serialy-dl
 
 > Какие фильмы и сериалы помогут выучить польский язык? Подборка для уровней A1, A2 и B1, советы по просмотру и изучению польского с Expres Polish.
 
-Обновлено: 28.10.2026
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-10-28
+
+Автор: [Никола](https://expres-polish.pl/ru/nasha-komanda/#person-nikola)
+
+Преподаватель польского языка
+
+Опубликовано: 28.10.2026
 
 ## Учить польский можно не только по учебникам
 

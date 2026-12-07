@@ -8,6 +8,16 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-v
 
 > Як самостійно вивчити польську мову вдома? Простий план занять, корисні звички, типові помилки та поради викладачів Expres Polish.
 
+Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-11
+
+Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)
+
+Викладачка польської мови
+
 Опубліковано: 11.11.2026
 
 ## Польську можна вивчати вдома. Головне знати, з чого почати

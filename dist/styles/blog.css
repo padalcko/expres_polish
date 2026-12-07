@@ -5,6 +5,11 @@
 .blog-page .blog-intro { max-width:800px; margin:24px 0 36px; }
 .blog-page h1 { font-family:"Nunito",sans-serif; color:#0a4d8c; font-size:30px; line-height:1.2; margin:0 0 20px; }
 .blog-page .blog-intro > p { color:#4b5563; }
+.blog-page .blog-byline { color:#4b5563; font-size:14px; }
+.blog-page .blog-byline p { margin:0; }
+.blog-page .blog-byline__person { display:flex; align-items:center; gap:12px; }
+.blog-page .blog-byline__person img { flex:none; width:56px; height:56px; border-radius:50%; object-fit:cover; }
+.blog-page .blog-byline a { color:#0a4d8c; font-weight:600; }
 .blog-page .blog-motivation { margin:0 0 32px; padding:24px; border-radius:20px; background:#e6f8f8; line-height:1.6; }
 .blog-page .blog-motivation h2 { margin:0 0 12px; color:#0a4d8c; font-family:"Nunito",sans-serif; font-size:24px; line-height:1.25; }
 .blog-page .blog-motivation p { max-width:1000px; margin:0 0 12px; }

@@ -8,6 +8,16 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-v
 
 > Как самостоятельно выучить польский язык дома? Простой план занятий, полезные привычки, распространённые ошибки и советы школы Expres Polish.
 
+Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-11
+
+Автор: [Светлана Загвоздкина](https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina)
+
+Преподаватель польского языка
+
 Опубликовано: 11.11.2026
 
 ## Польский можно учить дома. Главное понять, с чего начать

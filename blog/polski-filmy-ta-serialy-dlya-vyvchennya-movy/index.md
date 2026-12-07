@@ -8,7 +8,17 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-filmy-ta-serialy-dl
 
 > Які польські фільми та серіали допоможуть вивчити мову? Добірка для рівнів A1, A2 і B1, поради щодо перегляду та навчання від Expres Polish.
 
-Оновлено: 28.10.2026
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-10-28
+
+Автор: [Нікола](https://expres-polish.pl/nasha-komanda/#person-nikola)
+
+Викладачка польської мови
+
+Опубліковано: 28.10.2026
 
 ## Вивчати польську можна не лише за підручниками
 

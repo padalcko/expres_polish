@@ -2,7 +2,7 @@
 """Validate blog HTML, locale pairs, internal targets, sitemap and preserved chrome."""
 import importlib.util,json,re,subprocess,sys
 sys.dont_write_bytecode=True
-from ai_resources import strip_integration
+from ai_resources import Parser
 from url_routes import html_path
 from html.parser import HTMLParser
 from pathlib import Path
@@ -15,12 +15,14 @@ class Page(HTMLParser):
   super().__init__(convert_charrefs=True);self.tags=[];self.feed(s)
  def handle_starttag(self,tag,attrs):self.tags.append((tag,dict(attrs)))
 errors=[]
+article_pages={html_path('/'+a[lang]['path']):a for a in blog.ARTICLES for lang in blog.LOCALES}
 def check(ok,msg):
  if not ok:errors.append(msg)
 for name,expected in blog.outputs().items():
  p=ROOT/name;s=p.read_text();check(s==expected,name+': stale')
  if not name.endswith('.html'):continue
  parsed=Page(s); tags=parsed.tags; lang='ru' if name.startswith('ru/') else 'uk'
+ article=article_pages.get(name)
  check(sum(t=='h1' for t,a in tags)==1,name+': h1')
  check(sum(t=='main' for t,a in tags)==1,name+': main')
  for key in ['description','robots']:
@@ -42,16 +44,39 @@ for name,expected in blog.outputs().items():
    if target.exists() and u.fragment and target.suffix=='.html':
     check(any(at.get('id')==u.fragment for _,at in Page(target.read_text()).tags),name+': missing anchor '+a[attr])
  main=s.split('<main',1)[1].split('</main>',1)[0]
- check('<img' not in main and '<svg' not in main,name+': decorative main image')
+ credits=blog.article_credit(lang,article) if article else {}
+ dates=blog.article_dates(lang,article) if article else {}
+ expected_photos=[credit['image'].removeprefix(blog.BASE) for credit in credits.values() if credit['@type']=='Person']
+ main_tree=Parser('<main'+main+'</main>').root
+ bylines=[node for node in main_tree.all() if node.has('blog-byline')]
+ main_photos=[node.attrs.get('src') for node in main_tree.all('img')]
+ byline_photos=[node.attrs.get('src') for byline in bylines for node in byline.all('img')]
+ check(main_photos==byline_photos==expected_photos and '<svg' not in main,name+': unexpected main image')
+ check(len(bylines)==bool(article),name+': article byline')
+ if article:
+  author=credits['author']
+  links=[node for byline in bylines for node in byline.all('a') if node.attrs.get('rel')=='author']
+  check(author['@type']=='Person' and len(links)==1 and links[0].text()==author['name']
+        and links[0].attrs.get('href')==author['url'].removeprefix(blog.BASE),name+': visible author')
+  check([a['content'] for t,a in tags if t=='meta' and a.get('name')=='author']==[author['name']],name+': author meta')
+  check([a['content'] for t,a in tags if t=='meta' and a.get('property')=='article:author']==[author['url']],name+': article:author')
+ for key,prop in [('datePublished','published_time'),('dateModified','modified_time')]:
+  expected=[dates[key]] if key in dates else []
+  check([a['content'] for t,a in tags if t=='meta' and a.get('property')=='article:'+prop]==expected,name+': article:'+prop)
+ if 'datePublished' in dates:
+  check(any(node.attrs.get('datetime')==dates['datePublished'] for byline in bylines for node in byline.all('time')),name+': visible publication date')
  for raw in re.findall(r'<script type="application/ld\+json">(.*?)</script>',s,re.S):
   d=json.loads(raw);check(d['@type'] in ['Blog','BlogPosting','BreadcrumbList'],name+': schema type')
-  permitted_author=any(s in name for s in ('krainy-ta-mista-polskoiu','strany-i-goroda-na-polskom','falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika','rizdvo-novyi-rik-u-polshchi','rozhdestvo-novyy-god-v-polshe'))
   permitted_image=any(s in name for s in ('krainy-ta-mista-polskoiu','strany-i-goroda-na-polskom','falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika'))
-  forbidden=['aggregateRating']+([] if permitted_author else ['author'])+([] if permitted_image else ['image'])
+  forbidden=['aggregateRating']+([] if permitted_image else ['image'])
   invented=[k for k in forbidden if k in d]
   check(not invented,name+': invented schema fields: '+', '.join(invented))
-  if 'datePublished' in d:
-   check(any(a.get('published')==d['datePublished'] and html_path('/'+a[lang]['path'])==name for a in blog.ARTICLES),name+': unapproved publication date')
+  if d['@type']=='BlogPosting':
+   check(article is not None and d.get('publisher')==blog.PUBLISHER,name+': article publisher')
+   check({key:d[key] for key in ('author','editor') if key in d}==credits,name+': unapproved author or editor')
+   check({key:d[key] for key in ('datePublished','dateModified') if key in d}==dates,name+': article schema dates')
+  else:
+   check(not any(key in d for key in ('author','editor','datePublished','dateModified')),name+': unexpected article metadata')
  if 'filmy' in name:
   text=re.sub('<[^>]+>',' ',main)
   check(not re.search(r'[\u2010-\u2015\u2212]',text),name+': dash in article')
@@ -60,14 +85,12 @@ for name,expected in blog.outputs().items():
   for key in ['twitter:card','twitter:title','twitter:description']:
    check(any(t=='meta' and a.get('name')==key for t,a in tags),name+': '+key)
   check('noindex' not in s,name+': noindex')
-  check('datetime="2026-10-28"' in main,name+': visible modification date')
  source=(ROOT/blog.LOCALES[lang]['source']).read_text()
  for pattern in [r'<footer\b.*?</footer>',r'<aside class="social-tab".*?</aside>']:
   check(re.search(pattern,s,re.S)[0]==re.search(pattern,source,re.S)[0],name+': chrome changed')
  for a in re.findall(r'<div class="language-switcher".*?</div>',s,re.S):
   check(f'href="{url}" lang="{lang}" aria-current="page"' in a,name+': language switch')
- if name not in ('blog/index.html','ru/blog/index.html'):
-  article=next(a for a in blog.ARTICLES if html_path('/'+a[lang]['path'])==name)
+ if article:
   min_words=700 if 'filmy' in name else 900 if article.get('interactive') else 800
   check(len(re.sub('<[^>]+>',' ',main).split())>min_words,name+': article incomplete')
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}

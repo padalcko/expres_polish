@@ -8,6 +8,16 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhond
 
 > Вчимо польську для візиту до ужонду: PESEL, meldunek, документи, заяви, корисні діалоги та тест із 10 запитань від Expres Polish.
 
+Автор (@id): `https://expres-polish.pl/#person-ola`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-19
+
+Автор: [Оля](https://expres-polish.pl/nasha-komanda/#person-ola)
+
+Викладачка польської мови
+
 Опубліковано: 19.11.2026
 
 Ви переїхали до Польщі, знайшли квартиру, почали працювати або навчатися. Рано чи пізно виникає потреба відвідати польську державну установу — urząd.

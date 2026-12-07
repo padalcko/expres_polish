@@ -8,6 +8,16 @@ Language versions: [uk](https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/
 
 > Що означають essa, rel, sigma, bambik та інші слова польського молодіжного сленгу? 20 виразів із поясненнями, прикладами та перекладом.
 
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-26
+
+Автор: [Нікола](https://expres-polish.pl/nasha-komanda/#person-nikola)
+
+Викладачка польської мови
+
 Опубліковано: 26.11.2026
 
 Можна добре знати польську граматику, вільно спілкуватися з викладачем і навіть скласти державний іспит B1, але не зрозуміти половини розмови польських підлітків.

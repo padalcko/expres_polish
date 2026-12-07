@@ -7,6 +7,13 @@ import re, json, hashlib
 import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://expres-polish.pl'
+ARTICLE_LABELS = {
+    'uk': {'author': 'Автор', 'editor': 'Редактор', 'publisher': 'Видавець',
+           'datePublished': 'Опубліковано', 'dateModified': 'Оновлено'},
+    'ru': {'author': 'Автор', 'editor': 'Редактор', 'publisher': 'Издатель',
+           'datePublished': 'Опубликовано', 'dateModified': 'Обновлено'},
+}
+ARTICLE_FIELDS = ('author', 'editor', 'publisher', 'datePublished', 'dateModified')
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 BEGIN, END = '<!-- AI resources: generated -->', '<!-- /AI resources -->'
 class Node:
@@ -84,7 +91,8 @@ def discover():
         lang = next(n.attrs['lang'] for n in tags if n.tag=='html'); assert lang in ('uk','ru'), path
         alternates = {n.attrs['hreflang']:n.attrs['href'] for n in tags if n.tag=='link' and n.attrs.get('hreflang')}
         schemas = [json.loads(n.text_raw()) for n in tags if n.tag=='script' and n.attrs.get('type')=='application/ld+json']
-        pages.append(dict(path=path,canonical=url,source=source,main=main[0],tags=tags,title=h1[0].text(),lang=lang,meta=meta,alternates=alternates,schemas=schemas,md=BASE+'/'+md_path(path).as_posix()))
+        article = next((schema for schema in schemas if schema.get('@type') in ('BlogPosting', 'Article')), {})
+        pages.append(dict(path=path,canonical=url,source=source,main=main[0],tags=tags,title=h1[0].text(),lang=lang,meta=meta,alternates=alternates,schemas=schemas,article=article,md=BASE+'/'+md_path(path).as_posix()))
     lookup={p['canonical']:p for p in pages}
     for p in pages:
         assert set(p['alternates'])=={'uk','ru','x-default'}, p['path']
@@ -133,9 +141,16 @@ def markdown(p):
     out=f'# {p["title"]}\n\n{label}: {p["canonical"]}\n\nLanguage: {p["lang"]}\n\n'
     out+='Language versions: '+', '.join(f'[{lang}]({url})' for lang,url in p['alternates'].items() if lang!='x-default')+'\n\n'
     out+='> '+p['meta'].get('description','')+'\n\n'
+    article = p['article']
+    if (author := article.get('author')) and author['@type'] == 'Person':
+        out += f'{ARTICLE_LABELS[p["lang"]]["author"]} (@id): `{author["@id"]}`\n\n'
+    if publisher := article.get('publisher'):
+        if article.get('author') or article.get('editor'):
+            out += f'{ARTICLE_LABELS[p["lang"]]["publisher"]}: {publisher["name"]}\n\n'
+    if (modified := article.get('dateModified')) and modified == article.get('datePublished'):
+        out += f'{ARTICLE_LABELS[p["lang"]]["dateModified"]}: {modified}\n\n'
     out += clean(render(p['main'],p))+'\n'
     if p['canonical'].rstrip('/').split('/')[-1] in ('krainy-ta-mista-polskoiu','strany-i-goroda-na-polskom','falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika'):
-        out+='\n'+('Автор і видавець' if p['lang']=='uk' else 'Автор и издатель')+': Expres Polish\n'
         data_file='false-friends-data.js' if p['canonical'].rstrip('/').split('/')[-1] in ('falshyvi-druzi-perekladacha','lozhnye-druzya-perevodchika') else 'geography-data.js'
         raw=(ROOT/'scripts'/data_file).read_text().removeprefix('export const quizData = ').strip().removesuffix(';')
         quiz=json.loads(raw); lang=p['lang']
@@ -152,12 +167,25 @@ def outputs():
     for p in pages:
         md=markdown(p);out[md_path(p['path']).as_posix()]=md
         out[p['path'].as_posix()]=integrate(p['source'],p['path'])
-        catalog.append({'url':p['canonical'],'markdown':p['md'],'language':p['lang'],'title':p['title'],'description':p['meta'].get('description',''),'alternates':p['alternates'],'content_sha256':hashlib.sha256(md.encode()).hexdigest()})
+        catalog.append({'url':p['canonical'],'markdown':p['md'],'language':p['lang'],'title':p['title'],'description':p['meta'].get('description',''),'alternates':p['alternates'],'content_sha256':hashlib.sha256(md.encode()).hexdigest(),
+                        **{key: p['article'][key] for key in ARTICLE_FIELDS if key in p['article']}})
     llms='# Expres Polish\n\n> Polish language school in Wrocław and online. Website languages: Ukrainian and Russian.\n\nCanonical HTML pages are the source of truth. Markdown preserves their language and public text; navigation, forms and interactive controls are omitted. Course enrolment is not exam registration.\n\n'
     for lang,label in [('uk','Українською'),('ru','На русском')]:
         llms+='## '+label+'\n\n'
         for p in pages:
-            if p['lang']==lang:llms+=f'- [{p["title"]}]({p["md"]}): {p["meta"].get("description", "")}\n'
+            if p['lang'] != lang:
+                continue
+            article_info = []
+            for key in ARTICLE_FIELDS:
+                if key not in p['article']:
+                    continue
+                value = p['article'][key]
+                if isinstance(value, dict):
+                    name = value['name']
+                    value = f'[{name}]({value["url"]}) (`{value["@id"]}`)' if value['@type'] == 'Person' else name
+                article_info.append(f'{ARTICLE_LABELS[lang][key]}: {value}')
+            suffix = ' (' + ', '.join(article_info) + ')' if article_info else ''
+            llms+=f'- [{p["title"]}]({p["md"]}): {p["meta"].get("description", "")}{suffix}\n'
         llms+='\n'
     llms+='## Resources\n\n- [Full text](https://expres-polish.pl/llms-full.txt)\n- [JSON catalog](https://expres-polish.pl/ai-catalog.json)\n- [HTML sitemap](https://expres-polish.pl/sitemap.xml)\n'
     out['llms.txt']=llms

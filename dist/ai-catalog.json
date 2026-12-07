@@ -44,7 +44,26 @@
         "ru": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/",
         "x-default": "https://expres-polish.pl/blog/b1-chy-telc-2026/"
       },
-      "content_sha256": "806742d84e9e90dbfe5c3ba684846ade3d8f1484982a119443922b221d58d2c1"
+      "content_sha256": "a2981690100ab8645663e847f6454b4ca42ef68aaed89a4320d1e366122342e1",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарія",
+        "jobTitle": "Засновниця школи та викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-10-26"
     },
     {
       "url": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/",
@@ -57,7 +76,26 @@
         "ru": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/",
         "x-default": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/"
       },
-      "content_sha256": "0cbe0ef6e8eadb4cc47d57b24ac6aee78fa52c5171d436997484d04663ab720d"
+      "content_sha256": "ccf1299bba05bcfe8b0c3fec2ffc54156a66b10baaa4526aab0e4f7588f94379",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-ola",
+        "name": "Оля",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Ola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-ola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25"
     },
     {
       "url": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/",
@@ -70,7 +108,26 @@
         "ru": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/"
       },
-      "content_sha256": "d8cf9cae8f067cc971af0c196034d569ccb1195ff62dbafa775c7e0f412e5756"
+      "content_sha256": "07a406f36e3f2218f4b095c9882d1ad709c0133b1d16bc00aaa2960dd55cd4d1",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
+        "name": "Світлана Загвоздкіна",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/svitlana-zahvozdkina.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25"
     },
     {
       "url": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/",
@@ -83,7 +140,26 @@
         "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/",
         "x-default": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/"
       },
-      "content_sha256": "ac23b7b9b65cc619e5bdfbfd1cb14cb6b128f838d3155855c9a298509a9472bc"
+      "content_sha256": "93877e3e1c4da000d4ffcf9e721a69c3d44c29bb88cc8e6660b9ce15f4e5547b",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарія",
+        "jobTitle": "Засновниця школи та викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30"
     },
     {
       "url": "https://expres-polish.pl/blog/pidhotovka-do-b1/",
@@ -96,7 +172,26 @@
         "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-b1/",
         "x-default": "https://expres-polish.pl/blog/pidhotovka-do-b1/"
       },
-      "content_sha256": "8db8968972da181f7f63350742ce80da34246535609ec5f14f938b7f672e8a09"
+      "content_sha256": "c05477f723014134fd578c290d87b090ecb56350a0e58d193d5fac03e89eefae",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарія",
+        "jobTitle": "Засновниця школи та викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-10-26"
     },
     {
       "url": "https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/",
@@ -109,7 +204,26 @@
         "ru": "https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/",
         "x-default": "https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/"
       },
-      "content_sha256": "c9b31428b5dc415c0692a80d6578883a3cd712cf6dc5476c5b801ee455cbde70"
+      "content_sha256": "25eabeecfdc5eba25557acf982ef32dc2736e61c6ab82eadd5f9b35f1e3cf518",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Нікола",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-10-28",
+      "dateModified": "2026-10-28"
     },
     {
       "url": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/",
@@ -122,7 +236,26 @@
         "ru": "https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/",
         "x-default": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/"
       },
-      "content_sha256": "38a40238ce5a3550642e1587ca57bd4aaf37b9fd3f1c22019a0eff5f97e7486d"
+      "content_sha256": "357f734e04dcff07fffe3edc33eacdd6a0d85ba4e4d611fbc570aaaaf272cde9",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
+        "name": "Світлана Загвоздкіна",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/svitlana-zahvozdkina.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-05",
+      "dateModified": "2026-11-05"
     },
     {
       "url": "https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/",
@@ -135,7 +268,26 @@
         "ru": "https://expres-polish.pl/ru/blog/polskij-molodezhnyj-sleng/",
         "x-default": "https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/"
       },
-      "content_sha256": "be7e95e0a90dd653759ce296a90bf93a150358f38d2c966fbbfe137d98aaef94"
+      "content_sha256": "0d0c369a9155796ffb8eecf39cc0e78a751fddc5d9ddb0451404038a67c94e2f",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Нікола",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26"
     },
     {
       "url": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/",
@@ -148,7 +300,26 @@
         "ru": "https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/",
         "x-default": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/"
       },
-      "content_sha256": "594a7592d09091a59cb278b7c9a1d2aff088adbc757ed4d6ca8fc320487205f3"
+      "content_sha256": "d265ddeae714dcadd62b950a2b7dd41111b5be469d07dbecf0408f86f58339ac",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Нікола",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-11-11"
     },
     {
       "url": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/",
@@ -161,7 +332,26 @@
         "ru": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/"
       },
-      "content_sha256": "4794a5bef49c592763924ac799d83588cb613e008eb7964e4dea673f68d500ec"
+      "content_sha256": "6a2e7cbeab75e0f24b03038f5e1b6d0cae19ff00eb5e34e3f1dd26104bd02a9e",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Нікола",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30"
     },
     {
       "url": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/",
@@ -174,7 +364,26 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/"
       },
-      "content_sha256": "f94404fa0f86fd9e7a7420d878ea16f27ba8f75641e154fdd0675d0021f2a320"
+      "content_sha256": "bc3e4294b64e39b4088a6a21a1d93fd25c5f7ec6447ced3861b8611baca62467",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
+        "name": "Світлана Загвоздкіна",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/svitlana-zahvozdkina.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-03",
+      "dateModified": "2026-11-03"
     },
     {
       "url": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/",
@@ -187,7 +396,26 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/"
       },
-      "content_sha256": "24a7992f050dbf5258185fe43f49e637a401dd7c17d98f1e91612cc838f40a25"
+      "content_sha256": "a11e1bc2119a88286d2cc372907b9ea76a3ed33b07abc4a11846fb8dac78046d",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-ola",
+        "name": "Оля",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Ola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-ola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-11-19"
     },
     {
       "url": "https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/",
@@ -200,7 +428,26 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/",
         "x-default": "https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/"
       },
-      "content_sha256": "c2757bee32e830527c351f84b57c59f363d2b5bab11097086ed6698b7c2fe643"
+      "content_sha256": "b8afae869a6d1a0a9b414b9cd6e3d0190ce04c5d5e0953423a93809d2b0cad38",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
+        "name": "Світлана Загвоздкіна",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/svitlana-zahvozdkina.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-11-11"
     },
     {
       "url": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/",
@@ -213,7 +460,26 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/"
       },
-      "content_sha256": "20367d2723a5f74e23879d929ec96ed6eb7ad7362ac0f450d3a6a448197d6ecd"
+      "content_sha256": "968b3650c2a14f997b6774e021dbcc56d800ef5cdb25ff513d534dab64e9a34c",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-ola",
+        "name": "Оля",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Ola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-ola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-21",
+      "dateModified": "2026-11-21"
     },
     {
       "url": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/",
@@ -226,7 +492,26 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/"
       },
-      "content_sha256": "b2c57c3016145fb07a142ff5f2cd33636a0de5b24cb416f6393e1d2ff04d37a7"
+      "content_sha256": "006527f9e336143726b00b528066779ba235e87f2a0cd90be7c209ed0435c55b",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-ola",
+        "name": "Оля",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Ola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-ola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-06",
+      "dateModified": "2026-11-06"
     },
     {
       "url": "https://expres-polish.pl/derzhavnyi-ispyt-b1/",
@@ -317,7 +602,26 @@
         "ru": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/",
         "x-default": "https://expres-polish.pl/blog/b1-chy-telc-2026/"
       },
-      "content_sha256": "eee6492e56586c303133075730f5220ef58fd3e8d2e27f9735311b2b54f29cac"
+      "content_sha256": "64ef075e7d75e52a91cc0d437139d8a9866efd52981daa39bd36607713132339",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарья",
+        "jobTitle": "Основательница школы и преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-10-26"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
@@ -330,7 +634,26 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/"
       },
-      "content_sha256": "2796acb7bfc267590ed4a8a638c78cd23a30572829d2557030a124451f0a2efb"
+      "content_sha256": "9948e725d1ca48d31708674cdb1468ffb39150c1fb1f98e1da0de69196091a95",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-ola",
+        "name": "Оля",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Ola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-ola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-11-19"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/",
@@ -343,7 +666,26 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/"
       },
-      "content_sha256": "b88c4ae83cd1eb15f7a7ddd685cfac4b203a1519053b17f73cdcc1a93d2a7d2c"
+      "content_sha256": "4328031ab0c206c7992ec376f73cf8c124d0ce07fbe117656f48a0c873435b36",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
+        "name": "Светлана Загвоздкина",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/svitlana-zahvozdkina.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-03",
+      "dateModified": "2026-11-03"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/",
@@ -356,7 +698,26 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/",
         "x-default": "https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/"
       },
-      "content_sha256": "de7c5d18cd832ed21f63d805da8946c059ec7f9827735961718a193153746f08"
+      "content_sha256": "030c5ea536859c72b10c5be67565002d8acaaefb146921218c1a5607f33cf347",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
+        "name": "Светлана Загвоздкина",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/svitlana-zahvozdkina.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-11-11"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/",
@@ -369,7 +730,26 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/"
       },
-      "content_sha256": "bf4baad7c2fb0267e28c5d62ad1017a346f4547154613840be2c786245cd1e31"
+      "content_sha256": "b5f6e541dcf8c375136380a17aee1b839841e9d2abc534e77e2663949a671bd4",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-ola",
+        "name": "Оля",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Ola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-ola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-21",
+      "dateModified": "2026-11-21"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
@@ -382,7 +762,26 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/"
       },
-      "content_sha256": "569db5dc817f87d635b38b758cd0534a79d07b5857cc82b6e147b2ffe8a93a89"
+      "content_sha256": "fd52ac8a8db0dbff5f6714260fd3a35f6340d7f63a0a6b135c805508d1bc5443",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-ola",
+        "name": "Оля",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Ola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-ola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-06",
+      "dateModified": "2026-11-06"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/",
@@ -395,7 +794,26 @@
         "ru": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/",
         "x-default": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/"
       },
-      "content_sha256": "b10ed57b349455268113481a5daad076bb36b6bcf1099a022810392e9f762afb"
+      "content_sha256": "90e67331c8d479fa322adec38ff591141a997fc0c99e8180a5d18d62b32c07ae",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-ola",
+        "name": "Оля",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Ola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-ola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/podgotovka-k-b1/",
@@ -408,7 +826,26 @@
         "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-b1/",
         "x-default": "https://expres-polish.pl/blog/pidhotovka-do-b1/"
       },
-      "content_sha256": "020cf220f7922b3f88e9e18868f35c4f94673b551683504653b80ba1cb5a1f59"
+      "content_sha256": "d8c729fbe9ad9e12a3e8202337fd7dfe739bc5e3431b45791a990f1e94cb27d7",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарья",
+        "jobTitle": "Основательница школы и преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-10-26"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/",
@@ -421,7 +858,26 @@
         "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/",
         "x-default": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/"
       },
-      "content_sha256": "3240b52c1ce3f41740360134c5398311e5145f4634a67f7f5d84baa73bb59370"
+      "content_sha256": "21ee85628c727388384fb5a4e4da48f54beb660c50d89173a2873697444c98ca",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарья",
+        "jobTitle": "Основательница школы и преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/",
@@ -434,7 +890,26 @@
         "ru": "https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/",
         "x-default": "https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/"
       },
-      "content_sha256": "4bd798f283d758d04ab4075fc63d1af8351528b3bfa7ab437335997e7cd8b522"
+      "content_sha256": "94c2b763f8743b01454a1a2037a38333777dfb07a78d9aedfcb694f35312281e",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Никола",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-10-28",
+      "dateModified": "2026-10-28"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/",
@@ -447,7 +922,26 @@
         "ru": "https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/",
         "x-default": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/"
       },
-      "content_sha256": "e607015e2b8d1e9422ec24095197cfed343d81fb8f7ee32e8b5a802d6fd073a9"
+      "content_sha256": "af5d3c44b145461b1880e0b4fb06238e50342c28eb2fa3474a3405661f2a8fd7",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
+        "name": "Светлана Загвоздкина",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/svitlana-zahvozdkina.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-05",
+      "dateModified": "2026-11-05"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/polskij-molodezhnyj-sleng/",
@@ -460,7 +954,26 @@
         "ru": "https://expres-polish.pl/ru/blog/polskij-molodezhnyj-sleng/",
         "x-default": "https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/"
       },
-      "content_sha256": "d6df6fe48353a6faf999e833c4114796458fca6edafd978a64a1153acd87d2b4"
+      "content_sha256": "c4ce4f5345ac407bfa8dac0291049c18640397d6c11a2f258577336c8bb2812e",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Никола",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/",
@@ -473,7 +986,26 @@
         "ru": "https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/",
         "x-default": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/"
       },
-      "content_sha256": "a04d14edc90cebacd6fe04be75e5deaa66f32d36bbad3211abdc1d83d42291ae"
+      "content_sha256": "2bd39a06b8b90fba29ac739f80bba0bfddbbc71c64d8dfa036207f2295f21be7",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Никола",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-11-11"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
@@ -486,7 +1018,26 @@
         "ru": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/"
       },
-      "content_sha256": "6e6364988f591f4a0cd1c575baeb6d57dca9250610f725d02c8cb6d1fa7d1357"
+      "content_sha256": "0460998394a02f49e74af93468e6ad342f749bd270da5b72ff1a73b427bb1eaf",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Никола",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
@@ -499,7 +1050,26 @@
         "ru": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/"
       },
-      "content_sha256": "d97ff507db344182d00e6d81e43510c4070e21c531465b4ab1eda5f9a29647f9"
+      "content_sha256": "b67efa7bfd6b7bbe1855a74aa4b4c2135cfcf744d4d648ae9d3dad5480aeb45b",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
+        "name": "Светлана Загвоздкина",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/svitlana-zahvozdkina.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25"
     },
     {
       "url": "https://expres-polish.pl/ru/ekzameny/",

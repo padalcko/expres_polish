@@ -8,6 +8,16 @@ Language versions: [uk](https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-v
 
 > Популярный польский сленг: spoko, ogarniać, ziomek, sztos, masakra и другие выражения. Значение, перевод и примеры живого польского языка.
 
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-11
+
+Автор: [Никола](https://expres-polish.pl/ru/nasha-komanda/#person-nikola)
+
+Преподаватель польского языка
+
 Опубликовано: 11.11.2026
 
 ## Почему поляки говорят не так, как в учебниках

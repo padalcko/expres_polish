@@ -8,6 +8,16 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoy
 
 > Вчимося замовляти їжу в Польщі: польські фрази для ресторану, меню, спілкування з офіціантом, оплата рахунку та тест із 10 запитань.
 
+Автор (@id): `https://expres-polish.pl/#person-ola`
+
+Видавець: Expres Polish
+
+Оновлено: 2026-11-21
+
+Автор: [Оля](https://expres-polish.pl/nasha-komanda/#person-ola)
+
+Викладачка польської мови
+
 Опубліковано: 21.11.2026
 
 Уявіть, що ви зайшли до затишного ресторану у Вроцлаві. Офіціант приносить меню, усміхається й запитує: **Co podać do picia?**

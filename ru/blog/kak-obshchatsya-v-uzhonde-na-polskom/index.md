@@ -8,6 +8,16 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhond
 
 > Учим польский для посещения ужонда: PESEL, meldunek, документы, заявления, полезные диалоги и тест из 10 вопросов от Expres Polish.
 
+Автор (@id): `https://expres-polish.pl/#person-ola`
+
+Издатель: Expres Polish
+
+Обновлено: 2026-11-19
+
+Автор: [Оля](https://expres-polish.pl/ru/nasha-komanda/#person-ola)
+
+Преподаватель польского языка
+
 Опубликовано: 19.11.2026
 
 Вы переехали в Польшу, нашли квартиру, начали работать или учиться. Рано или поздно возникает необходимость посетить польское государственное учреждение — urząd.
