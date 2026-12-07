@@ -99,7 +99,9 @@ def discover():
         alternates = {n.attrs['hreflang']:n.attrs['href'] for n in tags if n.tag=='link' and n.attrs.get('hreflang')}
         schemas = [json.loads(n.text_raw()) for n in tags if n.tag=='script' and n.attrs.get('type')=='application/ld+json']
         article = next((schema for schema in schemas if schema.get('@type') in ('BlogPosting', 'Article')), {})
-        pages.append(dict(path=path,canonical=url,source=source,main=main[0],tags=tags,title=h1[0].text(),lang=lang,meta=meta,alternates=alternates,schemas=schemas,article=article,md=BASE+'/'+md_path(path).as_posix()))
+        testing = next((json.loads(n.text_raw()) for n in tags
+                        if n.tag=='script' and n.attrs.get('id')=='testing-discovery'), None)
+        pages.append(dict(path=path,canonical=url,source=source,main=main[0],tags=tags,title=h1[0].text(),lang=lang,meta=meta,alternates=alternates,schemas=schemas,article=article,testing=testing,md=BASE+'/'+md_path(path).as_posix()))
     lookup={p['canonical']:p for p in pages}
     for p in pages:
         assert set(p['alternates'])=={'uk','ru','x-default'}, p['path']
@@ -195,7 +197,8 @@ def outputs():
         out[md_path(p['path']).as_posix()]=md
         out[p['path'].as_posix()]=integrate(p['source'],p['path'])
         catalog.append({'url':p['canonical'],'markdown':p['md'],'language':p['lang'],'title':p['title'],'description':p['meta'].get('description',''),'alternates':p['alternates'],'content_sha256':hashlib.sha256(md.encode()).hexdigest(),
-                        **{key: p['article'][key] for key in ARTICLE_FIELDS if key in p['article']}, **learning})
+                        **{key: p['article'][key] for key in ARTICLE_FIELDS if key in p['article']}, **learning,
+                        **(p['testing'] or {})})
     llms='# Expres Polish\n\n> Polish language school in Wrocław and online. Website languages: Ukrainian and Russian.\n\nCanonical HTML pages are the source of truth. Markdown preserves their language and public text; navigation, forms and interactive controls are omitted. Course enrolment is not exam registration.\n\n'
     for lang,label in [('uk','Українською'),('ru','На русском')]:
         llms+='## '+label+'\n\n'

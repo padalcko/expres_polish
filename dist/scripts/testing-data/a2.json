@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "A2-R01",
+    "level": "A2",
+    "category": "reading",
+    "question": "Lekarz przyjmuje dziś tylko do południa. Kiedy można przyjść?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Przed południem"
+      },
+      {
+        "id": "b",
+        "text": "Wieczorem"
+      },
+      {
+        "id": "c",
+        "text": "Po północy"
+      },
+      {
+        "id": "d",
+        "text": "Po godzinie 18"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Do południa означає до полудня.",
+      "ru": "Do południa означает до полудня."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-R02",
+    "level": "A2",
+    "category": "reading",
+    "question": "Autobus spóźni się o 20 minut. Miał odjechać o 10.00. Kiedy odjedzie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O 10.20"
+      },
+      {
+        "id": "b",
+        "text": "O 9.40"
+      },
+      {
+        "id": "c",
+        "text": "O 10.40"
+      },
+      {
+        "id": "d",
+        "text": "O 11.00"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "До часу відправлення додаємо 20 хвилин.",
+      "ru": "Ко времени отправления прибавляем 20 минут."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-R03",
+    "level": "A2",
+    "category": "reading",
+    "question": "Mieszkanie kosztuje 2500 zł miesięcznie bez opłat za prąd. Czy prąd jest w cenie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nie"
+      },
+      {
+        "id": "b",
+        "text": "Tak"
+      },
+      {
+        "id": "c",
+        "text": "Tylko zimą"
+      },
+      {
+        "id": "d",
+        "text": "Tylko latem"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Без оплати електроенергії.",
+      "ru": "Без оплаты электроэнергии."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-R04",
+    "level": "A2",
+    "category": "reading",
+    "question": "Klienci mogą zwrócić towar w ciągu 14 dni. Ile mają czasu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dwa tygodnie"
+      },
+      {
+        "id": "b",
+        "text": "Tydzień"
+      },
+      {
+        "id": "c",
+        "text": "Miesiąc"
+      },
+      {
+        "id": "d",
+        "text": "Trzy dni"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "14 днів становлять два тижні.",
+      "ru": "14 дней составляют две недели."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-R05",
+    "level": "A2",
+    "category": "reading",
+    "question": "Basen jest nieczynny z powodu awarii. Dlaczego jest zamknięty?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Z powodu usterki"
+      },
+      {
+        "id": "b",
+        "text": "Z powodu wakacji"
+      },
+      {
+        "id": "c",
+        "text": "Z powodu śniegu"
+      },
+      {
+        "id": "d",
+        "text": "Z powodu święta"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Awaria означає несправність.",
+      "ru": "Awaria означает неисправность."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-R06",
+    "level": "A2",
+    "category": "reading",
+    "question": "Ewa nie przyszła do pracy, ponieważ zachorowała. Dlaczego jej nie ma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jest chora"
+      },
+      {
+        "id": "b",
+        "text": "Jest na zakupach"
+      },
+      {
+        "id": "c",
+        "text": "Zmieniła pracę"
+      },
+      {
+        "id": "d",
+        "text": "Wyjechała na urlop"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Zachorować означає захворіти.",
+      "ru": "Zachorować означает заболеть."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-R07",
+    "level": "A2",
+    "category": "reading",
+    "question": "Prosimy wyłączyć telefony przed rozpoczęciem filmu. Co trzeba zrobić?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wyłączyć telefon"
+      },
+      {
+        "id": "b",
+        "text": "Włączyć telefon"
+      },
+      {
+        "id": "c",
+        "text": "Kupić telefon"
+      },
+      {
+        "id": "d",
+        "text": "Naładować telefon"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wyłączyć означає вимкнути.",
+      "ru": "Wyłączyć означает выключить."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-R08",
+    "level": "A2",
+    "category": "reading",
+    "question": "Tomek pracuje od poniedziałku do piątku. W weekend odpoczywa. Kiedy ma wolne?",
+    "options": [
+      {
+        "id": "a",
+        "text": "W sobotę i niedzielę"
+      },
+      {
+        "id": "b",
+        "text": "W poniedziałek"
+      },
+      {
+        "id": "c",
+        "text": "W środę"
+      },
+      {
+        "id": "d",
+        "text": "W piątek"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Weekend охоплює суботу та неділю.",
+      "ru": "Выходные включают субботу и воскресенье."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-R09",
+    "level": "A2",
+    "category": "reading",
+    "question": "Do rejestracji potrzebny jest dokument tożsamości. Co należy przynieść?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dokument potwierdzający tożsamość"
+      },
+      {
+        "id": "b",
+        "text": "Paragon"
+      },
+      {
+        "id": "c",
+        "text": "Bilet autobusowy"
+      },
+      {
+        "id": "d",
+        "text": "Zdjęcie mieszkania"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Документ має підтверджувати особу.",
+      "ru": "Документ должен подтверждать личность."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-R10",
+    "level": "A2",
+    "category": "reading",
+    "question": "Zamówienie będzie gotowe najwcześniej jutro. Czy można je odebrać dzisiaj?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nie"
+      },
+      {
+        "id": "b",
+        "text": "Tak"
+      },
+      {
+        "id": "c",
+        "text": "Tylko rano"
+      },
+      {
+        "id": "d",
+        "text": "Tylko wieczorem"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Najwcześniej jutro означає не раніше завтра.",
+      "ru": "Najwcześniej jutro означает не раньше завтра."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-G01",
+    "level": "A2",
+    "category": "grammar",
+    "question": "Wczoraj ... do lekarza i dostałem receptę.",
+    "options": [
+      {
+        "id": "a",
+        "text": "poszedłem"
+      },
+      {
+        "id": "b",
+        "text": "pójdę"
+      },
+      {
+        "id": "c",
+        "text": "chodzę"
+      },
+      {
+        "id": "d",
+        "text": "idę jutro"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Завершена дія в минулому.",
+      "ru": "Завершённое действие в прошлом."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-G02",
+    "level": "A2",
+    "category": "grammar",
+    "question": "Jutro ... zakupy po pracy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "zrobię"
+      },
+      {
+        "id": "b",
+        "text": "zrobiłem"
+      },
+      {
+        "id": "c",
+        "text": "robiłem wczoraj"
+      },
+      {
+        "id": "d",
+        "text": "zrobiony"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Jutro вказує на майбутній час.",
+      "ru": "Jutro указывает на будущее время."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-G03",
+    "level": "A2",
+    "category": "grammar",
+    "question": "Rozmawiam z ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "kolegą"
+      },
+      {
+        "id": "b",
+        "text": "kolega"
+      },
+      {
+        "id": "c",
+        "text": "kolegę"
+      },
+      {
+        "id": "d",
+        "text": "koledze"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після z у цьому значенні потрібен орудний відмінок.",
+      "ru": "После z в этом значении нужен творительный падеж."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-G04",
+    "level": "A2",
+    "category": "grammar",
+    "question": "Potrzebuję ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "pomocy"
+      },
+      {
+        "id": "b",
+        "text": "pomoc"
+      },
+      {
+        "id": "c",
+        "text": "pomocą"
+      },
+      {
+        "id": "d",
+        "text": "pomocyą"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Potrzebować вимагає родового відмінка.",
+      "ru": "Potrzebować требует родительного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-G05",
+    "level": "A2",
+    "category": "grammar",
+    "question": "To mieszkanie jest większe ... poprzednie.",
+    "options": [
+      {
+        "id": "a",
+        "text": "niż"
+      },
+      {
+        "id": "b",
+        "text": "przez"
+      },
+      {
+        "id": "c",
+        "text": "od kiedy"
+      },
+      {
+        "id": "d",
+        "text": "żeby"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Niż використовується при порівнянні.",
+      "ru": "Niż используется при сравнении."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-G06",
+    "level": "A2",
+    "category": "grammar",
+    "question": "Proszę nie ... tutaj.",
+    "options": [
+      {
+        "id": "a",
+        "text": "palić"
+      },
+      {
+        "id": "b",
+        "text": "palisz"
+      },
+      {
+        "id": "c",
+        "text": "palą"
+      },
+      {
+        "id": "d",
+        "text": "paliłem"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після proszę nie використовується інфінітив.",
+      "ru": "После proszę nie используется инфинитив."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-G07",
+    "level": "A2",
+    "category": "grammar",
+    "question": "Wracam właśnie ... pracy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "z"
+      },
+      {
+        "id": "b",
+        "text": "do"
+      },
+      {
+        "id": "c",
+        "text": "na"
+      },
+      {
+        "id": "d",
+        "text": "przez"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Z pracy означає з роботи.",
+      "ru": "Z pracy означает с работы."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-G08",
+    "level": "A2",
+    "category": "grammar",
+    "question": "Czy możesz ... pomóc?",
+    "options": [
+      {
+        "id": "a",
+        "text": "mi"
+      },
+      {
+        "id": "b",
+        "text": "mniego"
+      },
+      {
+        "id": "c",
+        "text": "ja"
+      },
+      {
+        "id": "d",
+        "text": "mój"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Pomóc вимагає давального відмінка.",
+      "ru": "Pomóc требует дательного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-G09",
+    "level": "A2",
+    "category": "grammar",
+    "question": "Nie kupiłam chleba, ... sklep był zamknięty.",
+    "options": [
+      {
+        "id": "a",
+        "text": "ponieważ"
+      },
+      {
+        "id": "b",
+        "text": "żeby"
+      },
+      {
+        "id": "c",
+        "text": "albo"
+      },
+      {
+        "id": "d",
+        "text": "mimo"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Ponieważ вводить причину.",
+      "ru": "Ponieważ вводит причину."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-G10",
+    "level": "A2",
+    "category": "grammar",
+    "question": "Chciałbym ... bilet do Krakowa.",
+    "options": [
+      {
+        "id": "a",
+        "text": "kupić"
+      },
+      {
+        "id": "b",
+        "text": "kupuję"
+      },
+      {
+        "id": "c",
+        "text": "kupiłem"
+      },
+      {
+        "id": "d",
+        "text": "kupiony"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після chciałbym використовується інфінітив.",
+      "ru": "После chciałbym используется инфинитив."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-G11",
+    "level": "A2",
+    "category": "grammar",
+    "question": "Spotkamy się ... dwie godziny.",
+    "options": [
+      {
+        "id": "a",
+        "text": "za"
+      },
+      {
+        "id": "b",
+        "text": "od"
+      },
+      {
+        "id": "c",
+        "text": "przez"
+      },
+      {
+        "id": "d",
+        "text": "podczas"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Za dwie godziny означає через дві години.",
+      "ru": "Za dwie godziny означает через два часа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-G12",
+    "level": "A2",
+    "category": "grammar",
+    "question": "Dzieci ... teraz w ogrodzie.",
+    "options": [
+      {
+        "id": "a",
+        "text": "bawią się"
+      },
+      {
+        "id": "b",
+        "text": "bawi się"
+      },
+      {
+        "id": "c",
+        "text": "bawisz się"
+      },
+      {
+        "id": "d",
+        "text": "bawię się"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Dzieci вимагає третьої особи множини.",
+      "ru": "Dzieci требует третьего лица множественного числа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-V01",
+    "level": "A2",
+    "category": "vocabulary",
+    "question": "Co oznacza wynajmować mieszkanie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Korzystać z mieszkania za opłatą"
+      },
+      {
+        "id": "b",
+        "text": "Budować mieszkanie"
+      },
+      {
+        "id": "c",
+        "text": "Sprzątać mieszkanie"
+      },
+      {
+        "id": "d",
+        "text": "Sprzedawać meble"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wynajmować означає орендувати.",
+      "ru": "Wynajmować означает арендовать."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-V02",
+    "level": "A2",
+    "category": "vocabulary",
+    "question": "Co dostajemy po zakupie w sklepie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paragon"
+      },
+      {
+        "id": "b",
+        "text": "Receptę"
+      },
+      {
+        "id": "c",
+        "text": "Paszport"
+      },
+      {
+        "id": "d",
+        "text": "Dyplom"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Paragon означає касовий чек.",
+      "ru": "Paragon означает кассовый чек."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-V03",
+    "level": "A2",
+    "category": "vocabulary",
+    "question": "Osoba bez pracy jest ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "bezrobotna"
+      },
+      {
+        "id": "b",
+        "text": "bezdomna"
+      },
+      {
+        "id": "c",
+        "text": "zmęczona"
+      },
+      {
+        "id": "d",
+        "text": "zajęta"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Bezrobotna означає безробітна.",
+      "ru": "Bezrobotna означает безработная."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-V04",
+    "level": "A2",
+    "category": "vocabulary",
+    "question": "Co oznacza przesiadka?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zmiana środka transportu podczas podróży"
+      },
+      {
+        "id": "b",
+        "text": "Kupno samochodu"
+      },
+      {
+        "id": "c",
+        "text": "Koniec pracy"
+      },
+      {
+        "id": "d",
+        "text": "Początek wakacji"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Przesiadka означає пересадка.",
+      "ru": "Przesiadka означает пересадка."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-V05",
+    "level": "A2",
+    "category": "vocabulary",
+    "question": "Co lekarz wystawia na lek na receptę?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Receptę"
+      },
+      {
+        "id": "b",
+        "text": "Paragon"
+      },
+      {
+        "id": "c",
+        "text": "Bilet"
+      },
+      {
+        "id": "d",
+        "text": "Umowę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Recepta означає рецепт.",
+      "ru": "Recepta означает рецепт."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-V06",
+    "level": "A2",
+    "category": "vocabulary",
+    "question": "Co oznacza opóźnienie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spóźnienie"
+      },
+      {
+        "id": "b",
+        "text": "Przyspieszenie"
+      },
+      {
+        "id": "c",
+        "text": "Obniżkę"
+      },
+      {
+        "id": "d",
+        "text": "Podwyżkę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Opóźnienie означає затримка.",
+      "ru": "Opóźnienie означает задержка."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-V07",
+    "level": "A2",
+    "category": "vocabulary",
+    "question": "Gdzie wysyłamy list?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Na poczcie"
+      },
+      {
+        "id": "b",
+        "text": "W aptece"
+      },
+      {
+        "id": "c",
+        "text": "W piekarni"
+      },
+      {
+        "id": "d",
+        "text": "W kinie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Poczta означає пошта.",
+      "ru": "Poczta означает почта."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-V08",
+    "level": "A2",
+    "category": "vocabulary",
+    "question": "Co oznacza wolne miejsce w autobusie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Niezajęte siedzenie"
+      },
+      {
+        "id": "b",
+        "text": "Bezpłatny bilet"
+      },
+      {
+        "id": "c",
+        "text": "Zamknięte drzwi"
+      },
+      {
+        "id": "d",
+        "text": "Zepsuty autobus"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wolne тут означає незайняте.",
+      "ru": "Wolne здесь означает свободное."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-V09",
+    "level": "A2",
+    "category": "vocabulary",
+    "question": "Co oznacza podwyżka wynagrodzenia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Większa pensja"
+      },
+      {
+        "id": "b",
+        "text": "Krótszy urlop"
+      },
+      {
+        "id": "c",
+        "text": "Utrata pracy"
+      },
+      {
+        "id": "d",
+        "text": "Mniejsza pensja"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Podwyżka означає підвищення.",
+      "ru": "Podwyżka означает повышение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-V10",
+    "level": "A2",
+    "category": "vocabulary",
+    "question": "Co oznacza ważny paszport?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paszport, którego termin ważności nie upłynął"
+      },
+      {
+        "id": "b",
+        "text": "Bardzo ciężki paszport"
+      },
+      {
+        "id": "c",
+        "text": "Zgubiony paszport"
+      },
+      {
+        "id": "d",
+        "text": "Paszport bez zdjęcia"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Ważny тут означає чинний.",
+      "ru": "Ważny здесь означает действительный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-C01",
+    "level": "A2",
+    "category": "communication",
+    "question": "Jak umówisz wizytę u lekarza?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chciałbym umówić się na wizytę"
+      },
+      {
+        "id": "b",
+        "text": "Chciałbym kupić bilet"
+      },
+      {
+        "id": "c",
+        "text": "Poproszę rachunek"
+      },
+      {
+        "id": "d",
+        "text": "Gdzie jest peron?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Umówić się означає домовитися про зустріч.",
+      "ru": "Umówić się означает договориться о встрече."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-C02",
+    "level": "A2",
+    "category": "communication",
+    "question": "Jak zapytasz o drogę na dworzec?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jak dojść na dworzec?"
+      },
+      {
+        "id": "b",
+        "text": "Ile kosztuje chleb?"
+      },
+      {
+        "id": "c",
+        "text": "Gdzie pracujesz?"
+      },
+      {
+        "id": "d",
+        "text": "Czy masz dzieci?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Dojść означає дійти.",
+      "ru": "Dojść означает дойти."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-C03",
+    "level": "A2",
+    "category": "communication",
+    "question": "Jak zgłosisz brak internetu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nie działa mi internet"
+      },
+      {
+        "id": "b",
+        "text": "Nie mam apetytu"
+      },
+      {
+        "id": "c",
+        "text": "Zgubiłem bilet"
+      },
+      {
+        "id": "d",
+        "text": "Chcę zamówić obiad"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Репліка описує несправність інтернету.",
+      "ru": "Реплика описывает неисправность интернета."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-C04",
+    "level": "A2",
+    "category": "communication",
+    "question": "Jak poprosisz o większy rozmiar ubrania?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy mają Państwo większy rozmiar?"
+      },
+      {
+        "id": "b",
+        "text": "Czy sklep jest daleko?"
+      },
+      {
+        "id": "c",
+        "text": "Czy mogę zapłacić jutro?"
+      },
+      {
+        "id": "d",
+        "text": "Czy to jest bilet?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Rozmiar означає розмір.",
+      "ru": "Rozmiar означает размер."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-C05",
+    "level": "A2",
+    "category": "communication",
+    "question": "Jak zapytasz o możliwość płacenia kartą?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy mogę zapłacić kartą?"
+      },
+      {
+        "id": "b",
+        "text": "Czy mogę otworzyć okno?"
+      },
+      {
+        "id": "c",
+        "text": "Czy mogę usiąść?"
+      },
+      {
+        "id": "d",
+        "text": "Czy mogę wyjść?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Запитання про спосіб оплати.",
+      "ru": "Вопрос о способе оплаты."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-C06",
+    "level": "A2",
+    "category": "communication",
+    "question": "Jak poinformujesz szefa o spóźnieniu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Przepraszam, spóźnię się około 15 minut"
+      },
+      {
+        "id": "b",
+        "text": "Dziękuję za zakupy"
+      },
+      {
+        "id": "c",
+        "text": "Proszę o rachunek"
+      },
+      {
+        "id": "d",
+        "text": "Nie znam tej ulicy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Spóźnię się означає запізнюся.",
+      "ru": "Spóźnię się означает опоздаю."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-C07",
+    "level": "A2",
+    "category": "communication",
+    "question": "Jak zapytasz o koszty wynajmu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ile wynosi miesięczny czynsz?"
+      },
+      {
+        "id": "b",
+        "text": "Która jest godzina?"
+      },
+      {
+        "id": "c",
+        "text": "Gdzie jest apteka?"
+      },
+      {
+        "id": "d",
+        "text": "Kiedy odjeżdża pociąg?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Czynsz означає орендну або квартирну плату.",
+      "ru": "Czynsz означает арендную или квартирную плату."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A2-C08",
+    "level": "A2",
+    "category": "communication",
+    "question": "Jak poprosisz o wolniejszą mowę?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy może Pan mówić wolniej?"
+      },
+      {
+        "id": "b",
+        "text": "Czy może Pan mówić głośniej?"
+      },
+      {
+        "id": "c",
+        "text": "Czy może Pan zamknąć drzwi?"
+      },
+      {
+        "id": "d",
+        "text": "Czy może Pan zapłacić?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wolniej означає повільніше.",
+      "ru": "Wolniej означает медленнее."
+    },
+    "reviewStatus": "approved"
+  }
+]

@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "B2-R01",
+    "level": "B2",
+    "category": "reading",
+    "question": "Praca zdalna ogranicza dojazdy, lecz utrudnia niektórym oddzielenie obowiązków zawodowych od życia prywatnego. Jaki problem wskazano?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zachowanie równowagi między pracą a życiem prywatnym"
+      },
+      {
+        "id": "b",
+        "text": "Brak transportu publicznego"
+      },
+      {
+        "id": "c",
+        "text": "Zbyt wysokie pensje"
+      },
+      {
+        "id": "d",
+        "text": "Całkowity brak zalet pracy zdalnej"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Автор протиставляє перевагу та недолік.",
+      "ru": "Автор противопоставляет преимущество и недостаток."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R02",
+    "level": "B2",
+    "category": "reading",
+    "question": "Nowe przepisy nie przyniosły oczekiwanych efektów, gdyż przedsiębiorcom zabrakło wsparcia w okresie przejściowym. Co było przyczyną?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Niewystarczające wsparcie"
+      },
+      {
+        "id": "b",
+        "text": "Brak publikacji przepisów"
+      },
+      {
+        "id": "c",
+        "text": "Nadmiar pracowników"
+      },
+      {
+        "id": "d",
+        "text": "Obniżenie cen"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Gdyż вводить причину.",
+      "ru": "Gdyż вводит причину."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R03",
+    "level": "B2",
+    "category": "reading",
+    "question": "Technologia ułatwia życie, jednak nadmierne poleganie na niej może ograniczać samodzielność. Jakie stanowisko zajmuje autor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dostrzega korzyści i zagrożenia"
+      },
+      {
+        "id": "b",
+        "text": "Całkowicie odrzuca technologię"
+      },
+      {
+        "id": "c",
+        "text": "Nie widzi żadnych wad"
+      },
+      {
+        "id": "d",
+        "text": "Nie przedstawia opinii"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Збалансована оцінка явища.",
+      "ru": "Взвешенная оценка явления."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R04",
+    "level": "B2",
+    "category": "reading",
+    "question": "Projekt zakończył się sukcesem mimo trudności, przede wszystkim dzięki zaangażowaniu zespołu. Co przesądziło o sukcesie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zaangażowanie zespołu"
+      },
+      {
+        "id": "b",
+        "text": "Brak przeszkód"
+      },
+      {
+        "id": "c",
+        "text": "Zmiana kierownictwa"
+      },
+      {
+        "id": "d",
+        "text": "Ograniczenie zatrudnienia"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Przede wszystkim виділяє головний чинник.",
+      "ru": "Przede wszystkim выделяет главный фактор."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R05",
+    "level": "B2",
+    "category": "reading",
+    "question": "Wyniki należy interpretować ostrożnie, ponieważ badanie objęło niewielką grupę respondentów. Dlaczego?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mała próba ogranicza możliwość uogólnienia"
+      },
+      {
+        "id": "b",
+        "text": "Badanie było anonimowe"
+      },
+      {
+        "id": "c",
+        "text": "Wyniki zostały ukryte"
+      },
+      {
+        "id": "d",
+        "text": "Respondenci byli wynagradzani"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Невелика вибірка обмежує узагальнення.",
+      "ru": "Небольшая выборка ограничивает обобщение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R06",
+    "level": "B2",
+    "category": "reading",
+    "question": "Decyzję odłożono do czasu zakończenia konsultacji społecznych. Co musi nastąpić wcześniej?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zakończenie konsultacji"
+      },
+      {
+        "id": "b",
+        "text": "Realizacja inwestycji"
+      },
+      {
+        "id": "c",
+        "text": "Likwidacja projektu"
+      },
+      {
+        "id": "d",
+        "text": "Podwyższenie cen"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Рішення залежить від завершення консультацій.",
+      "ru": "Решение зависит от завершения консультаций."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R07",
+    "level": "B2",
+    "category": "reading",
+    "question": "Nie tyle brak środków, ile niewłaściwe zarządzanie doprowadziło do porażki. Co było główną przyczyną?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Niewłaściwe zarządzanie"
+      },
+      {
+        "id": "b",
+        "text": "Wyłącznie brak pieniędzy"
+      },
+      {
+        "id": "c",
+        "text": "Brak klientów"
+      },
+      {
+        "id": "d",
+        "text": "Wysokie podatki"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Nie tyle... ile переносить акцент на другий чинник.",
+      "ru": "Nie tyle... ile переносит акцент на второй фактор."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R08",
+    "level": "B2",
+    "category": "reading",
+    "question": "Pojedyncze działania nie wystarczą, jeśli nie stanowią części długofalowej strategii. Co jest konieczne?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spójna strategia długoterminowa"
+      },
+      {
+        "id": "b",
+        "text": "Jednorazowa kampania"
+      },
+      {
+        "id": "c",
+        "text": "Rezygnacja z działań"
+      },
+      {
+        "id": "d",
+        "text": "Zwiększenie liczby ekspertów"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Długofalowy означає довгостроковий.",
+      "ru": "Długofalowy означает долгосрочный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R09",
+    "level": "B2",
+    "category": "reading",
+    "question": "Mieszkańcy poparli modernizację, zastrzegając, że nie może ograniczyć zieleni. Jakie jest ich stanowisko?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Poparcie warunkowe"
+      },
+      {
+        "id": "b",
+        "text": "Bezwarunkowa zgoda"
+      },
+      {
+        "id": "c",
+        "text": "Całkowity sprzeciw"
+      },
+      {
+        "id": "d",
+        "text": "Brak opinii"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Zastrzeżenie обмежує згоду.",
+      "ru": "Оговорка ограничивает согласие."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R10",
+    "level": "B2",
+    "category": "reading",
+    "question": "Rozwiązanie sprawdzało się w małych firmach, natomiast w dużych okazało się niewystarczające. Co wynika z tekstu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Skuteczność zależała od wielkości firmy"
+      },
+      {
+        "id": "b",
+        "text": "Rozwiązanie było uniwersalne"
+      },
+      {
+        "id": "c",
+        "text": "Rozwiązanie nie działało nigdzie"
+      },
+      {
+        "id": "d",
+        "text": "Duże firmy nie potrzebują zmian"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Natomiast виражає зіставлення.",
+      "ru": "Natomiast выражает сопоставление."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R11",
+    "level": "B2",
+    "category": "reading",
+    "question": "Firma nie wyklucza inwestycji, uzależniając je od przyszłej sytuacji gospodarczej. Czy inwestycje są pewne?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nie, zależą od warunków"
+      },
+      {
+        "id": "b",
+        "text": "Tak, zostały ukończone"
+      },
+      {
+        "id": "c",
+        "text": "Nie, definitywnie je odwołano"
+      },
+      {
+        "id": "d",
+        "text": "Tak, niezależnie od warunków"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Можливість не є гарантією.",
+      "ru": "Возможность не является гарантией."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R12",
+    "level": "B2",
+    "category": "reading",
+    "question": "Wzrost sprzedaży nie musi poprawiać rentowności, zwłaszcza gdy rosną koszty. Jaki jest wniosek?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Większa sprzedaż nie gwarantuje większej rentowności"
+      },
+      {
+        "id": "b",
+        "text": "Koszty zawsze zwiększają zysk"
+      },
+      {
+        "id": "c",
+        "text": "Sprzedaż jest nieistotna"
+      },
+      {
+        "id": "d",
+        "text": "Rentowność zależy tylko od reklamy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Автор розрізняє продажі та прибутковість.",
+      "ru": "Автор различает продажи и прибыльность."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R13",
+    "level": "B2",
+    "category": "reading",
+    "question": "Wbrew powszechnemu przekonaniu krótkie regularne powtórki mogą być skuteczniejsze niż jednorazowa długa nauka. Co podkreślono?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Znaczenie regularności"
+      },
+      {
+        "id": "b",
+        "text": "Brak sensu nauki"
+      },
+      {
+        "id": "c",
+        "text": "Wyższość jednorazowej nauki"
+      },
+      {
+        "id": "d",
+        "text": "Konieczność nauki raz w miesiącu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wbrew означає всупереч.",
+      "ru": "Wbrew означает вопреки."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R14",
+    "level": "B2",
+    "category": "reading",
+    "question": "Uwagi zostaną uwzględnione w miarę możliwości, lecz organizator nie gwarantuje wszystkich zmian. Co obiecano?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rozpatrzenie uwag w granicach możliwości"
+      },
+      {
+        "id": "b",
+        "text": "Wprowadzenie wszystkich zmian"
+      },
+      {
+        "id": "c",
+        "text": "Odrzucenie wszystkich uwag"
+      },
+      {
+        "id": "d",
+        "text": "Natychmiastowe zakończenie projektu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "W miarę możliwości означає у межах можливого.",
+      "ru": "W miarę możliwości означает по мере возможности."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R15",
+    "level": "B2",
+    "category": "reading",
+    "question": "Zwiększenie liczby miejsc parkingowych może chwilowo poprawić sytuację, ale nie rozwiąże problemu nadmiernego ruchu. Jak oceniono rozwiązanie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jako częściowe i krótkotrwałe"
+      },
+      {
+        "id": "b",
+        "text": "Jako całkowicie skuteczne"
+      },
+      {
+        "id": "c",
+        "text": "Jako pozbawione jakichkolwiek zalet"
+      },
+      {
+        "id": "d",
+        "text": "Jako niepotrzebne z powodu braku ruchu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Автор обмежує ефективність рішення.",
+      "ru": "Автор ограничивает эффективность решения."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R16",
+    "level": "B2",
+    "category": "reading",
+    "question": "Choć uczestnicy wysoko ocenili szkolenie, część z nich wskazała na brak ćwiczeń praktycznych. Czego brakowało?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Praktycznego zastosowania wiedzy"
+      },
+      {
+        "id": "b",
+        "text": "Zainteresowania szkoleniem"
+      },
+      {
+        "id": "c",
+        "text": "Pozytywnych ocen"
+      },
+      {
+        "id": "d",
+        "text": "Materiałów reklamowych"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Висока оцінка не виключає недоліків.",
+      "ru": "Высокая оценка не исключает недостатков."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R17",
+    "level": "B2",
+    "category": "reading",
+    "question": "Władze odstąpiły od pierwotnego planu na rzecz mniej kosztownego rozwiązania. Co zrobiono?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wybrano tańszą alternatywę"
+      },
+      {
+        "id": "b",
+        "text": "Zwiększono budżet"
+      },
+      {
+        "id": "c",
+        "text": "Zrealizowano oba plany"
+      },
+      {
+        "id": "d",
+        "text": "Zrezygnowano z oszczędności"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Odstąpić na rzecz означає відмовитися на користь іншого.",
+      "ru": "Odstąpić na rzecz означает отказаться в пользу другого."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R18",
+    "level": "B2",
+    "category": "reading",
+    "question": "Nie stwierdzono związku między badanymi zjawiskami, co nie oznacza, że taki związek na pewno nie istnieje. Jaki wniosek jest uzasadniony?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Badanie nie potwierdziło związku"
+      },
+      {
+        "id": "b",
+        "text": "Związek na pewno istnieje"
+      },
+      {
+        "id": "c",
+        "text": "Związek na pewno nie istnieje"
+      },
+      {
+        "id": "d",
+        "text": "Badanie udowodniło przyczynowość"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Відсутність підтвердження не доводить відсутності явища.",
+      "ru": "Отсутствие подтверждения не доказывает отсутствия явления."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R19",
+    "level": "B2",
+    "category": "reading",
+    "question": "Zastrzeżenia dotyczą sposobu wdrożenia reformy, a nie jej podstawowych założeń. Co jest przedmiotem krytyki?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Realizacja reformy"
+      },
+      {
+        "id": "b",
+        "text": "Sam cel reformy"
+      },
+      {
+        "id": "c",
+        "text": "Wszystkie wcześniejsze reformy"
+      },
+      {
+        "id": "d",
+        "text": "Brak jakiejkolwiek reformy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Розрізняються принципи та впровадження.",
+      "ru": "Различаются принципы и внедрение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R20",
+    "level": "B2",
+    "category": "reading",
+    "question": "Obniżenie kosztów osiągnięto kosztem jakości obsługi. Jaka była konsekwencja oszczędności?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pogorszenie jakości obsługi"
+      },
+      {
+        "id": "b",
+        "text": "Poprawa wszystkich usług"
+      },
+      {
+        "id": "c",
+        "text": "Wzrost kosztów"
+      },
+      {
+        "id": "d",
+        "text": "Brak zmian"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Kosztem означає за рахунок втрати чогось.",
+      "ru": "Kosztem означает за счёт потери чего-либо."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R21",
+    "level": "B2",
+    "category": "reading",
+    "question": "Eksperci zalecają stopniowe wdrażanie zmian, aby ograniczyć ryzyko zakłóceń. Dlaczego nie proponują nagłej zmiany?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chcą zmniejszyć ryzyko problemów"
+      },
+      {
+        "id": "b",
+        "text": "Nie dostrzegają potrzeby zmian"
+      },
+      {
+        "id": "c",
+        "text": "Chcą zwiększyć liczbę awarii"
+      },
+      {
+        "id": "d",
+        "text": "Nie znają celu projektu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Aby вводить мету.",
+      "ru": "Aby вводит цель."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R22",
+    "level": "B2",
+    "category": "reading",
+    "question": "Pracownicy docenili elastyczne godziny, niemniej oczekują większej przewidywalności harmonogramu. Czego jeszcze potrzebują?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bardziej przewidywalnego planu pracy"
+      },
+      {
+        "id": "b",
+        "text": "Całkowitej rezygnacji z elastyczności"
+      },
+      {
+        "id": "c",
+        "text": "Dłuższych dojazdów"
+      },
+      {
+        "id": "d",
+        "text": "Niższego wynagrodzenia"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Niemniej вводить застереження.",
+      "ru": "Niemniej вводит оговорку."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R23",
+    "level": "B2",
+    "category": "reading",
+    "question": "Wstępne dane sugerują poprawę, lecz na jednoznaczną ocenę jest za wcześnie. Co można stwierdzić?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Istnieją oznaki poprawy, ale brak ostatecznych wniosków"
+      },
+      {
+        "id": "b",
+        "text": "Poprawa jest definitywnie potwierdzona"
+      },
+      {
+        "id": "c",
+        "text": "Sytuacja na pewno się pogorszyła"
+      },
+      {
+        "id": "d",
+        "text": "Dane nie istnieją"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wstępne означає попередні.",
+      "ru": "Wstępne означает предварительные."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R24",
+    "level": "B2",
+    "category": "reading",
+    "question": "Autor nie kwestionuje potrzeby oszczędzania, podważa natomiast zasadność ograniczania wydatków na edukację. Co krytykuje?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oszczędności kosztem edukacji"
+      },
+      {
+        "id": "b",
+        "text": "Samą ideę oszczędzania"
+      },
+      {
+        "id": "c",
+        "text": "Każdy wydatek publiczny"
+      },
+      {
+        "id": "d",
+        "text": "Zwiększanie nakładów na naukę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Автор критикує конкретний спосіб економії.",
+      "ru": "Автор критикует конкретный способ экономии."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R25",
+    "level": "B2",
+    "category": "reading",
+    "question": "Wzrost zainteresowania usługą nie przełożył się na większą liczbę zamówień. Co się wydarzyło?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zainteresowanie wzrosło bez wzrostu zamówień"
+      },
+      {
+        "id": "b",
+        "text": "Zamówienia wzrosły proporcjonalnie"
+      },
+      {
+        "id": "c",
+        "text": "Zainteresowanie spadło"
+      },
+      {
+        "id": "d",
+        "text": "Usługę wycofano"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Przełożyć się na означає дати відповідний результат.",
+      "ru": "Przełożyć się na означает дать соответствующий результат."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R26",
+    "level": "B2",
+    "category": "reading",
+    "question": "Przyjęto rozwiązanie kompromisowe, które nie zadowala w pełni żadnej ze stron. Co oznacza ta decyzja?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Każda strona musiała zaakceptować pewne ustępstwa"
+      },
+      {
+        "id": "b",
+        "text": "Jedna strona uzyskała wszystko"
+      },
+      {
+        "id": "c",
+        "text": "Nie osiągnięto żadnego porozumienia"
+      },
+      {
+        "id": "d",
+        "text": "Wszystkie oczekiwania spełniono"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Компроміс передбачає поступки.",
+      "ru": "Компромисс предполагает уступки."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R27",
+    "level": "B2",
+    "category": "reading",
+    "question": "Firma zamierza ograniczyć zużycie energii, nie rezygnując przy tym z dotychczasowej wydajności. Jaki jest cel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oszczędność energii przy zachowaniu wydajności"
+      },
+      {
+        "id": "b",
+        "text": "Zmniejszenie wydajności"
+      },
+      {
+        "id": "c",
+        "text": "Zwiększenie zużycia energii"
+      },
+      {
+        "id": "d",
+        "text": "Zakończenie produkcji"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Необхідно зберегти продуктивність.",
+      "ru": "Необходимо сохранить производительность."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R28",
+    "level": "B2",
+    "category": "reading",
+    "question": "Pomoc skierowano przede wszystkim do osób, które nie są w stanie samodzielnie pokryć kosztów leczenia. Kto jest głównym adresatem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Osoby niemogące samodzielnie sfinansować leczenia"
+      },
+      {
+        "id": "b",
+        "text": "Wyłącznie lekarze"
+      },
+      {
+        "id": "c",
+        "text": "Wszyscy pracodawcy"
+      },
+      {
+        "id": "d",
+        "text": "Producenci leków"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Przede wszystkim визначає пріоритет.",
+      "ru": "Przede wszystkim определяет приоритет."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R29",
+    "level": "B2",
+    "category": "reading",
+    "question": "Uczestnicy nie tyle domagali się podwyżek, ile bardziej przejrzystych zasad wynagradzania. Czego oczekiwali przede wszystkim?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Przejrzystości zasad płacowych"
+      },
+      {
+        "id": "b",
+        "text": "Wyłącznie wyższych pensji"
+      },
+      {
+        "id": "c",
+        "text": "Likwidacji wynagrodzeń"
+      },
+      {
+        "id": "d",
+        "text": "Skrócenia urlopu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Акцент на прозорості правил.",
+      "ru": "Акцент на прозрачности правил."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R30",
+    "level": "B2",
+    "category": "reading",
+    "question": "Wprowadzenie systemu wymaga nakładów początkowych, które mogą się zwrócić dzięki późniejszym oszczędnościom. Jak oceniono inwestycję?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Może przynieść korzyści w dłuższym okresie"
+      },
+      {
+        "id": "b",
+        "text": "Nie wymaga żadnych wydatków"
+      },
+      {
+        "id": "c",
+        "text": "Gwarantuje natychmiastowy zysk"
+      },
+      {
+        "id": "d",
+        "text": "Na pewno przyniesie stratę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Можлива окупність у майбутньому.",
+      "ru": "Возможна окупаемость в будущем."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R31",
+    "level": "B2",
+    "category": "reading",
+    "question": "Ostateczny kształt projektu będzie zależał od wyników konsultacji, dlatego obecna wersja nie jest wiążąca. Jak traktować obecną wersję?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jako propozycję podlegającą zmianom"
+      },
+      {
+        "id": "b",
+        "text": "Jako niezmienny dokument"
+      },
+      {
+        "id": "c",
+        "text": "Jako zakończoną inwestycję"
+      },
+      {
+        "id": "d",
+        "text": "Jako obowiązującą ustawę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Niewiążąca версія не є остаточною.",
+      "ru": "Необязательная версия не является окончательной."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R32",
+    "level": "B2",
+    "category": "reading",
+    "question": "Zwiększenie liczby szkoleń nie przyniesie efektu, jeśli pracownicy nie będą mogli wykorzystać zdobytej wiedzy. Co jest kluczowe?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Możliwość praktycznego wykorzystania wiedzy"
+      },
+      {
+        "id": "b",
+        "text": "Sama liczba szkoleń"
+      },
+      {
+        "id": "c",
+        "text": "Długość przerw"
+      },
+      {
+        "id": "d",
+        "text": "Liczba materiałów reklamowych"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Навчання має застосовуватися на практиці.",
+      "ru": "Обучение должно применяться на практике."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R33",
+    "level": "B2",
+    "category": "reading",
+    "question": "Wbrew oczekiwaniom uproszczenie procedury nie skróciło czasu obsługi, ponieważ wzrosła liczba zgłoszeń. Dlaczego nie osiągnięto celu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wzrosła liczba zgłoszeń"
+      },
+      {
+        "id": "b",
+        "text": "Procedura została wydłużona celowo"
+      },
+      {
+        "id": "c",
+        "text": "Zlikwidowano obsługę"
+      },
+      {
+        "id": "d",
+        "text": "Zmniejszyło się zainteresowanie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Зростання заяв компенсувало спрощення процедури.",
+      "ru": "Рост числа заявок компенсировал упрощение процедуры."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R34",
+    "level": "B2",
+    "category": "reading",
+    "question": "Autor przedstawia kilka możliwych scenariuszy, nie przesądzając, który z nich się zrealizuje. Czy wskazuje pewną prognozę?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nie, przedstawia możliwości"
+      },
+      {
+        "id": "b",
+        "text": "Tak, gwarantuje pierwszy scenariusz"
+      },
+      {
+        "id": "c",
+        "text": "Tak, wyklucza wszystkie pozostałe"
+      },
+      {
+        "id": "d",
+        "text": "Nie, odrzuca wszystkie scenariusze"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Nie przesądzać означає не визначати наперед.",
+      "ru": "Nie przesądzać означает не предрешать."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R35",
+    "level": "B2",
+    "category": "reading",
+    "question": "Zainteresowanie transportem publicznym wzrosło, choć część mieszkańców nadal narzeka na częstotliwość połączeń. Co wynika z tekstu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Większa popularność nie wyeliminowała wszystkich problemów"
+      },
+      {
+        "id": "b",
+        "text": "Wszyscy są zadowoleni"
+      },
+      {
+        "id": "c",
+        "text": "Transport stracił popularność"
+      },
+      {
+        "id": "d",
+        "text": "Połączenia całkowicie zlikwidowano"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Позитивна тенденція співіснує з недоліками.",
+      "ru": "Положительная тенденция сосуществует с недостатками."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R36",
+    "level": "B2",
+    "category": "reading",
+    "question": "Przedsiębiorstwo postawiło na jakość, rezygnując z konkurowania wyłącznie ceną. Co zmieniło?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strategię konkurowania"
+      },
+      {
+        "id": "b",
+        "text": "Formę prawną"
+      },
+      {
+        "id": "c",
+        "text": "Adres siedziby"
+      },
+      {
+        "id": "d",
+        "text": "Nazwę produktu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Якість стала основою конкурентної стратегії.",
+      "ru": "Качество стало основой конкурентной стратегии."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R37",
+    "level": "B2",
+    "category": "reading",
+    "question": "Zgodę wydano warunkowo, zobowiązując inwestora do spełnienia dodatkowych wymagań. Co oznacza decyzja?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zgoda zależy od spełnienia wymagań"
+      },
+      {
+        "id": "b",
+        "text": "Inwestor otrzymał pełną swobodę"
+      },
+      {
+        "id": "c",
+        "text": "Inwestycję definitywnie zakazano"
+      },
+      {
+        "id": "d",
+        "text": "Wymagania anulowano"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Warunkowo означає за певних умов.",
+      "ru": "Warunkowo означает при определённых условиях."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R38",
+    "level": "B2",
+    "category": "reading",
+    "question": "Nie wszystkie zgłoszone problemy wynikają z wad systemu; część jest skutkiem niewłaściwego użytkowania. Co wskazano?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Problemy mają różne przyczyny"
+      },
+      {
+        "id": "b",
+        "text": "Wszystkie problemy wynikają z systemu"
+      },
+      {
+        "id": "c",
+        "text": "System nigdy nie ma wad"
+      },
+      {
+        "id": "d",
+        "text": "Użytkownicy nie zgłaszają problemów"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Автор розрізняє технічні та експлуатаційні причини.",
+      "ru": "Автор различает технические и эксплуатационные причины."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R39",
+    "level": "B2",
+    "category": "reading",
+    "question": "W ocenie autora regulacja może ograniczyć nadużycia, pod warunkiem skutecznego egzekwowania przepisów. Co jest niezbędne?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Skuteczne egzekwowanie przepisów"
+      },
+      {
+        "id": "b",
+        "text": "Sama publikacja regulacji"
+      },
+      {
+        "id": "c",
+        "text": "Rezygnacja z kontroli"
+      },
+      {
+        "id": "d",
+        "text": "Zniesienie odpowiedzialności"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Ефективність залежить від виконання правил.",
+      "ru": "Эффективность зависит от исполнения правил."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R40",
+    "level": "B2",
+    "category": "reading",
+    "question": "Rosnąca liczba uczestników świadczy o popularności programu, ale nie pozwala jeszcze ocenić jego skuteczności. Co potwierdzają dane?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Popularność programu"
+      },
+      {
+        "id": "b",
+        "text": "Ostateczną skuteczność programu"
+      },
+      {
+        "id": "c",
+        "text": "Brak zainteresowania"
+      },
+      {
+        "id": "d",
+        "text": "Nieskuteczność programu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Популярність не тотожна ефективності.",
+      "ru": "Популярность не равна эффективности."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R41",
+    "level": "B2",
+    "category": "reading",
+    "question": "Kierownictwo zapowiedziało zmiany, nie określając jednak harmonogramu ich wdrożenia. Czego nie wiadomo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kiedy zmiany zostaną wdrożone"
+      },
+      {
+        "id": "b",
+        "text": "Czy zmiany zapowiedziano"
+      },
+      {
+        "id": "c",
+        "text": "Kto kieruje firmą"
+      },
+      {
+        "id": "d",
+        "text": "Czy istnieje harmonogram pracy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Harmonogram означає графік реалізації.",
+      "ru": "Harmonogram означает график реализации."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-R42",
+    "level": "B2",
+    "category": "reading",
+    "question": "Rozwiązanie uznano za obiecujące, zastrzegając konieczność dalszych badań przed jego powszechnym zastosowaniem. Jak je oceniono?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pozytywnie, lecz z zachowaniem ostrożności"
+      },
+      {
+        "id": "b",
+        "text": "Jako całkowicie sprawdzone"
+      },
+      {
+        "id": "c",
+        "text": "Jako definitywnie odrzucone"
+      },
+      {
+        "id": "d",
+        "text": "Jako gotowe bez dalszych badań"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Obiecujące не означає остаточно підтверджене.",
+      "ru": "Obiecujące не означает окончательно подтверждённое."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G01",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Gdybyśmy wcześniej otrzymali informację, ... zareagować.",
+    "options": [
+      {
+        "id": "a",
+        "text": "moglibyśmy"
+      },
+      {
+        "id": "b",
+        "text": "możemy"
+      },
+      {
+        "id": "c",
+        "text": "będziemy mogli"
+      },
+      {
+        "id": "d",
+        "text": "mogliśmy jutro"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Умовна нереалізована можливість.",
+      "ru": "Условная нереализованная возможность."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G02",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Niezależnie ... wyników projekt będzie kontynuowany.",
+    "options": [
+      {
+        "id": "a",
+        "text": "od"
+      },
+      {
+        "id": "b",
+        "text": "na"
+      },
+      {
+        "id": "c",
+        "text": "przez"
+      },
+      {
+        "id": "d",
+        "text": "z"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Niezależnie od.",
+      "ru": "Niezależnie od."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G03",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Decyzji nie podjęto właśnie dlatego, ... brakowało dokumentów.",
+    "options": [
+      {
+        "id": "a",
+        "text": "że"
+      },
+      {
+        "id": "b",
+        "text": "aby"
+      },
+      {
+        "id": "c",
+        "text": "mimo"
+      },
+      {
+        "id": "d",
+        "text": "gdyby"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Конструкція dlatego, że вводить причину.",
+      "ru": "Конструкция dlatego, że вводит причину."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G04",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Wbrew ... sytuacja się nie poprawiła.",
+    "options": [
+      {
+        "id": "a",
+        "text": "prognozom"
+      },
+      {
+        "id": "b",
+        "text": "prognozy"
+      },
+      {
+        "id": "c",
+        "text": "prognoz"
+      },
+      {
+        "id": "d",
+        "text": "prognozami"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wbrew вимагає давального відмінка.",
+      "ru": "Wbrew требует дательного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G05",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Zaproponowano rozwiązanie, ... zastosowanie ograniczy koszty.",
+    "options": [
+      {
+        "id": "a",
+        "text": "którego"
+      },
+      {
+        "id": "b",
+        "text": "któremu"
+      },
+      {
+        "id": "c",
+        "text": "którym"
+      },
+      {
+        "id": "d",
+        "text": "które"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Родовий відмінок виражає належність.",
+      "ru": "Родительный падеж выражает принадлежность."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G06",
+    "level": "B2",
+    "category": "grammar",
+    "question": "... pod uwagę okoliczności, komisja zmieniła termin.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Biorąc"
+      },
+      {
+        "id": "b",
+        "text": "Wzięto"
+      },
+      {
+        "id": "c",
+        "text": "Wzięty"
+      },
+      {
+        "id": "d",
+        "text": "Weźmie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Дієприслівник стосується того самого суб'єкта.",
+      "ru": "Деепричастие относится к тому же субъекту."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G07",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Należy dopilnować, aby dokumenty ... na czas.",
+    "options": [
+      {
+        "id": "a",
+        "text": "zostały wysłane"
+      },
+      {
+        "id": "b",
+        "text": "zostaną wysłane"
+      },
+      {
+        "id": "c",
+        "text": "są wysyłane"
+      },
+      {
+        "id": "d",
+        "text": "wysyłają się"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Aby вводить необхідну дію.",
+      "ru": "Aby вводит необходимое действие."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G08",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Zamiast ... pochopną decyzję, warto poczekać.",
+    "options": [
+      {
+        "id": "a",
+        "text": "podejmować"
+      },
+      {
+        "id": "b",
+        "text": "podjęliśmy"
+      },
+      {
+        "id": "c",
+        "text": "podejmiemy"
+      },
+      {
+        "id": "d",
+        "text": "podjęta"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після zamiast тут потрібен інфінітив.",
+      "ru": "После zamiast здесь нужен инфинитив."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G09",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Z uwagi ... bezpieczeństwo odwołano wydarzenie.",
+    "options": [
+      {
+        "id": "a",
+        "text": "na"
+      },
+      {
+        "id": "b",
+        "text": "od"
+      },
+      {
+        "id": "c",
+        "text": "do"
+      },
+      {
+        "id": "d",
+        "text": "przy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Z uwagi na означає з огляду на.",
+      "ru": "Z uwagi na означает ввиду."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G10",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Projekt wymaga ... dodatkowych środków.",
+    "options": [
+      {
+        "id": "a",
+        "text": "przeznaczenia"
+      },
+      {
+        "id": "b",
+        "text": "przeznaczyć"
+      },
+      {
+        "id": "c",
+        "text": "przeznaczone"
+      },
+      {
+        "id": "d",
+        "text": "przeznaczyliśmy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wymagać потребує родового відмінка.",
+      "ru": "Wymagać требует родительного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G11",
+    "level": "B2",
+    "category": "grammar",
+    "question": "O ile projekt jest interesujący, ... jego realizacja budzi wątpliwości.",
+    "options": [
+      {
+        "id": "a",
+        "text": "o tyle"
+      },
+      {
+        "id": "b",
+        "text": "żeby"
+      },
+      {
+        "id": "c",
+        "text": "ponieważ"
+      },
+      {
+        "id": "d",
+        "text": "gdyby"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Парна конструкція o ile... o tyle.",
+      "ru": "Парная конструкция o ile... o tyle."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G12",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Nie tyle cena, ... jakość miała znaczenie.",
+    "options": [
+      {
+        "id": "a",
+        "text": "ile"
+      },
+      {
+        "id": "b",
+        "text": "niż"
+      },
+      {
+        "id": "c",
+        "text": "albo"
+      },
+      {
+        "id": "d",
+        "text": "żeby"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Конструкція nie tyle... ile.",
+      "ru": "Конструкция nie tyle... ile."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G13",
+    "level": "B2",
+    "category": "grammar",
+    "question": "... dokumenty, pracownik przekazał je kierownikowi.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sprawdziwszy"
+      },
+      {
+        "id": "b",
+        "text": "Sprawdzony"
+      },
+      {
+        "id": "c",
+        "text": "Sprawdzono"
+      },
+      {
+        "id": "d",
+        "text": "Sprawdzi"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Sprawdziwszy виражає попередню завершену дію.",
+      "ru": "Sprawdziwszy выражает предшествующее завершённое действие."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G14",
+    "level": "B2",
+    "category": "grammar",
+    "question": "W razie ... problemów prosimy o kontakt.",
+    "options": [
+      {
+        "id": "a",
+        "text": "wystąpienia"
+      },
+      {
+        "id": "b",
+        "text": "wystąpić"
+      },
+      {
+        "id": "c",
+        "text": "wystąpiły"
+      },
+      {
+        "id": "d",
+        "text": "występując"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "W razie потребує родового відмінка.",
+      "ru": "W razie требует родительного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G15",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Nie sposób ... znaczenia tego odkrycia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "przecenić"
+      },
+      {
+        "id": "b",
+        "text": "przeceniono"
+      },
+      {
+        "id": "c",
+        "text": "przecenia"
+      },
+      {
+        "id": "d",
+        "text": "przeceniony"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після nie sposób потрібен інфінітив.",
+      "ru": "После nie sposób нужен инфинитив."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G16",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Decyzja została podjęta na podstawie ... danych.",
+    "options": [
+      {
+        "id": "a",
+        "text": "dostępnych"
+      },
+      {
+        "id": "b",
+        "text": "dostępnymi"
+      },
+      {
+        "id": "c",
+        "text": "dostępne"
+      },
+      {
+        "id": "d",
+        "text": "dostępnym"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Na podstawie вимагає родового відмінка.",
+      "ru": "Na podstawie требует родительного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G17",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Należy zapobiegać ... błędom.",
+    "options": [
+      {
+        "id": "a",
+        "text": "podobnym"
+      },
+      {
+        "id": "b",
+        "text": "podobnych"
+      },
+      {
+        "id": "c",
+        "text": "podobne"
+      },
+      {
+        "id": "d",
+        "text": "podobnymi"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Zapobiegać вимагає давального відмінка.",
+      "ru": "Zapobiegać требует дательного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G18",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Im bardziej skomplikowana procedura, ... większe ryzyko pomyłki.",
+    "options": [
+      {
+        "id": "a",
+        "text": "tym"
+      },
+      {
+        "id": "b",
+        "text": "niż"
+      },
+      {
+        "id": "c",
+        "text": "ponieważ"
+      },
+      {
+        "id": "d",
+        "text": "aby"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Im... tym виражає залежність.",
+      "ru": "Im... tym выражает зависимость."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G19",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Ustalono, iż projekt ... zrealizowany w przyszłym roku.",
+    "options": [
+      {
+        "id": "a",
+        "text": "zostanie"
+      },
+      {
+        "id": "b",
+        "text": "zostać"
+      },
+      {
+        "id": "c",
+        "text": "zostając"
+      },
+      {
+        "id": "d",
+        "text": "zostały"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Майбутній час пасивної конструкції.",
+      "ru": "Будущее время пассивной конструкции."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G20",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Nie można dopuścić ... podobnej sytuacji.",
+    "options": [
+      {
+        "id": "a",
+        "text": "do"
+      },
+      {
+        "id": "b",
+        "text": "na"
+      },
+      {
+        "id": "c",
+        "text": "z"
+      },
+      {
+        "id": "d",
+        "text": "przez"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Dopuścić do чогось.",
+      "ru": "Dopuścić do чего-либо."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G21",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Rozwiązanie okazało się skuteczniejsze, ... początkowo zakładano.",
+    "options": [
+      {
+        "id": "a",
+        "text": "niż"
+      },
+      {
+        "id": "b",
+        "text": "żeby"
+      },
+      {
+        "id": "c",
+        "text": "ponieważ"
+      },
+      {
+        "id": "d",
+        "text": "mimo"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Niż вводить порівняння.",
+      "ru": "Niż вводит сравнение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G22",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Zgodnie ... ustaleniami spotkanie odbędzie się jutro.",
+    "options": [
+      {
+        "id": "a",
+        "text": "z"
+      },
+      {
+        "id": "b",
+        "text": "do"
+      },
+      {
+        "id": "c",
+        "text": "na"
+      },
+      {
+        "id": "d",
+        "text": "od"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Zgodnie z.",
+      "ru": "Zgodnie z."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G23",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Projekt zrealizowano pomimo ... środków.",
+    "options": [
+      {
+        "id": "a",
+        "text": "ograniczonych"
+      },
+      {
+        "id": "b",
+        "text": "ograniczone"
+      },
+      {
+        "id": "c",
+        "text": "ograniczonymi"
+      },
+      {
+        "id": "d",
+        "text": "ograniczonym"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Pomimo вимагає родового відмінка.",
+      "ru": "Pomimo требует родительного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G24",
+    "level": "B2",
+    "category": "grammar",
+    "question": "... uniknąć nieporozumień, ustalono jasne zasady.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aby"
+      },
+      {
+        "id": "b",
+        "text": "Mimo"
+      },
+      {
+        "id": "c",
+        "text": "Chociaż"
+      },
+      {
+        "id": "d",
+        "text": "Wbrew"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Aby вводить мету.",
+      "ru": "Aby вводит цель."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G25",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Nie wiadomo, czy uda się ... porozumienie.",
+    "options": [
+      {
+        "id": "a",
+        "text": "osiągnąć"
+      },
+      {
+        "id": "b",
+        "text": "osiągnięto"
+      },
+      {
+        "id": "c",
+        "text": "osiągnięte"
+      },
+      {
+        "id": "d",
+        "text": "osiągają"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після uda się потрібен інфінітив.",
+      "ru": "После uda się нужен инфинитив."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G26",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Przyczyną awarii było niewłaściwe ... urządzenia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "użytkowanie"
+      },
+      {
+        "id": "b",
+        "text": "użytkować"
+      },
+      {
+        "id": "c",
+        "text": "użytkowany"
+      },
+      {
+        "id": "d",
+        "text": "użytkując"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Потрібен віддієслівний іменник.",
+      "ru": "Нужно отглагольное существительное."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G27",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Oczekuje się, że koszty ... w przyszłym kwartale.",
+    "options": [
+      {
+        "id": "a",
+        "text": "spadną"
+      },
+      {
+        "id": "b",
+        "text": "spadły wczoraj"
+      },
+      {
+        "id": "c",
+        "text": "spaść"
+      },
+      {
+        "id": "d",
+        "text": "spadając"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Майбутня дія у множині.",
+      "ru": "Будущее действие во множественном числе."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G28",
+    "level": "B2",
+    "category": "grammar",
+    "question": "W odniesieniu ... przedstawionych danych należy zachować ostrożność.",
+    "options": [
+      {
+        "id": "a",
+        "text": "do"
+      },
+      {
+        "id": "b",
+        "text": "na"
+      },
+      {
+        "id": "c",
+        "text": "od"
+      },
+      {
+        "id": "d",
+        "text": "przez"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "W odniesieniu do.",
+      "ru": "W odniesieniu do."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G29",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Zespół zobowiązał się ... ustalonego terminu.",
+    "options": [
+      {
+        "id": "a",
+        "text": "dotrzymać"
+      },
+      {
+        "id": "b",
+        "text": "dotrzymany"
+      },
+      {
+        "id": "c",
+        "text": "dotrzymał"
+      },
+      {
+        "id": "d",
+        "text": "dotrzymując"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Zobowiązać się потребує інфінітива.",
+      "ru": "Zobowiązać się требует инфинитива."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-G30",
+    "level": "B2",
+    "category": "grammar",
+    "question": "Wszelkie zmiany powinny zostać wcześniej ... z klientem.",
+    "options": [
+      {
+        "id": "a",
+        "text": "uzgodnione"
+      },
+      {
+        "id": "b",
+        "text": "uzgodniony"
+      },
+      {
+        "id": "c",
+        "text": "uzgodniona"
+      },
+      {
+        "id": "d",
+        "text": "uzgodnić"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Узгодження пасивної форми з множиною.",
+      "ru": "Согласование пассивной формы с множественным числом."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V01",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Wyciągnąć pochopne wnioski oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "ocenić sytuację zbyt szybko"
+      },
+      {
+        "id": "b",
+        "text": "dokładnie zbadać dane"
+      },
+      {
+        "id": "c",
+        "text": "zrezygnować z oceny"
+      },
+      {
+        "id": "d",
+        "text": "przedstawić dowody"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Pochopny означає поспішний.",
+      "ru": "Pochopny означает поспешный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V02",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Podważyć wiarygodność oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "zakwestionować rzetelność"
+      },
+      {
+        "id": "b",
+        "text": "potwierdzić prawdziwość"
+      },
+      {
+        "id": "c",
+        "text": "opublikować dane"
+      },
+      {
+        "id": "d",
+        "text": "przetłumaczyć dane"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Поставити достовірність під сумнів.",
+      "ru": "Поставить достоверность под сомнение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V03",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Nieuchronny oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "taki, którego nie można uniknąć"
+      },
+      {
+        "id": "b",
+        "text": "niewidoczny"
+      },
+      {
+        "id": "c",
+        "text": "przypadkowy"
+      },
+      {
+        "id": "d",
+        "text": "łatwy do zmiany"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Неминучий.",
+      "ru": "Неизбежный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V04",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Wywiązać się z zobowiązań oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "wypełnić przyjęte obowiązki"
+      },
+      {
+        "id": "b",
+        "text": "zwiększyć długi"
+      },
+      {
+        "id": "c",
+        "text": "unieważnić umowę"
+      },
+      {
+        "id": "d",
+        "text": "zapomnieć o zadaniu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Виконати зобов'язання.",
+      "ru": "Выполнить обязательства."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V05",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Dezaprobata oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "brak akceptacji"
+      },
+      {
+        "id": "b",
+        "text": "entuzjazm"
+      },
+      {
+        "id": "c",
+        "text": "obojętność"
+      },
+      {
+        "id": "d",
+        "text": "wdzięczność"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Несхвалення.",
+      "ru": "Неодобрение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V06",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Złagodzić skutki kryzysu oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "ograniczyć negatywne konsekwencje"
+      },
+      {
+        "id": "b",
+        "text": "wywołać kryzys"
+      },
+      {
+        "id": "c",
+        "text": "ukryć kryzys"
+      },
+      {
+        "id": "d",
+        "text": "pogłębić kryzys"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Пом'якшити наслідки.",
+      "ru": "Смягчить последствия."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V07",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Uwzględnić oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "wziąć pod uwagę"
+      },
+      {
+        "id": "b",
+        "text": "wykluczyć"
+      },
+      {
+        "id": "c",
+        "text": "zignorować"
+      },
+      {
+        "id": "d",
+        "text": "zakwestionować"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Врахувати.",
+      "ru": "Учесть."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V08",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Osiągnąć kompromis oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "porozumieć się dzięki wzajemnym ustępstwom"
+      },
+      {
+        "id": "b",
+        "text": "narzucić własne zdanie"
+      },
+      {
+        "id": "c",
+        "text": "zerwać negocjacje"
+      },
+      {
+        "id": "d",
+        "text": "uniknąć rozmowy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Досягти згоди через поступки.",
+      "ru": "Достичь согласия через уступки."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V09",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Borykać się z niedoborem oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "zmagać się z brakiem"
+      },
+      {
+        "id": "b",
+        "text": "posiadać nadmiar"
+      },
+      {
+        "id": "c",
+        "text": "ignorować nadwyżkę"
+      },
+      {
+        "id": "d",
+        "text": "zwiększać zasoby"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Стикатися з нестачею.",
+      "ru": "Сталкиваться с нехваткой."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V10",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Przeciwdziałać zjawisku oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "podejmować działania ograniczające je"
+      },
+      {
+        "id": "b",
+        "text": "przyspieszać je"
+      },
+      {
+        "id": "c",
+        "text": "akceptować je bez reakcji"
+      },
+      {
+        "id": "d",
+        "text": "obserwować bez działania"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Протидіяти явищу.",
+      "ru": "Противодействовать явлению."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V11",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Uzasadniony oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "mający odpowiednie podstawy"
+      },
+      {
+        "id": "b",
+        "text": "przypadkowy"
+      },
+      {
+        "id": "c",
+        "text": "bezpodstawny"
+      },
+      {
+        "id": "d",
+        "text": "niezrozumiały"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Обґрунтований.",
+      "ru": "Обоснованный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V12",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Rozbieżność oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "różnicę między stanowiskami lub danymi"
+      },
+      {
+        "id": "b",
+        "text": "pełną zgodność"
+      },
+      {
+        "id": "c",
+        "text": "identyczność"
+      },
+      {
+        "id": "d",
+        "text": "brak informacji"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Розбіжність.",
+      "ru": "Расхождение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V13",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Zaniechać działania oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "zaprzestać jego wykonywania"
+      },
+      {
+        "id": "b",
+        "text": "przyspieszyć je"
+      },
+      {
+        "id": "c",
+        "text": "rozszerzyć je"
+      },
+      {
+        "id": "d",
+        "text": "powtórzyć je"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Припинити дію.",
+      "ru": "Прекратить действие."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V14",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Rzetelny raport to raport ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "przygotowany starannie i wiarygodnie"
+      },
+      {
+        "id": "b",
+        "text": "celowo fałszywy"
+      },
+      {
+        "id": "c",
+        "text": "pozbawiony treści"
+      },
+      {
+        "id": "d",
+        "text": "zawsze bardzo krótki"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Сумлінний і достовірний.",
+      "ru": "Добросовестный и достоверный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V15",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Uciążliwy oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "powodujący trudności lub niedogodności"
+      },
+      {
+        "id": "b",
+        "text": "wygodny"
+      },
+      {
+        "id": "c",
+        "text": "korzystny"
+      },
+      {
+        "id": "d",
+        "text": "obojętny"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Обтяжливий.",
+      "ru": "Обременительный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V16",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Zasadność decyzji dotyczy ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "tego, czy decyzja ma uzasadnienie"
+      },
+      {
+        "id": "b",
+        "text": "koloru dokumentu"
+      },
+      {
+        "id": "c",
+        "text": "długości podpisu"
+      },
+      {
+        "id": "d",
+        "text": "miejsca wydruku"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Обґрунтованість рішення.",
+      "ru": "Обоснованность решения."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V17",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Wdrożyć rozwiązanie oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "zastosować je w praktyce"
+      },
+      {
+        "id": "b",
+        "text": "odrzucić je"
+      },
+      {
+        "id": "c",
+        "text": "ukryć je"
+      },
+      {
+        "id": "d",
+        "text": "opisać bez zastosowania"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Впровадити рішення.",
+      "ru": "Внедрить решение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V18",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Zastrzeżenie oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "wyrażoną wątpliwość lub ograniczenie"
+      },
+      {
+        "id": "b",
+        "text": "bezwarunkową zgodę"
+      },
+      {
+        "id": "c",
+        "text": "pochwałę"
+      },
+      {
+        "id": "d",
+        "text": "nagrodę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Застереження.",
+      "ru": "Оговорка."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V19",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Dążyć do celu oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "podejmować działania, by go osiągnąć"
+      },
+      {
+        "id": "b",
+        "text": "zrezygnować z celu"
+      },
+      {
+        "id": "c",
+        "text": "zapomnieć o celu"
+      },
+      {
+        "id": "d",
+        "text": "ukryć cel"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Прагнути до мети.",
+      "ru": "Стремиться к цели."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V20",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Uległy poprawie oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "stały się lepsze"
+      },
+      {
+        "id": "b",
+        "text": "pogorszyły się"
+      },
+      {
+        "id": "c",
+        "text": "zniknęły"
+      },
+      {
+        "id": "d",
+        "text": "pozostały niezmienione"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Покращилися.",
+      "ru": "Улучшились."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V21",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Przesłanka to ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "okoliczność stanowiąca podstawę wniosku"
+      },
+      {
+        "id": "b",
+        "text": "przypadkowy podpis"
+      },
+      {
+        "id": "c",
+        "text": "końcowy rachunek"
+      },
+      {
+        "id": "d",
+        "text": "wyłącznie polecenie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Передумова або підстава висновку.",
+      "ru": "Предпосылка или основание вывода."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V22",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Nieadekwatny oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "niedostosowany do sytuacji"
+      },
+      {
+        "id": "b",
+        "text": "odpowiedni"
+      },
+      {
+        "id": "c",
+        "text": "niezbędny"
+      },
+      {
+        "id": "d",
+        "text": "bezpłatny"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Невідповідний.",
+      "ru": "Несоответствующий."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V23",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Wymierna korzyść to korzyść ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "możliwa do konkretnego określenia"
+      },
+      {
+        "id": "b",
+        "text": "całkowicie fikcyjna"
+      },
+      {
+        "id": "c",
+        "text": "zawsze nielegalna"
+      },
+      {
+        "id": "d",
+        "text": "niemożliwa do oceny"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Відчутна або вимірювана користь.",
+      "ru": "Ощутимая или измеримая польза."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V24",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Egzekwować przepisy oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "doprowadzać do ich przestrzegania"
+      },
+      {
+        "id": "b",
+        "text": "ignorować przepisy"
+      },
+      {
+        "id": "c",
+        "text": "usuwać wszystkie przepisy"
+      },
+      {
+        "id": "d",
+        "text": "tłumaczyć przepisy na inny język"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Забезпечувати дотримання правил.",
+      "ru": "Обеспечивать соблюдение правил."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V25",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Ustępstwo oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "rezygnację z części własnych żądań"
+      },
+      {
+        "id": "b",
+        "text": "zwiększenie wszystkich żądań"
+      },
+      {
+        "id": "c",
+        "text": "zerwanie rozmów"
+      },
+      {
+        "id": "d",
+        "text": "odmowę jakiejkolwiek zmiany"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Поступка.",
+      "ru": "Уступка."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V26",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Długofalowy oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "dotyczący dłuższego okresu"
+      },
+      {
+        "id": "b",
+        "text": "natychmiastowy"
+      },
+      {
+        "id": "c",
+        "text": "jednorazowy"
+      },
+      {
+        "id": "d",
+        "text": "chwilowy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Довгостроковий.",
+      "ru": "Долгосрочный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V27",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Przełomowy oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "powodujący istotną zmianę"
+      },
+      {
+        "id": "b",
+        "text": "pozbawiony znaczenia"
+      },
+      {
+        "id": "c",
+        "text": "powtarzalny"
+      },
+      {
+        "id": "d",
+        "text": "niepotrzebny"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Переломний.",
+      "ru": "Переломный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V28",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Niespójny oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "pozbawiony wewnętrznej zgodności"
+      },
+      {
+        "id": "b",
+        "text": "konsekwentny"
+      },
+      {
+        "id": "c",
+        "text": "jednolity"
+      },
+      {
+        "id": "d",
+        "text": "logicznie uporządkowany"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Неузгоджений.",
+      "ru": "Несогласованный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V29",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Zminimalizować ryzyko oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "ograniczyć ryzyko do możliwie niskiego poziomu"
+      },
+      {
+        "id": "b",
+        "text": "zwiększyć ryzyko"
+      },
+      {
+        "id": "c",
+        "text": "zagwarantować brak każdego ryzyka"
+      },
+      {
+        "id": "d",
+        "text": "ukryć ryzyko"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Зменшити ризик до мінімуму.",
+      "ru": "Свести риск к минимуму."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-V30",
+    "level": "B2",
+    "category": "vocabulary",
+    "question": "Rozpatrzyć sprawę oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "przeanalizować ją w celu podjęcia decyzji"
+      },
+      {
+        "id": "b",
+        "text": "automatycznie ją odrzucić"
+      },
+      {
+        "id": "c",
+        "text": "zgubić dokumentację"
+      },
+      {
+        "id": "d",
+        "text": "odłożyć ją bez analizy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Розглянути справу.",
+      "ru": "Рассмотреть дело."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C01",
+    "level": "B2",
+    "category": "communication",
+    "question": "Nie podjąłbym tej decyzji, gdybym znał wszystkie okoliczności. Co wyraża zdanie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Decyzję podjęto bez pełnej wiedzy i mówiący ocenia ją krytycznie"
+      },
+      {
+        "id": "b",
+        "text": "Wszystkie okoliczności były znane"
+      },
+      {
+        "id": "c",
+        "text": "Decyzja nigdy nie została podjęta"
+      },
+      {
+        "id": "d",
+        "text": "Okoliczności nie miały znaczenia"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Умовна конструкція виражає альтернативу минулому рішенню.",
+      "ru": "Условная конструкция выражает альтернативу прошлому решению."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C02",
+    "level": "B2",
+    "category": "communication",
+    "question": "Jak formalnie wyrazisz zastrzeżenia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chciałbym zwrócić uwagę na ograniczenia tego rozwiązania"
+      },
+      {
+        "id": "b",
+        "text": "To jest bez sensu"
+      },
+      {
+        "id": "c",
+        "text": "Nie będę tego słuchać"
+      },
+      {
+        "id": "d",
+        "text": "Nie obchodzi mnie projekt"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Нейтральна професійна форма критики.",
+      "ru": "Нейтральная профессиональная форма критики."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C03",
+    "level": "B2",
+    "category": "communication",
+    "question": "Pomimo przeszkód udało się zrealizować projekt. Wybierz parafrazę.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Projekt zrealizowano mimo trudności"
+      },
+      {
+        "id": "b",
+        "text": "Projekt porzucono"
+      },
+      {
+        "id": "c",
+        "text": "Projekt nie miał przeszkód"
+      },
+      {
+        "id": "d",
+        "text": "Projekt dopiero się rozpocznie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Mimo і pomimo мають однакове допустове значення.",
+      "ru": "Mimo и pomimo имеют одинаковое уступительное значение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C04",
+    "level": "B2",
+    "category": "communication",
+    "question": "Jak dyplomatycznie zakwestionujesz dane?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy możemy zweryfikować źródła przedstawionych informacji?"
+      },
+      {
+        "id": "b",
+        "text": "Wszystkie dane są fałszywe"
+      },
+      {
+        "id": "c",
+        "text": "Nie interesują mnie liczby"
+      },
+      {
+        "id": "d",
+        "text": "Proszę usunąć raport"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Пропозиція перевірки без звинувачення.",
+      "ru": "Предложение проверки без обвинения."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C05",
+    "level": "B2",
+    "category": "communication",
+    "question": "Realizacja inwestycji jest uzależniona od finansowania. Wybierz parafrazę.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inwestycja będzie możliwa pod warunkiem uzyskania finansowania"
+      },
+      {
+        "id": "b",
+        "text": "Inwestycja jest zakończona"
+      },
+      {
+        "id": "c",
+        "text": "Finansowanie nie ma znaczenia"
+      },
+      {
+        "id": "d",
+        "text": "Inwestycja nie wymaga środków"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Зберігається залежність від умови.",
+      "ru": "Сохраняется зависимость от условия."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C06",
+    "level": "B2",
+    "category": "communication",
+    "question": "Jak profesjonalnie zaproponujesz ponowne rozpatrzenie decyzji?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Proponuję ponownie przeanalizować decyzję w świetle nowych informacji"
+      },
+      {
+        "id": "b",
+        "text": "Musicie zmienić zdanie"
+      },
+      {
+        "id": "c",
+        "text": "Nie zgadzam się na rozmowę"
+      },
+      {
+        "id": "d",
+        "text": "Wasza decyzja jest nieważna"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Конструктивна пропозиція перегляду.",
+      "ru": "Конструктивное предложение пересмотра."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C07",
+    "level": "B2",
+    "category": "communication",
+    "question": "Nie wykluczamy współpracy. Wybierz odpowiednik.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dopuszczamy możliwość współpracy"
+      },
+      {
+        "id": "b",
+        "text": "Gwarantujemy współpracę"
+      },
+      {
+        "id": "c",
+        "text": "Odrzucamy współpracę"
+      },
+      {
+        "id": "d",
+        "text": "Zakończyliśmy współpracę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Nie wykluczać означає допускати можливість.",
+      "ru": "Nie wykluczać означает допускать возможность."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C08",
+    "level": "B2",
+    "category": "communication",
+    "question": "Jak formalnie poprosisz o uzasadnienie odmowy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uprzejmie proszę o przedstawienie podstaw podjętej decyzji"
+      },
+      {
+        "id": "b",
+        "text": "Proszę natychmiast zmienić decyzję"
+      },
+      {
+        "id": "c",
+        "text": "Nie interesuje mnie uzasadnienie"
+      },
+      {
+        "id": "d",
+        "text": "Proszę zniszczyć dokumenty"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Запит про підстави рішення.",
+      "ru": "Запрос об основаниях решения."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C09",
+    "level": "B2",
+    "category": "communication",
+    "question": "Rozwiązanie nie spełniło pokładanych w nim nadziei. Wybierz parafrazę.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nie przyniosło oczekiwanych rezultatów"
+      },
+      {
+        "id": "b",
+        "text": "Przekroczyło wszystkie oczekiwania"
+      },
+      {
+        "id": "c",
+        "text": "Nie zostało zastosowane"
+      },
+      {
+        "id": "d",
+        "text": "Nie miało żadnego celu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Йдеться про невідповідність очікуванням.",
+      "ru": "Речь о несоответствии ожиданиям."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C10",
+    "level": "B2",
+    "category": "communication",
+    "question": "Jak zaproponujesz kompromis podczas negocjacji?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spróbujmy znaleźć rozwiązanie uwzględniające interesy obu stron"
+      },
+      {
+        "id": "b",
+        "text": "Tylko moje zdanie ma znaczenie"
+      },
+      {
+        "id": "c",
+        "text": "Nie zamierzam negocjować"
+      },
+      {
+        "id": "d",
+        "text": "Proszę zaakceptować wszystko bez dyskusji"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Компроміс враховує інтереси обох сторін.",
+      "ru": "Компромисс учитывает интересы обеих сторон."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C11",
+    "level": "B2",
+    "category": "communication",
+    "question": "Wbrew przewidywaniom koszty spadły. Wybierz parafrazę.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Koszty spadły, choć oczekiwano innego wyniku"
+      },
+      {
+        "id": "b",
+        "text": "Koszty wzrosły zgodnie z prognozą"
+      },
+      {
+        "id": "c",
+        "text": "Koszty nie uległy zmianie"
+      },
+      {
+        "id": "d",
+        "text": "Nie badano kosztów"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wbrew виражає суперечність прогнозу.",
+      "ru": "Wbrew выражает противоречие прогнозу."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C12",
+    "level": "B2",
+    "category": "communication",
+    "question": "Jak zaznaczysz, że wnioski mają charakter wstępny?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Na tym etapie nie można jeszcze formułować ostatecznych wniosków"
+      },
+      {
+        "id": "b",
+        "text": "Wszystko zostało definitywnie udowodnione"
+      },
+      {
+        "id": "c",
+        "text": "Dalsza analiza jest zbędna"
+      },
+      {
+        "id": "d",
+        "text": "Wyniki nie mają żadnego znaczenia"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Формулювання підкреслює попередній характер оцінки.",
+      "ru": "Формулировка подчёркивает предварительный характер оценки."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C13",
+    "level": "B2",
+    "category": "communication",
+    "question": "Nie sposób przecenić znaczenia edukacji. Co oznacza zdanie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Edukacja ma niezwykle duże znaczenie"
+      },
+      {
+        "id": "b",
+        "text": "Edukacja nie ma znaczenia"
+      },
+      {
+        "id": "c",
+        "text": "Edukacja jest zbyt droga"
+      },
+      {
+        "id": "d",
+        "text": "Znaczenie edukacji jest niewielkie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Nie sposób przecenić підкреслює високу важливість.",
+      "ru": "Nie sposób przecenić подчёркивает высокую важность."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C14",
+    "level": "B2",
+    "category": "communication",
+    "question": "Jak formalnie zgłosisz rozbieżność w dokumentacji?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zwracam uwagę na niezgodność między przedstawionymi dokumentami"
+      },
+      {
+        "id": "b",
+        "text": "Wszystkie dokumenty są bezwartościowe"
+      },
+      {
+        "id": "c",
+        "text": "Proszę wyrzucić dokumentację"
+      },
+      {
+        "id": "d",
+        "text": "Nie przeczytałem dokumentów"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Нейтральне повідомлення про невідповідність.",
+      "ru": "Нейтральное сообщение о несоответствии."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C15",
+    "level": "B2",
+    "category": "communication",
+    "question": "Odstąpiono od projektu ze względu na koszty. Wybierz parafrazę.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zrezygnowano z projektu z powodu kosztów"
+      },
+      {
+        "id": "b",
+        "text": "Projekt ukończono taniej"
+      },
+      {
+        "id": "c",
+        "text": "Zwiększono finansowanie"
+      },
+      {
+        "id": "d",
+        "text": "Projekt rozpoczęto mimo kosztów"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Odstąpić означає відмовитися.",
+      "ru": "Odstąpić означает отказаться."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C16",
+    "level": "B2",
+    "category": "communication",
+    "question": "Jak wyrazisz zgodę pod warunkiem zmiany terminu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Możemy zaakceptować propozycję, o ile termin zostanie zmieniony"
+      },
+      {
+        "id": "b",
+        "text": "Akceptujemy wszystko bezwarunkowo"
+      },
+      {
+        "id": "c",
+        "text": "Odrzucamy każdą propozycję"
+      },
+      {
+        "id": "d",
+        "text": "Termin nie ma znaczenia"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "O ile вводить умову.",
+      "ru": "O ile вводит условие."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C17",
+    "level": "B2",
+    "category": "communication",
+    "question": "Działania okazały się niewystarczające. Wybierz odpowiednik.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Podjęte środki nie wystarczyły do osiągnięcia celu"
+      },
+      {
+        "id": "b",
+        "text": "Wszystkie cele osiągnięto"
+      },
+      {
+        "id": "c",
+        "text": "Nie podjęto żadnych działań"
+      },
+      {
+        "id": "d",
+        "text": "Działania były zbędne"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Недостатність не означає повну відсутність дій.",
+      "ru": "Недостаточность не означает полное отсутствие действий."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B2-C18",
+    "level": "B2",
+    "category": "communication",
+    "question": "Jak profesjonalnie poprosisz o doprecyzowanie zakresu odpowiedzialności?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy mogliby Państwo szczegółowo określić zakres obowiązków każdej ze stron?"
+      },
+      {
+        "id": "b",
+        "text": "Nie interesują mnie obowiązki"
+      },
+      {
+        "id": "c",
+        "text": "Proszę przejąć całą odpowiedzialność"
+      },
+      {
+        "id": "d",
+        "text": "Nie będę przestrzegać żadnych zasad"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Запит на уточнення обов'язків сторін.",
+      "ru": "Запрос на уточнение обязанностей сторон."
+    },
+    "reviewStatus": "approved"
+  }
+]

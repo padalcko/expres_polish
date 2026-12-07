@@ -253,9 +253,59 @@
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/ru/telc-polskij/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
+/ru/testirovanie/b1/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/testirovanie/b1/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/testirovanie/b2/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/testirovanie/b2/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/testirovanie/bystryy-test/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/testirovanie/bystryy-test/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/testirovanie/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/testirovanie/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/testirovanie/opredelenie-urovnya/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /telc-polskyi/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/telc-polskyi/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/testuvannia/b1/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/testuvannia/b1/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/testuvannia/b2/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/testuvannia/b2/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/testuvannia/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/testuvannia/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/testuvannia/shvydkyi-test/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/testuvannia/shvydkyi-test/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/testuvannia/vyznachennia-rivnia/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/testuvannia/vyznachennia-rivnia/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
 # END GENERATED AI HEADERS

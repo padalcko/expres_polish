@@ -272,6 +272,68 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/telc-polskij/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/telc-polskyi/" />
   </url>
+  <!-- TEST CENTER START -->
+  <url>
+    <loc>https://expres-polish.pl/testuvannia/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/testuvannia/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/testirovanie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/testuvannia/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/testirovanie/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/testuvannia/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/testirovanie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/testuvannia/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/testuvannia/b1/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/testuvannia/b1/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/testirovanie/b1/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/testuvannia/b1/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/testirovanie/b1/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/testuvannia/b1/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/testirovanie/b1/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/testuvannia/b1/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/testuvannia/b2/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/testuvannia/b2/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/testirovanie/b2/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/testuvannia/b2/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/testirovanie/b2/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/testuvannia/b2/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/testirovanie/b2/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/testuvannia/b2/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/testuvannia/vyznachennia-rivnia/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/testuvannia/vyznachennia-rivnia/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/testuvannia/vyznachennia-rivnia/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/testuvannia/vyznachennia-rivnia/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/testuvannia/vyznachennia-rivnia/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/testuvannia/shvydkyi-test/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/testuvannia/shvydkyi-test/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/testirovanie/bystryy-test/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/testuvannia/shvydkyi-test/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/testirovanie/bystryy-test/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/testuvannia/shvydkyi-test/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/testirovanie/bystryy-test/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/testuvannia/shvydkyi-test/" />
+  </url>
+<!-- TEST CENTER END -->
   <!-- BLOG START -->
   <url>
     <loc>https://expres-polish.pl/blog/</loc>

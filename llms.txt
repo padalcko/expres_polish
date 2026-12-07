@@ -29,6 +29,11 @@ Canonical HTML pages are the source of truth. Markdown preserves their language 
 - [Хочете нарешті вільно говорити польською?](https://expres-polish.pl/kontakty/index.md): Контакти Expres Polish — школи польської мови у Вроцлаві та онлайн. Зателефонуйте, напишіть у WhatsApp, Instagram або email. Адреса школи: Psie Budy 18/19, Wrocław.
 - [Наші викладачі](https://expres-polish.pl/nasha-komanda/index.md): Викладачі Expres Polish з вищою філологічною освітою. Польська мова від A0 до C1, підготовка до державних іспитів, TELC та egzamin ósmoklasisty.
 - [Іспит TELC з польської мови B1·B2](https://expres-polish.pl/telc-polskyi/index.md): Іспит TELC з польської B1·B2: структура, оцінювання, реєстрація та відмінності від державного B1. Підготовка в Expres Polish у Вроцлаві та онлайн.
+- [Тести з польської мови онлайн](https://expres-polish.pl/testuvannia/index.md): Безкоштовні тести з польської мови онлайн. 320 завдань рівнів A1–B2, пробні тести B1 і B2, визначення рівня та швидкі тренування.
+- [Пробний тест з польської мови B1](https://expres-polish.pl/testuvannia/b1/index.md): Перевірте знання польської мови рівня B1. Інтерактивні завдання, режим навчання та іспиту, результати й пояснення помилок.
+- [Пробний тест з польської мови B2](https://expres-polish.pl/testuvannia/b2/index.md): Перевірте знання польської мови рівня B2. Завдання на розуміння текстів, мовні конструкції та словниковий запас.
+- [Польська за 5 хвилин](https://expres-polish.pl/testuvannia/shvydkyi-test/index.md): Тренуйте польську мову щодня. Десять випадкових запитань рівнів A1–B2, миттєва перевірка та пояснення помилок.
+- [Визначте свій рівень польської мови](https://expres-polish.pl/testuvannia/vyznachennia-rivnia/index.md): Дізнайтеся свій орієнтовний рівень польської мови від A1 до B2. Безкоштовне онлайн-тестування з миттєвими результатами.
 
 ## На русском
 
@@ -55,6 +60,11 @@ Canonical HTML pages are the source of truth. Markdown preserves their language 
 - [Хотите наконец свободно говорить по-польски?](https://expres-polish.pl/ru/kontakty/index.md): Контакты Expres Polish — школы польского языка во Вроцлаве и онлайн. Позвоните, напишите в WhatsApp, Instagram или по email. Адрес школы: Psie Budy 18/19, Wrocław.
 - [Наши преподаватели](https://expres-polish.pl/ru/nasha-komanda/index.md): Преподаватели Expres Polish с высшим филологическим образованием. Польский язык от A0 до C1, подготовка к государственным экзаменам, TELC и egzamin ósmoklasisty.
 - [Экзамен TELC по польскому языку B1·B2](https://expres-polish.pl/ru/telc-polskij/index.md): Экзамен TELC по польскому B1·B2: структура, оценивание, регистрация и отличия от государственного B1. Подготовка в Expres Polish во Вроцлаве и онлайн.
+- [Тесты по польскому языку онлайн](https://expres-polish.pl/ru/testirovanie/index.md): Бесплатные тесты по польскому языку онлайн. 320 заданий уровней A1–B2, пробные тесты B1 и B2, определение уровня и быстрые тренировки.
+- [Пробный тест по польскому языку B1](https://expres-polish.pl/ru/testirovanie/b1/index.md): Проверьте знания польского языка уровня B1. Интерактивные задания, режим обучения и экзамена, результаты и объяснения ошибок.
+- [Пробный тест по польскому языку B2](https://expres-polish.pl/ru/testirovanie/b2/index.md): Проверьте знания польского языка уровня B2. Задания на понимание текстов, языковые конструкции и словарный запас.
+- [Польский за 5 минут](https://expres-polish.pl/ru/testirovanie/bystryy-test/index.md): Тренируйте польский язык каждый день. Десять случайных вопросов уровней A1–B2, мгновенная проверка и объяснения ошибок.
+- [Определите свой уровень польского языка](https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/index.md): Узнайте свой примерный уровень польского языка от A1 до B2. Бесплатное онлайн-тестирование с мгновенными результатами.
 
 ## Resources
 

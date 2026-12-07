@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "A1-R01",
+    "level": "A1",
+    "category": "reading",
+    "question": "Sklep jest otwarty od 8.00 do 18.00. O której zamykają sklep?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O 18.00"
+      },
+      {
+        "id": "b",
+        "text": "O 8.00"
+      },
+      {
+        "id": "c",
+        "text": "O 16.00"
+      },
+      {
+        "id": "d",
+        "text": "O 20.00"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Магазин зачиняється о 18:00.",
+      "ru": "Магазин закрывается в 18:00."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-R02",
+    "level": "A1",
+    "category": "reading",
+    "question": "Marta ma kota i dwa psy. Ile ma psów?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dwa"
+      },
+      {
+        "id": "b",
+        "text": "Jeden"
+      },
+      {
+        "id": "c",
+        "text": "Trzy"
+      },
+      {
+        "id": "d",
+        "text": "Cztery"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "У Марти два собаки.",
+      "ru": "У Марты две собаки."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-R03",
+    "level": "A1",
+    "category": "reading",
+    "question": "W sobotę Adam jedzie do Krakowa. Kiedy jedzie Adam?",
+    "options": [
+      {
+        "id": "a",
+        "text": "W sobotę"
+      },
+      {
+        "id": "b",
+        "text": "W piątek"
+      },
+      {
+        "id": "c",
+        "text": "W niedzielę"
+      },
+      {
+        "id": "d",
+        "text": "W środę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "W sobotę означає в суботу.",
+      "ru": "W sobotę означает в субботу."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-R04",
+    "level": "A1",
+    "category": "reading",
+    "question": "Bilet kosztuje 12 zł. Ile trzeba zapłacić?",
+    "options": [
+      {
+        "id": "a",
+        "text": "12 zł"
+      },
+      {
+        "id": "b",
+        "text": "20 zł"
+      },
+      {
+        "id": "c",
+        "text": "10 zł"
+      },
+      {
+        "id": "d",
+        "text": "2 zł"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Ціна квитка 12 злотих.",
+      "ru": "Цена билета 12 злотых."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-R05",
+    "level": "A1",
+    "category": "reading",
+    "question": "Ola mieszka w Gdańsku, a pracuje w Sopocie. Gdzie pracuje?",
+    "options": [
+      {
+        "id": "a",
+        "text": "W Sopocie"
+      },
+      {
+        "id": "b",
+        "text": "W Gdańsku"
+      },
+      {
+        "id": "c",
+        "text": "W Warszawie"
+      },
+      {
+        "id": "d",
+        "text": "W Poznaniu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Оля працює в Сопоті.",
+      "ru": "Оля работает в Сопоте."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-R06",
+    "level": "A1",
+    "category": "reading",
+    "question": "Dziś pada deszcz. Jaka jest pogoda?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deszczowa"
+      },
+      {
+        "id": "b",
+        "text": "Słoneczna"
+      },
+      {
+        "id": "c",
+        "text": "Bezchmurna"
+      },
+      {
+        "id": "d",
+        "text": "Sucha"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Pada deszcz означає йде дощ.",
+      "ru": "Pada deszcz означает идёт дождь."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-R07",
+    "level": "A1",
+    "category": "reading",
+    "question": "Ania pije rano herbatę, a wieczorem mleko. Co pije rano?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Herbatę"
+      },
+      {
+        "id": "b",
+        "text": "Mleko"
+      },
+      {
+        "id": "c",
+        "text": "Sok"
+      },
+      {
+        "id": "d",
+        "text": "Kawę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Rano означає вранці.",
+      "ru": "Rano означает утром."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-R08",
+    "level": "A1",
+    "category": "reading",
+    "question": "Apteka jest obok banku. Co jest obok apteki?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bank"
+      },
+      {
+        "id": "b",
+        "text": "Szkoła"
+      },
+      {
+        "id": "c",
+        "text": "Kino"
+      },
+      {
+        "id": "d",
+        "text": "Hotel"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Obok означає поруч.",
+      "ru": "Obok означает рядом."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-G01",
+    "level": "A1",
+    "category": "grammar",
+    "question": "Ja ... studentem.",
+    "options": [
+      {
+        "id": "a",
+        "text": "jestem"
+      },
+      {
+        "id": "b",
+        "text": "jesteś"
+      },
+      {
+        "id": "c",
+        "text": "jest"
+      },
+      {
+        "id": "d",
+        "text": "jesteśmy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Для ja використовується jestem.",
+      "ru": "Для ja используется jestem."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-G02",
+    "level": "A1",
+    "category": "grammar",
+    "question": "Czy ty ... po polsku?",
+    "options": [
+      {
+        "id": "a",
+        "text": "mówisz"
+      },
+      {
+        "id": "b",
+        "text": "mówię"
+      },
+      {
+        "id": "c",
+        "text": "mówi"
+      },
+      {
+        "id": "d",
+        "text": "mówią"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Друга особа однини: mówisz.",
+      "ru": "Второе лицо единственного числа: mówisz."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-G03",
+    "level": "A1",
+    "category": "grammar",
+    "question": "To jest ... książka.",
+    "options": [
+      {
+        "id": "a",
+        "text": "moja"
+      },
+      {
+        "id": "b",
+        "text": "mój"
+      },
+      {
+        "id": "c",
+        "text": "moje"
+      },
+      {
+        "id": "d",
+        "text": "moi"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Książka жіночого роду.",
+      "ru": "Książka женского рода."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-G04",
+    "level": "A1",
+    "category": "grammar",
+    "question": "Mam dwie ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "siostry"
+      },
+      {
+        "id": "b",
+        "text": "siostra"
+      },
+      {
+        "id": "c",
+        "text": "sióstr"
+      },
+      {
+        "id": "d",
+        "text": "siostrą"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після dwie тут потрібна форма siostry.",
+      "ru": "После dwie здесь нужна форма siostry."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-G05",
+    "level": "A1",
+    "category": "grammar",
+    "question": "Nie mam ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "samochodu"
+      },
+      {
+        "id": "b",
+        "text": "samochód"
+      },
+      {
+        "id": "c",
+        "text": "samochodem"
+      },
+      {
+        "id": "d",
+        "text": "samochodowi"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Заперечення mam вимагає родового відмінка.",
+      "ru": "Отрицание mam требует родительного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-G06",
+    "level": "A1",
+    "category": "grammar",
+    "question": "Mieszkam ... Polsce.",
+    "options": [
+      {
+        "id": "a",
+        "text": "w"
+      },
+      {
+        "id": "b",
+        "text": "do"
+      },
+      {
+        "id": "c",
+        "text": "od"
+      },
+      {
+        "id": "d",
+        "text": "przez"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Правильна конструкція w Polsce.",
+      "ru": "Правильная конструкция w Polsce."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-G07",
+    "level": "A1",
+    "category": "grammar",
+    "question": "Codziennie ... kawę.",
+    "options": [
+      {
+        "id": "a",
+        "text": "piję"
+      },
+      {
+        "id": "b",
+        "text": "pijesz"
+      },
+      {
+        "id": "c",
+        "text": "pije"
+      },
+      {
+        "id": "d",
+        "text": "piją"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Перша особа однини: piję.",
+      "ru": "Первое лицо единственного числа: piję."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-G08",
+    "level": "A1",
+    "category": "grammar",
+    "question": "To są moje ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "dzieci"
+      },
+      {
+        "id": "b",
+        "text": "dziecko"
+      },
+      {
+        "id": "c",
+        "text": "dzieckiem"
+      },
+      {
+        "id": "d",
+        "text": "dziecka"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Dzieci є формою множини.",
+      "ru": "Dzieci является формой множественного числа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-G09",
+    "level": "A1",
+    "category": "grammar",
+    "question": "Jadę ... pracy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "do"
+      },
+      {
+        "id": "b",
+        "text": "u"
+      },
+      {
+        "id": "c",
+        "text": "przez"
+      },
+      {
+        "id": "d",
+        "text": "od"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Напрямок: do pracy.",
+      "ru": "Направление: do pracy."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-G10",
+    "level": "A1",
+    "category": "grammar",
+    "question": "Ona ... trzydzieści lat.",
+    "options": [
+      {
+        "id": "a",
+        "text": "ma"
+      },
+      {
+        "id": "b",
+        "text": "mam"
+      },
+      {
+        "id": "c",
+        "text": "masz"
+      },
+      {
+        "id": "d",
+        "text": "mają"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Для ona використовується ma.",
+      "ru": "Для ona используется ma."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-G11",
+    "level": "A1",
+    "category": "grammar",
+    "question": "Wczoraj Anna ... w domu.",
+    "options": [
+      {
+        "id": "a",
+        "text": "była"
+      },
+      {
+        "id": "b",
+        "text": "był"
+      },
+      {
+        "id": "c",
+        "text": "będzie"
+      },
+      {
+        "id": "d",
+        "text": "jestem"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Минулий час жіночого роду: była.",
+      "ru": "Прошедшее время женского рода: była."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-G12",
+    "level": "A1",
+    "category": "grammar",
+    "question": "Poproszę ... kawę.",
+    "options": [
+      {
+        "id": "a",
+        "text": "czarną"
+      },
+      {
+        "id": "b",
+        "text": "czarny"
+      },
+      {
+        "id": "c",
+        "text": "czarna"
+      },
+      {
+        "id": "d",
+        "text": "czarne"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Знахідний відмінок жіночого роду.",
+      "ru": "Винительный падеж женского рода."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-V01",
+    "level": "A1",
+    "category": "vocabulary",
+    "question": "Jaki dzień jest po poniedziałku?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wtorek"
+      },
+      {
+        "id": "b",
+        "text": "Środa"
+      },
+      {
+        "id": "c",
+        "text": "Piątek"
+      },
+      {
+        "id": "d",
+        "text": "Sobota"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після понеділка йде вівторок.",
+      "ru": "После понедельника идёт вторник."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-V02",
+    "level": "A1",
+    "category": "vocabulary",
+    "question": "Gdzie kupujemy lekarstwa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "W aptece"
+      },
+      {
+        "id": "b",
+        "text": "W kinie"
+      },
+      {
+        "id": "c",
+        "text": "W banku"
+      },
+      {
+        "id": "d",
+        "text": "W szkole"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Apteka означає аптека.",
+      "ru": "Apteka означает аптека."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-V03",
+    "level": "A1",
+    "category": "vocabulary",
+    "question": "Które słowo oznacza część ciała?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ręka"
+      },
+      {
+        "id": "b",
+        "text": "Okno"
+      },
+      {
+        "id": "c",
+        "text": "Stół"
+      },
+      {
+        "id": "d",
+        "text": "Zeszyt"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Ręka означає рука.",
+      "ru": "Ręka означает рука."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-V04",
+    "level": "A1",
+    "category": "vocabulary",
+    "question": "Jaki kolor ma śnieg?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Biały"
+      },
+      {
+        "id": "b",
+        "text": "Zielony"
+      },
+      {
+        "id": "c",
+        "text": "Czerwony"
+      },
+      {
+        "id": "d",
+        "text": "Czarny"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Biały означає білий.",
+      "ru": "Biały означает белый."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-V05",
+    "level": "A1",
+    "category": "vocabulary",
+    "question": "Brat mojej mamy to mój ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "wujek"
+      },
+      {
+        "id": "b",
+        "text": "syn"
+      },
+      {
+        "id": "c",
+        "text": "dziadek"
+      },
+      {
+        "id": "d",
+        "text": "ojciec"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wujek означає дядько.",
+      "ru": "Wujek означает дядя."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-V06",
+    "level": "A1",
+    "category": "vocabulary",
+    "question": "Co następuje po zimie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wiosna"
+      },
+      {
+        "id": "b",
+        "text": "Jesień"
+      },
+      {
+        "id": "c",
+        "text": "Lato"
+      },
+      {
+        "id": "d",
+        "text": "Noc"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wiosna означає весна.",
+      "ru": "Wiosna означает весна."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-V07",
+    "level": "A1",
+    "category": "vocabulary",
+    "question": "Gdzie kupimy chleb?",
+    "options": [
+      {
+        "id": "a",
+        "text": "W piekarni"
+      },
+      {
+        "id": "b",
+        "text": "W bibliotece"
+      },
+      {
+        "id": "c",
+        "text": "W urzędzie"
+      },
+      {
+        "id": "d",
+        "text": "W teatrze"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Piekarnia означає пекарня.",
+      "ru": "Piekarnia означает пекарня."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-V08",
+    "level": "A1",
+    "category": "vocabulary",
+    "question": "Przeciwieństwo słowa drogi w odniesieniu do ceny to ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "tani"
+      },
+      {
+        "id": "b",
+        "text": "mały"
+      },
+      {
+        "id": "c",
+        "text": "nowy"
+      },
+      {
+        "id": "d",
+        "text": "długi"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Tani означає дешевий.",
+      "ru": "Tani означает дешёвый."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-V09",
+    "level": "A1",
+    "category": "vocabulary",
+    "question": "Czym mierzymy temperaturę ciała?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Termometrem"
+      },
+      {
+        "id": "b",
+        "text": "Kluczem"
+      },
+      {
+        "id": "c",
+        "text": "Zeszytem"
+      },
+      {
+        "id": "d",
+        "text": "Nożem"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Termometr вимірює температуру.",
+      "ru": "Термометр измеряет температуру."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-V10",
+    "level": "A1",
+    "category": "vocabulary",
+    "question": "Pierwszy miesiąc roku to ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "styczeń"
+      },
+      {
+        "id": "b",
+        "text": "luty"
+      },
+      {
+        "id": "c",
+        "text": "marzec"
+      },
+      {
+        "id": "d",
+        "text": "grudzień"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Styczeń означає січень.",
+      "ru": "Styczeń означает январь."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-C01",
+    "level": "A1",
+    "category": "communication",
+    "question": "Jak przywitasz nauczyciela rano?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dzień dobry"
+      },
+      {
+        "id": "b",
+        "text": "Dobranoc"
+      },
+      {
+        "id": "c",
+        "text": "Do widzenia"
+      },
+      {
+        "id": "d",
+        "text": "Smacznego"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Ввічливе привітання.",
+      "ru": "Вежливое приветствие."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-C02",
+    "level": "A1",
+    "category": "communication",
+    "question": "Jak zapytasz o cenę?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ile to kosztuje?"
+      },
+      {
+        "id": "b",
+        "text": "Która godzina?"
+      },
+      {
+        "id": "c",
+        "text": "Gdzie mieszkasz?"
+      },
+      {
+        "id": "d",
+        "text": "Jak masz na imię?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Запитання про вартість.",
+      "ru": "Вопрос о стоимости."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-C03",
+    "level": "A1",
+    "category": "communication",
+    "question": "Co powiesz osobie, która ci pomogła?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dziękuję"
+      },
+      {
+        "id": "b",
+        "text": "Dobranoc"
+      },
+      {
+        "id": "c",
+        "text": "Do jutra"
+      },
+      {
+        "id": "d",
+        "text": "Nie wiem"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Dziękuję означає дякую.",
+      "ru": "Dziękuję означает спасибо."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-C04",
+    "level": "A1",
+    "category": "communication",
+    "question": "Jak poprosisz o rachunek?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Poproszę rachunek"
+      },
+      {
+        "id": "b",
+        "text": "Smacznego"
+      },
+      {
+        "id": "c",
+        "text": "Jestem głodny"
+      },
+      {
+        "id": "d",
+        "text": "Dzień dobry"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Rachunek означає рахунок.",
+      "ru": "Rachunek означает счёт."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-C05",
+    "level": "A1",
+    "category": "communication",
+    "question": "Jak zapytasz o godzinę?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Która godzina?"
+      },
+      {
+        "id": "b",
+        "text": "Ile masz lat?"
+      },
+      {
+        "id": "c",
+        "text": "Jaki jest adres?"
+      },
+      {
+        "id": "d",
+        "text": "Co robisz?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Стандартне запитання про час.",
+      "ru": "Стандартный вопрос о времени."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-C06",
+    "level": "A1",
+    "category": "communication",
+    "question": "Co powiesz, gdy kogoś przypadkowo potrącisz?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Przepraszam"
+      },
+      {
+        "id": "b",
+        "text": "Gratuluję"
+      },
+      {
+        "id": "c",
+        "text": "Zapraszam"
+      },
+      {
+        "id": "d",
+        "text": "Smacznego"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Przepraszam означає перепрошую.",
+      "ru": "Przepraszam означает извините."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-C07",
+    "level": "A1",
+    "category": "communication",
+    "question": "Jak poprosisz o powtórzenie zdania?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Proszę powtórzyć"
+      },
+      {
+        "id": "b",
+        "text": "Proszę usiąść"
+      },
+      {
+        "id": "c",
+        "text": "Proszę zapłacić"
+      },
+      {
+        "id": "d",
+        "text": "Proszę wejść"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Powtórzyć означає повторити.",
+      "ru": "Powtórzyć означает повторить."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-C08",
+    "level": "A1",
+    "category": "communication",
+    "question": "Jak odpowiesz na pytanie Skąd jesteś?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jestem z Ukrainy"
+      },
+      {
+        "id": "b",
+        "text": "Mam 25 lat"
+      },
+      {
+        "id": "c",
+        "text": "Jestem głodny"
+      },
+      {
+        "id": "d",
+        "text": "Pracuję w sklepie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Запитання стосується походження.",
+      "ru": "Вопрос касается происхождения."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-C09",
+    "level": "A1",
+    "category": "communication",
+    "question": "Co powiesz przed posiłkiem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Smacznego"
+      },
+      {
+        "id": "b",
+        "text": "Dobranoc"
+      },
+      {
+        "id": "c",
+        "text": "Do jutra"
+      },
+      {
+        "id": "d",
+        "text": "Gratuluję"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Smacznego означає смачного.",
+      "ru": "Smacznego означает приятного аппетита."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "A1-C10",
+    "level": "A1",
+    "category": "communication",
+    "question": "Jak zamówisz wodę bez gazu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Poproszę wodę niegazowaną"
+      },
+      {
+        "id": "b",
+        "text": "Poproszę kawę"
+      },
+      {
+        "id": "c",
+        "text": "Poproszę wodę gazowaną"
+      },
+      {
+        "id": "d",
+        "text": "Poproszę herbatę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Niegazowana означає негазована.",
+      "ru": "Niegazowana означает негазированная."
+    },
+    "reviewStatus": "approved"
+  }
+]

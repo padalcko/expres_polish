@@ -572,7 +572,7 @@
         "ru": "https://expres-polish.pl/ru/ekzameny/",
         "x-default": "https://expres-polish.pl/ispyty/"
       },
-      "content_sha256": "e75927d0d346850636b601a553f8e43c5f1ba78c1c4cb5e395729e0763bf7a27"
+      "content_sha256": "318121829122878aa85d963dabe81210b07d9a2f4f80dbfd47435fbc21994b8d"
     },
     {
       "url": "https://expres-polish.pl/kontakty/",
@@ -1152,7 +1152,7 @@
         "ru": "https://expres-polish.pl/ru/ekzameny/",
         "x-default": "https://expres-polish.pl/ispyty/"
       },
-      "content_sha256": "77e7d787f7e9414141bc7405a2613ae1b19a59f2d67af21d146c9c3ff83c7a2b"
+      "content_sha256": "99463e08d7dc0b19ccc4a060b41041195ef60e2ae77f9a08de33a334b61534c8"
     },
     {
       "url": "https://expres-polish.pl/ru/gosudarstvennyj-ekzamen-b1/",
@@ -1207,6 +1207,250 @@
       "content_sha256": "b06b56ca0eb3d1d58cd49f173bd91557a4bc8d9d37b516824fcd5723ce01dd33"
     },
     {
+      "url": "https://expres-polish.pl/ru/testirovanie/",
+      "markdown": "https://expres-polish.pl/ru/testirovanie/index.md",
+      "language": "ru",
+      "title": "Тесты по польскому языку онлайн",
+      "description": "Бесплатные тесты по польскому языку онлайн. 320 заданий уровней A1–B2, пробные тесты B1 и B2, определение уровня и быстрые тренировки.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/testuvannia/",
+        "ru": "https://expres-polish.pl/ru/testirovanie/",
+        "x-default": "https://expres-polish.pl/testuvannia/"
+      },
+      "content_sha256": "34f4ed01684b8d2bd421bbe7eb2ca6977fe0f49b61e027542e81f09c47ef6f2a",
+      "bankQuestionCount": 320,
+      "tests": [
+        {
+          "title": "Как пройти собеседование на польском языке",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-job-interview",
+          "article": "https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 15,
+          "estimatedMinutes": 8,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A2–B1"
+        },
+        {
+          "title": "Ложные друзья переводчика: 30 польских слов",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-false-friends",
+          "article": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 10,
+          "estimatedMinutes": 5,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A1–B1"
+        },
+        {
+          "title": "Страны и города на польском языке: названия, склонение и тест",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-geographical-names",
+          "article": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 10,
+          "estimatedMinutes": 5,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A1–B1"
+        },
+        {
+          "title": "Как заказать еду в ресторане на польском: меню, диалоги и полезные фразы",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-restaurant-guide",
+          "article": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 10,
+          "estimatedMinutes": 5,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A0–A2"
+        },
+        {
+          "title": "Как общаться в польском ужонде: PESEL, meldunek, документы и полезные фразы",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-office-visit",
+          "article": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 10,
+          "estimatedMinutes": 5,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A1–B1"
+        },
+        {
+          "title": "Как записаться к врачу в Польше: полезные польские фразы и диалоги",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-doctor-appointment",
+          "article": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 10,
+          "estimatedMinutes": 5,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A1–B1"
+        },
+        {
+          "title": "Как рассказать о себе на польском языке: фразы, примеры и тест",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-self-introduction-v1",
+          "article": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 10,
+          "estimatedMinutes": 5,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен."
+        }
+      ]
+    },
+    {
+      "url": "https://expres-polish.pl/ru/testirovanie/b1/",
+      "markdown": "https://expres-polish.pl/ru/testirovanie/b1/index.md",
+      "language": "ru",
+      "title": "Пробный тест по польскому языку B1",
+      "description": "Проверьте знания польского языка уровня B1. Интерактивные задания, режим обучения и экзамена, результаты и объяснения ошибок.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/testuvannia/b1/",
+        "ru": "https://expres-polish.pl/ru/testirovanie/b1/",
+        "x-default": "https://expres-polish.pl/testuvannia/b1/"
+      },
+      "content_sha256": "1b34303c99a13ece13e90c17efc4db894529bebfb2c3885c4c6b665de5e1aa57",
+      "test": {
+        "questionLanguage": "pl",
+        "level": "B1",
+        "type": "practice",
+        "questionCount": 40,
+        "duration": "40 вопросов · 25–30 мин",
+        "modes": [
+          "learn",
+          "exam"
+        ],
+        "isAccessibleForFree": true,
+        "registrationRequired": false,
+        "methodology": "40 заданий на чтение, грамматику, лексику и коммуникацию. В режиме обучения таймера нет, а объяснения доступны после подтверждения ответа. В режиме экзамена на тест отведено 30 минут. Правильные ответы и объяснения доступны после завершения.",
+        "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен."
+      }
+    },
+    {
+      "url": "https://expres-polish.pl/ru/testirovanie/b2/",
+      "markdown": "https://expres-polish.pl/ru/testirovanie/b2/index.md",
+      "language": "ru",
+      "title": "Пробный тест по польскому языку B2",
+      "description": "Проверьте знания польского языка уровня B2. Задания на понимание текстов, языковые конструкции и словарный запас.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/testuvannia/b2/",
+        "ru": "https://expres-polish.pl/ru/testirovanie/b2/",
+        "x-default": "https://expres-polish.pl/testuvannia/b2/"
+      },
+      "content_sha256": "eb3fe3c3506bbbc3f27f1d7a88af9ab995b3654d649341d644f82fab21336b83",
+      "test": {
+        "questionLanguage": "pl",
+        "level": "B2",
+        "type": "practice",
+        "questionCount": 40,
+        "duration": "40 вопросов · 30–35 мин",
+        "modes": [
+          "learn",
+          "exam"
+        ],
+        "isAccessibleForFree": true,
+        "registrationRequired": false,
+        "methodology": "40 заданий на чтение, грамматику, лексику и коммуникацию. В режиме обучения таймера нет, а объяснения доступны после подтверждения ответа. В режиме экзамена на тест отведено 35 минут. Правильные ответы и объяснения доступны после завершения.",
+        "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен."
+      }
+    },
+    {
+      "url": "https://expres-polish.pl/ru/testirovanie/bystryy-test/",
+      "markdown": "https://expres-polish.pl/ru/testirovanie/bystryy-test/index.md",
+      "language": "ru",
+      "title": "Польский за 5 минут",
+      "description": "Тренируйте польский язык каждый день. Десять случайных вопросов уровней A1–B2, мгновенная проверка и объяснения ошибок.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/testuvannia/shvydkyi-test/",
+        "ru": "https://expres-polish.pl/ru/testirovanie/bystryy-test/",
+        "x-default": "https://expres-polish.pl/testuvannia/shvydkyi-test/"
+      },
+      "content_sha256": "61b72fb89df3ec766b6e035cb305570b15bb4e4f7c52f9e1226fa2be91995a78",
+      "test": {
+        "questionLanguage": "pl",
+        "level": "A1–B2",
+        "type": "quick",
+        "questionCount": 10,
+        "duration": "10 вопросов · около 5 мин",
+        "modes": [
+          "learn"
+        ],
+        "isAccessibleForFree": true,
+        "registrationRequired": false,
+        "methodology": "10 случайных заданий для A1, A2, B1, B2 или смешанного режима. Объяснение появляется после подтверждения ответа. Результаты и серия тренировок сохраняются в этом браузере.",
+        "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен."
+      }
+    },
+    {
+      "url": "https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/",
+      "markdown": "https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/index.md",
+      "language": "ru",
+      "title": "Определите свой уровень польского языка",
+      "description": "Узнайте свой примерный уровень польского языка от A1 до B2. Бесплатное онлайн-тестирование с мгновенными результатами.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/testuvannia/vyznachennia-rivnia/",
+        "ru": "https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/",
+        "x-default": "https://expres-polish.pl/testuvannia/vyznachennia-rivnia/"
+      },
+      "content_sha256": "411ca508b1b85c4a2992eaa3ac1229f3e0be3a60f28c05153057b5aeae897c36",
+      "test": {
+        "questionLanguage": "pl",
+        "level": "A1–B2",
+        "type": "placement",
+        "questionCount": 40,
+        "duration": "40 вопросов · 15–20 мин",
+        "modes": [
+          "placement"
+        ],
+        "isAccessibleForFree": true,
+        "registrationRequired": false,
+        "methodology": "По 10 заданий на каждый уровень от A1 до B2. Порог подтверждения каждого блока — 7 правильных ответов из 10. Итог показывает наивысший последовательно подтверждённый уровень и результаты всех четырёх блоков. Это ориентировочная учебная оценка.",
+        "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен."
+      }
+    },
+    {
       "url": "https://expres-polish.pl/telc-polskyi/",
       "markdown": "https://expres-polish.pl/telc-polskyi/index.md",
       "language": "uk",
@@ -1218,6 +1462,250 @@
         "x-default": "https://expres-polish.pl/telc-polskyi/"
       },
       "content_sha256": "15f316ef767f76ca78be096970500be48921f7c4f8e82c8b41134ff1e4b54e9b"
+    },
+    {
+      "url": "https://expres-polish.pl/testuvannia/",
+      "markdown": "https://expres-polish.pl/testuvannia/index.md",
+      "language": "uk",
+      "title": "Тести з польської мови онлайн",
+      "description": "Безкоштовні тести з польської мови онлайн. 320 завдань рівнів A1–B2, пробні тести B1 і B2, визначення рівня та швидкі тренування.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/testuvannia/",
+        "ru": "https://expres-polish.pl/ru/testirovanie/",
+        "x-default": "https://expres-polish.pl/testuvannia/"
+      },
+      "content_sha256": "e347653f9e29df9f7ddfbce4387b6f520d1383c032985365a795276df4a4cf88",
+      "bankQuestionCount": 320,
+      "tests": [
+        {
+          "title": "Як пройти співбесіду польською мовою",
+          "url": "https://expres-polish.pl/testuvannia/#topic-job-interview",
+          "article": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 15,
+          "estimatedMinutes": 8,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A2–B1"
+        },
+        {
+          "title": "Фальшиві друзі перекладача: 30 польських слів",
+          "url": "https://expres-polish.pl/testuvannia/#topic-false-friends",
+          "article": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 10,
+          "estimatedMinutes": 5,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A1–B1"
+        },
+        {
+          "title": "Країни та міста польською мовою: назви, відмінювання і тест",
+          "url": "https://expres-polish.pl/testuvannia/#topic-geographical-names",
+          "article": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 10,
+          "estimatedMinutes": 5,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A1–B1"
+        },
+        {
+          "title": "Як замовити їжу в ресторані польською: меню, діалоги та корисні фрази",
+          "url": "https://expres-polish.pl/testuvannia/#topic-restaurant-guide",
+          "article": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 10,
+          "estimatedMinutes": 5,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A0–A2"
+        },
+        {
+          "title": "Як спілкуватися в ужонді польською: PESEL, meldunek, документи та корисні фрази",
+          "url": "https://expres-polish.pl/testuvannia/#topic-office-visit",
+          "article": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 10,
+          "estimatedMinutes": 5,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A1–B1"
+        },
+        {
+          "title": "Як записатися до лікаря в Польщі: корисні польські фрази та діалоги",
+          "url": "https://expres-polish.pl/testuvannia/#topic-doctor-appointment",
+          "article": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 10,
+          "estimatedMinutes": 5,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A1–B1"
+        },
+        {
+          "title": "Як розповісти про себе польською мовою: фрази, приклади та тест",
+          "url": "https://expres-polish.pl/testuvannia/#topic-self-introduction-v1",
+          "article": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 10,
+          "estimatedMinutes": 5,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит."
+        }
+      ]
+    },
+    {
+      "url": "https://expres-polish.pl/testuvannia/b1/",
+      "markdown": "https://expres-polish.pl/testuvannia/b1/index.md",
+      "language": "uk",
+      "title": "Пробний тест з польської мови B1",
+      "description": "Перевірте знання польської мови рівня B1. Інтерактивні завдання, режим навчання та іспиту, результати й пояснення помилок.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/testuvannia/b1/",
+        "ru": "https://expres-polish.pl/ru/testirovanie/b1/",
+        "x-default": "https://expres-polish.pl/testuvannia/b1/"
+      },
+      "content_sha256": "39bfdbddb3bd687cb45fea0f6cefea9900278709a043c307a2f835a7a86b45d2",
+      "test": {
+        "questionLanguage": "pl",
+        "level": "B1",
+        "type": "practice",
+        "questionCount": 40,
+        "duration": "40 запитань · 25–30 хв",
+        "modes": [
+          "learn",
+          "exam"
+        ],
+        "isAccessibleForFree": true,
+        "registrationRequired": false,
+        "methodology": "40 завдань на читання, граматику, лексику та комунікацію. У режимі навчання таймера немає, а пояснення доступні після підтвердження відповіді. У режимі іспиту на тест відведено 30 хвилин. Правильні відповіді та пояснення доступні після завершення.",
+        "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит."
+      }
+    },
+    {
+      "url": "https://expres-polish.pl/testuvannia/b2/",
+      "markdown": "https://expres-polish.pl/testuvannia/b2/index.md",
+      "language": "uk",
+      "title": "Пробний тест з польської мови B2",
+      "description": "Перевірте знання польської мови рівня B2. Завдання на розуміння текстів, мовні конструкції та словниковий запас.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/testuvannia/b2/",
+        "ru": "https://expres-polish.pl/ru/testirovanie/b2/",
+        "x-default": "https://expres-polish.pl/testuvannia/b2/"
+      },
+      "content_sha256": "d699d69abf6441f991619df927485dfa42910cc39d256e4061531db4dd929a9b",
+      "test": {
+        "questionLanguage": "pl",
+        "level": "B2",
+        "type": "practice",
+        "questionCount": 40,
+        "duration": "40 запитань · 30–35 хв",
+        "modes": [
+          "learn",
+          "exam"
+        ],
+        "isAccessibleForFree": true,
+        "registrationRequired": false,
+        "methodology": "40 завдань на читання, граматику, лексику та комунікацію. У режимі навчання таймера немає, а пояснення доступні після підтвердження відповіді. У режимі іспиту на тест відведено 35 хвилин. Правильні відповіді та пояснення доступні після завершення.",
+        "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит."
+      }
+    },
+    {
+      "url": "https://expres-polish.pl/testuvannia/shvydkyi-test/",
+      "markdown": "https://expres-polish.pl/testuvannia/shvydkyi-test/index.md",
+      "language": "uk",
+      "title": "Польська за 5 хвилин",
+      "description": "Тренуйте польську мову щодня. Десять випадкових запитань рівнів A1–B2, миттєва перевірка та пояснення помилок.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/testuvannia/shvydkyi-test/",
+        "ru": "https://expres-polish.pl/ru/testirovanie/bystryy-test/",
+        "x-default": "https://expres-polish.pl/testuvannia/shvydkyi-test/"
+      },
+      "content_sha256": "df3e0b73b413312c92709ffa021b5f94fe2ca843c4f91f5079412f7cc8ef8ba3",
+      "test": {
+        "questionLanguage": "pl",
+        "level": "A1–B2",
+        "type": "quick",
+        "questionCount": 10,
+        "duration": "10 запитань · приблизно 5 хв",
+        "modes": [
+          "learn"
+        ],
+        "isAccessibleForFree": true,
+        "registrationRequired": false,
+        "methodology": "10 випадкових завдань для A1, A2, B1, B2 або змішаного режиму. Пояснення з’являється після підтвердження відповіді. Результати та серія тренувань зберігаються в цьому браузері.",
+        "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит."
+      }
+    },
+    {
+      "url": "https://expres-polish.pl/testuvannia/vyznachennia-rivnia/",
+      "markdown": "https://expres-polish.pl/testuvannia/vyznachennia-rivnia/index.md",
+      "language": "uk",
+      "title": "Визначте свій рівень польської мови",
+      "description": "Дізнайтеся свій орієнтовний рівень польської мови від A1 до B2. Безкоштовне онлайн-тестування з миттєвими результатами.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/testuvannia/vyznachennia-rivnia/",
+        "ru": "https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/",
+        "x-default": "https://expres-polish.pl/testuvannia/vyznachennia-rivnia/"
+      },
+      "content_sha256": "b87148160b02a6d28cbc2502cd2dbd00dc9e84e97d8b1b593a691f1c9135129c",
+      "test": {
+        "questionLanguage": "pl",
+        "level": "A1–B2",
+        "type": "placement",
+        "questionCount": 40,
+        "duration": "40 запитань · 15–20 хв",
+        "modes": [
+          "placement"
+        ],
+        "isAccessibleForFree": true,
+        "registrationRequired": false,
+        "methodology": "По 10 завдань на кожен рівень від A1 до B2. Поріг підтвердження кожного блоку — 7 правильних відповідей із 10. Підсумок показує найвищий послідовно підтверджений рівень і результати всіх чотирьох блоків. Це орієнтовна навчальна оцінка.",
+        "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит."
+      }
     }
   ]
 }

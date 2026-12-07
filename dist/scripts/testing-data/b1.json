@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "B1-R01",
+    "level": "B1",
+    "category": "reading",
+    "question": "Z powodu remontu autobusy kursują zmienioną trasą. Co się zmieniło?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trasa autobusów"
+      },
+      {
+        "id": "b",
+        "text": "Cena biletów"
+      },
+      {
+        "id": "c",
+        "text": "Numer telefonu"
+      },
+      {
+        "id": "d",
+        "text": "Rodzaj paliwa"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Zmieniona trasa означає змінений маршрут.",
+      "ru": "Zmieniona trasa означает изменённый маршрут."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R02",
+    "level": "B1",
+    "category": "reading",
+    "question": "Rezerwację można anulować bezpłatnie najpóźniej dobę przed przyjazdem. Kiedy unikniemy opłaty?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Co najmniej 24 godziny przed przyjazdem"
+      },
+      {
+        "id": "b",
+        "text": "Po przyjeździe"
+      },
+      {
+        "id": "c",
+        "text": "Godzinę przed przyjazdem"
+      },
+      {
+        "id": "d",
+        "text": "W dowolnym momencie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Doba становить 24 години.",
+      "ru": "Сутки составляют 24 часа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R03",
+    "level": "B1",
+    "category": "reading",
+    "question": "Liczba miejsc jest ograniczona, dlatego obowiązują zapisy. Co należy zrobić?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zapisać się"
+      },
+      {
+        "id": "b",
+        "text": "Kupić krzesło"
+      },
+      {
+        "id": "c",
+        "text": "Zmienić adres"
+      },
+      {
+        "id": "d",
+        "text": "Odwołać kurs"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Obowiązują zapisy означає обов'язковий запис.",
+      "ru": "Obowiązują zapisy означает обязательную запись."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R04",
+    "level": "B1",
+    "category": "reading",
+    "question": "Mimo deszczu koncert się odbył. Co wynika z tekstu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Koncertu nie odwołano"
+      },
+      {
+        "id": "b",
+        "text": "Koncert przełożono"
+      },
+      {
+        "id": "c",
+        "text": "Deszcz nie padał"
+      },
+      {
+        "id": "d",
+        "text": "Koncert odwołano"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Mimo виражає допустове значення.",
+      "ru": "Mimo выражает уступительное значение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R05",
+    "level": "B1",
+    "category": "reading",
+    "question": "Parking jest dostępny pod warunkiem zgłoszenia numeru rejestracyjnego. Co jest wymagane?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Podanie numeru rejestracyjnego"
+      },
+      {
+        "id": "b",
+        "text": "Zakup samochodu"
+      },
+      {
+        "id": "c",
+        "text": "Wymiana prawa jazdy"
+      },
+      {
+        "id": "d",
+        "text": "Opłacenie mandatu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Pod warunkiem вводить умову.",
+      "ru": "Pod warunkiem вводит условие."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R06",
+    "level": "B1",
+    "category": "reading",
+    "question": "Kurier nie zastał odbiorcy i ponowi próbę jutro. Dlaczego paczka nie dotarła?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Odbiorcy nie było"
+      },
+      {
+        "id": "b",
+        "text": "Paczka zaginęła"
+      },
+      {
+        "id": "c",
+        "text": "Kurier zachorował"
+      },
+      {
+        "id": "d",
+        "text": "Adres nie istnieje"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Nie zastać означає не застати на місці.",
+      "ru": "Nie zastać означает не застать на месте."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R07",
+    "level": "B1",
+    "category": "reading",
+    "question": "Książki należy zwrócić do końca miesiąca. Czego dotyczy komunikat?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Terminu zwrotu"
+      },
+      {
+        "id": "b",
+        "text": "Zakupu książek"
+      },
+      {
+        "id": "c",
+        "text": "Ceny książek"
+      },
+      {
+        "id": "d",
+        "text": "Godzin otwarcia"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Zwrócić означає повернути.",
+      "ru": "Zwrócić означает вернуть."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R08",
+    "level": "B1",
+    "category": "reading",
+    "question": "Najemca pokrywa koszty zużycia wody i energii. Za co płaci?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Za wodę i energię"
+      },
+      {
+        "id": "b",
+        "text": "Za remont dachu"
+      },
+      {
+        "id": "c",
+        "text": "Za zakup lokalu"
+      },
+      {
+        "id": "d",
+        "text": "Za wymianę okien"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Zużycie означає споживання.",
+      "ru": "Zużycie означает потребление."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R09",
+    "level": "B1",
+    "category": "reading",
+    "question": "Odpowiedź zostanie udzielona w ciągu pięciu dni roboczych. Czego oczekiwać?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Odpowiedzi w podanym terminie"
+      },
+      {
+        "id": "b",
+        "text": "Natychmiastowej wypłaty"
+      },
+      {
+        "id": "c",
+        "text": "Automatycznej odmowy"
+      },
+      {
+        "id": "d",
+        "text": "Dodatkowej kary"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "W ciągu означає протягом.",
+      "ru": "W ciągu означает в течение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R10",
+    "level": "B1",
+    "category": "reading",
+    "question": "Piotr odrzucił ofertę i pozostał w obecnej firmie. Co zrobił?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nie zmienił pracodawcy"
+      },
+      {
+        "id": "b",
+        "text": "Zmienił zawód"
+      },
+      {
+        "id": "c",
+        "text": "Wyjechał za granicę"
+      },
+      {
+        "id": "d",
+        "text": "Został zwolniony"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Pozostać означає залишитися.",
+      "ru": "Pozostać означает остаться."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R11",
+    "level": "B1",
+    "category": "reading",
+    "question": "Materiały zostaną przesłane po zakończeniu szkolenia. Kiedy je otrzymamy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Po szkoleniu"
+      },
+      {
+        "id": "b",
+        "text": "Przed szkoleniem"
+      },
+      {
+        "id": "c",
+        "text": "Przed rejestracją"
+      },
+      {
+        "id": "d",
+        "text": "Tydzień wcześniej"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Po zakończeniu означає після завершення.",
+      "ru": "Po zakończeniu означает после окончания."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R12",
+    "level": "B1",
+    "category": "reading",
+    "question": "Spóźnienie powyżej 15 minut może skutkować odwołaniem wizyty. Jakie jest ryzyko?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wizyta może się nie odbyć"
+      },
+      {
+        "id": "b",
+        "text": "Wizyta będzie dłuższa"
+      },
+      {
+        "id": "c",
+        "text": "Wizyta będzie bezpłatna"
+      },
+      {
+        "id": "d",
+        "text": "Wizyta rozpocznie się wcześniej"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Skutkować означає призводити до.",
+      "ru": "Skutkować означает приводить к."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R13",
+    "level": "B1",
+    "category": "reading",
+    "question": "Promocja nie obejmuje produktów już przecenionych. Czego nie dotyczy rabat?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Towarów wcześniej przecenionych"
+      },
+      {
+        "id": "b",
+        "text": "Wszystkich nowych towarów"
+      },
+      {
+        "id": "c",
+        "text": "Produktów pełnowartościowych"
+      },
+      {
+        "id": "d",
+        "text": "Towarów bez metek"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Nie obejmuje означає не поширюється.",
+      "ru": "Nie obejmuje означает не распространяется."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R14",
+    "level": "B1",
+    "category": "reading",
+    "question": "Zgłoszenie bez podpisu pozostanie bez rozpatrzenia. Co jest konieczne?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Podpisanie zgłoszenia"
+      },
+      {
+        "id": "b",
+        "text": "Zmiana nazwiska"
+      },
+      {
+        "id": "c",
+        "text": "Wysłanie zdjęcia"
+      },
+      {
+        "id": "d",
+        "text": "Kupno koperty"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Без підпису заяву не розглянуть.",
+      "ru": "Без подписи заявление не рассмотрят."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R15",
+    "level": "B1",
+    "category": "reading",
+    "question": "Winda jest nieczynna. Prosimy korzystać ze schodów. Jak dostać się na piętro?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Schodami"
+      },
+      {
+        "id": "b",
+        "text": "Windą"
+      },
+      {
+        "id": "c",
+        "text": "Samochodem"
+      },
+      {
+        "id": "d",
+        "text": "Przez okno"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Schody означає сходи.",
+      "ru": "Schody означает лестница."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R16",
+    "level": "B1",
+    "category": "reading",
+    "question": "Pracownik ma prawo do przerwy po sześciu godzinach pracy. Czego dotyczy informacja?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Przerwy w pracy"
+      },
+      {
+        "id": "b",
+        "text": "Zwolnienia"
+      },
+      {
+        "id": "c",
+        "text": "Podwyżki"
+      },
+      {
+        "id": "d",
+        "text": "Urlopu rocznego"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Przerwa означає перерва.",
+      "ru": "Przerwa означает перерыв."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R17",
+    "level": "B1",
+    "category": "reading",
+    "question": "Termin odbioru dokumentów ustalono indywidualnie. Czy wszyscy mają ten sam termin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nie"
+      },
+      {
+        "id": "b",
+        "text": "Tak"
+      },
+      {
+        "id": "c",
+        "text": "Tylko w piątek"
+      },
+      {
+        "id": "d",
+        "text": "Tylko rano"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Indywidualnie означає окремо для кожного.",
+      "ru": "Indywidualnie означает отдельно для каждого."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R18",
+    "level": "B1",
+    "category": "reading",
+    "question": "Towar zostanie wysłany po zaksięgowaniu wpłaty. Co musi nastąpić najpierw?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zaksięgowanie płatności"
+      },
+      {
+        "id": "b",
+        "text": "Odbiór paczki"
+      },
+      {
+        "id": "c",
+        "text": "Zwrot towaru"
+      },
+      {
+        "id": "d",
+        "text": "Zamknięcie sklepu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Zaksięgowanie означає облік надходження коштів.",
+      "ru": "Zaksięgowanie означает учёт поступивших средств."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R19",
+    "level": "B1",
+    "category": "reading",
+    "question": "Zajęcia odwołano z przyczyn niezależnych od organizatora. Co wiadomo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zajęcia się nie odbędą"
+      },
+      {
+        "id": "b",
+        "text": "Organizator zmienił nazwisko"
+      },
+      {
+        "id": "c",
+        "text": "Zajęcia już się odbyły"
+      },
+      {
+        "id": "d",
+        "text": "Uczestnicy zdali egzamin"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Odwołano означає скасовано.",
+      "ru": "Odwołano означает отменено."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R20",
+    "level": "B1",
+    "category": "reading",
+    "question": "Do ceny należy doliczyć koszt dostawy. Czy podana cena obejmuje dostawę?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nie"
+      },
+      {
+        "id": "b",
+        "text": "Tak"
+      },
+      {
+        "id": "c",
+        "text": "Zawsze w połowie"
+      },
+      {
+        "id": "d",
+        "text": "Tylko w weekend"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Doliczyć означає додати до суми.",
+      "ru": "Doliczyć означает прибавить к сумме."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R21",
+    "level": "B1",
+    "category": "reading",
+    "question": "W przypadku utraty karty należy niezwłocznie powiadomić bank. Kiedy zgłosić problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Natychmiast"
+      },
+      {
+        "id": "b",
+        "text": "Za miesiąc"
+      },
+      {
+        "id": "c",
+        "text": "Po znalezieniu karty"
+      },
+      {
+        "id": "d",
+        "text": "Po roku"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Niezwłocznie означає невідкладно.",
+      "ru": "Niezwłocznie означает незамедлительно."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R22",
+    "level": "B1",
+    "category": "reading",
+    "question": "Spotkanie przełożono z wtorku na czwartek. Kiedy się odbędzie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "W czwartek"
+      },
+      {
+        "id": "b",
+        "text": "We wtorek"
+      },
+      {
+        "id": "c",
+        "text": "W środę"
+      },
+      {
+        "id": "d",
+        "text": "W sobotę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Новий термін четвер.",
+      "ru": "Новый срок четверг."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R23",
+    "level": "B1",
+    "category": "reading",
+    "question": "Zniżka przysługuje wyłącznie studentom. Kto może z niej skorzystać?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Studenci"
+      },
+      {
+        "id": "b",
+        "text": "Wszyscy klienci"
+      },
+      {
+        "id": "c",
+        "text": "Tylko pracownicy"
+      },
+      {
+        "id": "d",
+        "text": "Wszyscy emeryci"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wyłącznie означає виключно.",
+      "ru": "Wyłącznie означает исключительно."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R24",
+    "level": "B1",
+    "category": "reading",
+    "question": "Kandydaci bez doświadczenia również mogą aplikować. Czy doświadczenie jest konieczne?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nie"
+      },
+      {
+        "id": "b",
+        "text": "Tak"
+      },
+      {
+        "id": "c",
+        "text": "Tylko przez rok"
+      },
+      {
+        "id": "d",
+        "text": "Tylko w weekend"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Również включає кандидатів без досвіду.",
+      "ru": "Również включает кандидатов без опыта."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R25",
+    "level": "B1",
+    "category": "reading",
+    "question": "Naprawa potrwa dłużej ze względu na brak części. Dlaczego trzeba czekać?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Brakuje części"
+      },
+      {
+        "id": "b",
+        "text": "Serwis jest zamknięty na zawsze"
+      },
+      {
+        "id": "c",
+        "text": "Klient nie zapłacił"
+      },
+      {
+        "id": "d",
+        "text": "Urządzenie jest nowe"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Ze względu na вводить причину.",
+      "ru": "Ze względu na вводит причину."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R26",
+    "level": "B1",
+    "category": "reading",
+    "question": "Uczestnicy proszeni są o przybycie kwadrans wcześniej. Ile wcześniej?",
+    "options": [
+      {
+        "id": "a",
+        "text": "15 minut"
+      },
+      {
+        "id": "b",
+        "text": "5 minut"
+      },
+      {
+        "id": "c",
+        "text": "30 minut"
+      },
+      {
+        "id": "d",
+        "text": "60 minut"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Kwadrans становить 15 хвилин.",
+      "ru": "Kwadrans составляет 15 минут."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R27",
+    "level": "B1",
+    "category": "reading",
+    "question": "Umowa obowiązuje do czasu jej wypowiedzenia. Kiedy może przestać obowiązywać?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Po skutecznym wypowiedzeniu"
+      },
+      {
+        "id": "b",
+        "text": "Po każdym weekendzie"
+      },
+      {
+        "id": "c",
+        "text": "Po pierwszej płatności"
+      },
+      {
+        "id": "d",
+        "text": "Po zmianie pogody"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wypowiedzenie означає припинення договору через відповідну процедуру.",
+      "ru": "Wypowiedzenie означает прекращение договора через соответствующую процедуру."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R28",
+    "level": "B1",
+    "category": "reading",
+    "question": "Ze względu na bezpieczeństwo wejście jest możliwe tylko z opiekunem. Co jest wymagane?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obecność opiekuna"
+      },
+      {
+        "id": "b",
+        "text": "Zakup telefonu"
+      },
+      {
+        "id": "c",
+        "text": "Posiadanie samochodu"
+      },
+      {
+        "id": "d",
+        "text": "Zmiana ubrania"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Tylko z означає лише разом із.",
+      "ru": "Tylko z означает только вместе с."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R29",
+    "level": "B1",
+    "category": "reading",
+    "question": "Przesyłkę można odebrać osobiście lub zamówić dostawę. Jakie są możliwości?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Odbiór albo dostawa"
+      },
+      {
+        "id": "b",
+        "text": "Wyłącznie odbiór"
+      },
+      {
+        "id": "c",
+        "text": "Wyłącznie dostawa"
+      },
+      {
+        "id": "d",
+        "text": "Tylko zwrot"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Lub виражає альтернативу.",
+      "ru": "Lub выражает альтернативу."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R30",
+    "level": "B1",
+    "category": "reading",
+    "question": "Sklep wymienia wadliwe produkty na nowe. Jakich produktów dotyczy informacja?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Produktów z wadami"
+      },
+      {
+        "id": "b",
+        "text": "Wszystkich używanych"
+      },
+      {
+        "id": "c",
+        "text": "Wszystkich tanich"
+      },
+      {
+        "id": "d",
+        "text": "Wyłącznie drogich"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wadliwy означає дефектний.",
+      "ru": "Wadliwy означает дефектный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R31",
+    "level": "B1",
+    "category": "reading",
+    "question": "Anna zrezygnowała z samochodu na rzecz roweru. Czym teraz zamierza jeździć?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rowerem"
+      },
+      {
+        "id": "b",
+        "text": "Samochodem"
+      },
+      {
+        "id": "c",
+        "text": "Taksówką"
+      },
+      {
+        "id": "d",
+        "text": "Pociągiem"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Na rzecz означає на користь іншого варіанта.",
+      "ru": "Na rzecz означает в пользу другого варианта."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R32",
+    "level": "B1",
+    "category": "reading",
+    "question": "Przedłużenie abonamentu wymaga zgody klienta. Co jest konieczne?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zgoda klienta"
+      },
+      {
+        "id": "b",
+        "text": "Zmiana operatora"
+      },
+      {
+        "id": "c",
+        "text": "Zakup routera"
+      },
+      {
+        "id": "d",
+        "text": "Nowy adres"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wymaga означає потребує.",
+      "ru": "Wymaga означает требует."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R33",
+    "level": "B1",
+    "category": "reading",
+    "question": "Wstęp jest bezpłatny, jednak obowiązuje rezerwacja. Czy trzeba rezerwować?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tak"
+      },
+      {
+        "id": "b",
+        "text": "Nie"
+      },
+      {
+        "id": "c",
+        "text": "Tylko po wydarzeniu"
+      },
+      {
+        "id": "d",
+        "text": "Tylko w nocy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Jednak вводить додаткове обмеження.",
+      "ru": "Jednak вводит дополнительное ограничение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R34",
+    "level": "B1",
+    "category": "reading",
+    "question": "Pracownicy otrzymają premię, jeśli osiągną ustalony cel. Od czego zależy premia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Od osiągnięcia celu"
+      },
+      {
+        "id": "b",
+        "text": "Od pogody"
+      },
+      {
+        "id": "c",
+        "text": "Od wieku"
+      },
+      {
+        "id": "d",
+        "text": "Od adresu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Jeśli вводить умову.",
+      "ru": "Jeśli вводит условие."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R35",
+    "level": "B1",
+    "category": "reading",
+    "question": "Wniosek należy uzupełnić o brakujące załączniki. Co trzeba zrobić?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dodać brakujące dokumenty"
+      },
+      {
+        "id": "b",
+        "text": "Usunąć wszystkie dokumenty"
+      },
+      {
+        "id": "c",
+        "text": "Zmienić urząd"
+      },
+      {
+        "id": "d",
+        "text": "Anulować wniosek"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Uzupełnić означає доповнити.",
+      "ru": "Uzupełnić означает дополнить."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-R36",
+    "level": "B1",
+    "category": "reading",
+    "question": "Choć mieszkanie było tanie, Kasia nie zdecydowała się na wynajem ze względu na hałas. Dlaczego zrezygnowała?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Z powodu hałasu"
+      },
+      {
+        "id": "b",
+        "text": "Z powodu wysokiej ceny"
+      },
+      {
+        "id": "c",
+        "text": "Z powodu braku mebli"
+      },
+      {
+        "id": "d",
+        "text": "Z powodu remontu łazienki"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Причиною відмови був шум.",
+      "ru": "Причиной отказа был шум."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G01",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Gdybym miał czas, częściej ... książki.",
+    "options": [
+      {
+        "id": "a",
+        "text": "czytałbym"
+      },
+      {
+        "id": "b",
+        "text": "czytam"
+      },
+      {
+        "id": "c",
+        "text": "przeczytałem"
+      },
+      {
+        "id": "d",
+        "text": "będę czytał"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Умовний спосіб після gdybym.",
+      "ru": "Условное наклонение после gdybym."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G02",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Interesuję się ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "fotografią"
+      },
+      {
+        "id": "b",
+        "text": "fotografię"
+      },
+      {
+        "id": "c",
+        "text": "fotografia"
+      },
+      {
+        "id": "d",
+        "text": "fotografii"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Interesować się вимагає орудного відмінка.",
+      "ru": "Interesować się требует творительного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G03",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Nie wiedziałem, że wczoraj ... do Warszawy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "pojechałeś"
+      },
+      {
+        "id": "b",
+        "text": "pojedziesz"
+      },
+      {
+        "id": "c",
+        "text": "jedziesz jutro"
+      },
+      {
+        "id": "d",
+        "text": "jechałbyś jutro"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wczoraj вказує на минуле.",
+      "ru": "Wczoraj указывает на прошлое."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G04",
+    "level": "B1",
+    "category": "grammar",
+    "question": "To człowiek, ... mi pomógł.",
+    "options": [
+      {
+        "id": "a",
+        "text": "który"
+      },
+      {
+        "id": "b",
+        "text": "którego"
+      },
+      {
+        "id": "c",
+        "text": "któremu"
+      },
+      {
+        "id": "d",
+        "text": "którym"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Займенник є підметом.",
+      "ru": "Местоимение является подлежащим."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G05",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Zanim wyjdziesz, ... okno.",
+    "options": [
+      {
+        "id": "a",
+        "text": "zamknij"
+      },
+      {
+        "id": "b",
+        "text": "zamknąłeś"
+      },
+      {
+        "id": "c",
+        "text": "zamknięty"
+      },
+      {
+        "id": "d",
+        "text": "zamykałeś"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Наказовий спосіб.",
+      "ru": "Повелительное наклонение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G06",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Dzięki ... rozwiązaliśmy problem.",
+    "options": [
+      {
+        "id": "a",
+        "text": "twojej pomocy"
+      },
+      {
+        "id": "b",
+        "text": "twoją pomoc"
+      },
+      {
+        "id": "c",
+        "text": "twoja pomoc"
+      },
+      {
+        "id": "d",
+        "text": "twoją pomocą"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Dzięki вимагає давального відмінка.",
+      "ru": "Dzięki требует дательного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G07",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Przyzwyczajam się ... nowej pracy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "do"
+      },
+      {
+        "id": "b",
+        "text": "na"
+      },
+      {
+        "id": "c",
+        "text": "przez"
+      },
+      {
+        "id": "d",
+        "text": "z"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Przyzwyczajać się do.",
+      "ru": "Przyzwyczajać się do."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G08",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Dokumenty zostały ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "podpisane"
+      },
+      {
+        "id": "b",
+        "text": "podpisali"
+      },
+      {
+        "id": "c",
+        "text": "podpisując"
+      },
+      {
+        "id": "d",
+        "text": "podpisać"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Пасивна конструкція.",
+      "ru": "Пассивная конструкция."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G09",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Im więcej ćwiczysz, ... lepiej mówisz.",
+    "options": [
+      {
+        "id": "a",
+        "text": "tym"
+      },
+      {
+        "id": "b",
+        "text": "niż"
+      },
+      {
+        "id": "c",
+        "text": "albo"
+      },
+      {
+        "id": "d",
+        "text": "żeby"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Парна конструкція im... tym.",
+      "ru": "Парная конструкция im... tym."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G10",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Chciałabym, żebyś mi ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "pomógł"
+      },
+      {
+        "id": "b",
+        "text": "pomożesz"
+      },
+      {
+        "id": "c",
+        "text": "pomagasz"
+      },
+      {
+        "id": "d",
+        "text": "pomagać"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після żebyś потрібна відповідна форма минулого часу.",
+      "ru": "После żebyś нужна соответствующая форма прошедшего времени."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G11",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Zależy mi ... dobrych wynikach.",
+    "options": [
+      {
+        "id": "a",
+        "text": "na"
+      },
+      {
+        "id": "b",
+        "text": "do"
+      },
+      {
+        "id": "c",
+        "text": "od"
+      },
+      {
+        "id": "d",
+        "text": "przez"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Zależeć komuś na czymś.",
+      "ru": "Zależeć komuś na czymś."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G12",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Wczoraj ... zdać egzamin za pierwszym razem.",
+    "options": [
+      {
+        "id": "a",
+        "text": "udało mi się"
+      },
+      {
+        "id": "b",
+        "text": "uda mi się"
+      },
+      {
+        "id": "c",
+        "text": "udaje mi się jutro"
+      },
+      {
+        "id": "d",
+        "text": "udawałbym jutro"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Завершений успішний результат у минулому.",
+      "ru": "Завершённый успешный результат в прошлом."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G13",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Pomimo ... wyszliśmy na spacer.",
+    "options": [
+      {
+        "id": "a",
+        "text": "deszczu"
+      },
+      {
+        "id": "b",
+        "text": "deszcz"
+      },
+      {
+        "id": "c",
+        "text": "deszczem"
+      },
+      {
+        "id": "d",
+        "text": "deszczowi"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Pomimo вимагає родового відмінка.",
+      "ru": "Pomimo требует родительного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G14",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Nie pamiętam, ... zostawiłem klucze.",
+    "options": [
+      {
+        "id": "a",
+        "text": "gdzie"
+      },
+      {
+        "id": "b",
+        "text": "żeby"
+      },
+      {
+        "id": "c",
+        "text": "ponieważ"
+      },
+      {
+        "id": "d",
+        "text": "mimo"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Gdzie вводить непряме запитання про місце.",
+      "ru": "Gdzie вводит косвенный вопрос о месте."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G15",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Muszę skończyć pracę przed ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "wyjazdem"
+      },
+      {
+        "id": "b",
+        "text": "wyjazdu"
+      },
+      {
+        "id": "c",
+        "text": "wyjazd"
+      },
+      {
+        "id": "d",
+        "text": "wyjazdowi"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Przed у цьому значенні вимагає орудного відмінка.",
+      "ru": "Przed в этом значении требует творительного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G16",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Rozmawialiśmy o ... projekcie.",
+    "options": [
+      {
+        "id": "a",
+        "text": "nowym"
+      },
+      {
+        "id": "b",
+        "text": "nowego"
+      },
+      {
+        "id": "c",
+        "text": "nowy"
+      },
+      {
+        "id": "d",
+        "text": "nowemu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після o потрібен місцевий відмінок.",
+      "ru": "После o нужен предложный падеж."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G17",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Gdyby nie korki, ... na czas.",
+    "options": [
+      {
+        "id": "a",
+        "text": "zdążylibyśmy"
+      },
+      {
+        "id": "b",
+        "text": "zdążymy"
+      },
+      {
+        "id": "c",
+        "text": "zdążamy"
+      },
+      {
+        "id": "d",
+        "text": "zdążcie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Умовна нереалізована можливість.",
+      "ru": "Условная нереализованная возможность."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G18",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Proszę, aby wszyscy ... punktualnie.",
+    "options": [
+      {
+        "id": "a",
+        "text": "przyszli"
+      },
+      {
+        "id": "b",
+        "text": "przyjdą"
+      },
+      {
+        "id": "c",
+        "text": "przychodzą"
+      },
+      {
+        "id": "d",
+        "text": "przyjść"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Aby вводить бажану дію.",
+      "ru": "Aby вводит желаемое действие."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G19",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Nie zgadzam się ... twoją opinią.",
+    "options": [
+      {
+        "id": "a",
+        "text": "z"
+      },
+      {
+        "id": "b",
+        "text": "do"
+      },
+      {
+        "id": "c",
+        "text": "na"
+      },
+      {
+        "id": "d",
+        "text": "od"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Zgadzać się z czymś.",
+      "ru": "Zgadzać się z czymś."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G20",
+    "level": "B1",
+    "category": "grammar",
+    "question": "To najlepszy film, jaki kiedykolwiek ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "widziałem"
+      },
+      {
+        "id": "b",
+        "text": "zobaczę jutro"
+      },
+      {
+        "id": "c",
+        "text": "widzieć"
+      },
+      {
+        "id": "d",
+        "text": "widziany"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Йдеться про попередній життєвий досвід.",
+      "ru": "Речь о предыдущем жизненном опыте."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G21",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Zamiast ... telewizję, poszedłem pobiegać.",
+    "options": [
+      {
+        "id": "a",
+        "text": "oglądać"
+      },
+      {
+        "id": "b",
+        "text": "oglądałem"
+      },
+      {
+        "id": "c",
+        "text": "obejrzany"
+      },
+      {
+        "id": "d",
+        "text": "oglądam"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після zamiast можливий інфінітив.",
+      "ru": "После zamiast возможен инфинитив."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G22",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Obawiam się ... egzaminu.",
+    "options": [
+      {
+        "id": "a",
+        "text": "trudnego"
+      },
+      {
+        "id": "b",
+        "text": "trudnym"
+      },
+      {
+        "id": "c",
+        "text": "trudny"
+      },
+      {
+        "id": "d",
+        "text": "trudnemu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Obawiać się вимагає родового відмінка.",
+      "ru": "Obawiać się требует родительного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G23",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Czy wiesz, ... kosztuje ten kurs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ile"
+      },
+      {
+        "id": "b",
+        "text": "jaki"
+      },
+      {
+        "id": "c",
+        "text": "który"
+      },
+      {
+        "id": "d",
+        "text": "czyj"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Ile використовується для кількості та ціни.",
+      "ru": "Ile используется для количества и цены."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G24",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Nie wyszedłem, ... padało.",
+    "options": [
+      {
+        "id": "a",
+        "text": "ponieważ"
+      },
+      {
+        "id": "b",
+        "text": "żeby"
+      },
+      {
+        "id": "c",
+        "text": "albo"
+      },
+      {
+        "id": "d",
+        "text": "zatem"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Причиновий сполучник.",
+      "ru": "Причинный союз."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G25",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Mieszkanie, ... szukam, powinno mieć balkon.",
+    "options": [
+      {
+        "id": "a",
+        "text": "którego"
+      },
+      {
+        "id": "b",
+        "text": "który"
+      },
+      {
+        "id": "c",
+        "text": "któremu"
+      },
+      {
+        "id": "d",
+        "text": "którym"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Szukać вимагає родового відмінка.",
+      "ru": "Szukać требует родительного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G26",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Po ... pracy wróciłem do domu.",
+    "options": [
+      {
+        "id": "a",
+        "text": "zakończeniu"
+      },
+      {
+        "id": "b",
+        "text": "zakończenia"
+      },
+      {
+        "id": "c",
+        "text": "zakończeniem"
+      },
+      {
+        "id": "d",
+        "text": "zakończenie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Po вимагає тут місцевого відмінка.",
+      "ru": "Po требует здесь предложного падежа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G27",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Jestem odpowiedzialny ... organizację spotkania.",
+    "options": [
+      {
+        "id": "a",
+        "text": "za"
+      },
+      {
+        "id": "b",
+        "text": "od"
+      },
+      {
+        "id": "c",
+        "text": "do"
+      },
+      {
+        "id": "d",
+        "text": "przy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Odpowiedzialny za.",
+      "ru": "Odpowiedzialny za."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G28",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Warto ... regularnie.",
+    "options": [
+      {
+        "id": "a",
+        "text": "ćwiczyć"
+      },
+      {
+        "id": "b",
+        "text": "ćwiczę"
+      },
+      {
+        "id": "c",
+        "text": "ćwiczysz"
+      },
+      {
+        "id": "d",
+        "text": "ćwiczył"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після warto використовується інфінітив.",
+      "ru": "После warto используется инфинитив."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G29",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Pracuję tutaj ... trzech lat.",
+    "options": [
+      {
+        "id": "a",
+        "text": "od"
+      },
+      {
+        "id": "b",
+        "text": "za"
+      },
+      {
+        "id": "c",
+        "text": "przez jutro"
+      },
+      {
+        "id": "d",
+        "text": "podczas"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Od вказує на початок тривалого стану.",
+      "ru": "Od указывает на начало длительного состояния."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G30",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Chociaż był zmęczony, ... pracę.",
+    "options": [
+      {
+        "id": "a",
+        "text": "skończył"
+      },
+      {
+        "id": "b",
+        "text": "skończyć"
+      },
+      {
+        "id": "c",
+        "text": "skończony"
+      },
+      {
+        "id": "d",
+        "text": "skończywszy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Потрібна особова форма дієслова.",
+      "ru": "Нужна личная форма глагола."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G31",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Nie mam nic ... dodania.",
+    "options": [
+      {
+        "id": "a",
+        "text": "do"
+      },
+      {
+        "id": "b",
+        "text": "na"
+      },
+      {
+        "id": "c",
+        "text": "od"
+      },
+      {
+        "id": "d",
+        "text": "przez"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Nic do dodania означає нічого додати.",
+      "ru": "Nic do dodania означает нечего добавить."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G32",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Gdy wrócisz, ... do mnie.",
+    "options": [
+      {
+        "id": "a",
+        "text": "zadzwoń"
+      },
+      {
+        "id": "b",
+        "text": "dzwoniłeś"
+      },
+      {
+        "id": "c",
+        "text": "zadzwoniłeś"
+      },
+      {
+        "id": "d",
+        "text": "dzwoniony"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Наказова форма для майбутньої дії.",
+      "ru": "Повелительная форма для будущего действия."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G33",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Czy mogłaby Pani ... dokument?",
+    "options": [
+      {
+        "id": "a",
+        "text": "podpisać"
+      },
+      {
+        "id": "b",
+        "text": "podpisuje"
+      },
+      {
+        "id": "c",
+        "text": "podpisała"
+      },
+      {
+        "id": "d",
+        "text": "podpisany"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Після mogłaby потрібен інфінітив.",
+      "ru": "После mogłaby нужен инфинитив."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G34",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Jestem zadowolony ... wyniku.",
+    "options": [
+      {
+        "id": "a",
+        "text": "z"
+      },
+      {
+        "id": "b",
+        "text": "na"
+      },
+      {
+        "id": "c",
+        "text": "do"
+      },
+      {
+        "id": "d",
+        "text": "przez"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Zadowolony z чогось.",
+      "ru": "Zadowolony z чего-либо."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G35",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Musimy poczekać, aż pociąg ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "przyjedzie"
+      },
+      {
+        "id": "b",
+        "text": "przyjechał wczoraj"
+      },
+      {
+        "id": "c",
+        "text": "przyjechać"
+      },
+      {
+        "id": "d",
+        "text": "przyjechany"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Майбутня дія після аж.",
+      "ru": "Будущее действие после aż."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-G36",
+    "level": "B1",
+    "category": "grammar",
+    "question": "Wysłałem wiadomość, ... potwierdzić rezerwację.",
+    "options": [
+      {
+        "id": "a",
+        "text": "żeby"
+      },
+      {
+        "id": "b",
+        "text": "ponieważ"
+      },
+      {
+        "id": "c",
+        "text": "chociaż"
+      },
+      {
+        "id": "d",
+        "text": "mimo"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Żeby виражає мету.",
+      "ru": "Żeby выражает цель."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V01",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Złożyć wniosek oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "oficjalnie przedstawić prośbę"
+      },
+      {
+        "id": "b",
+        "text": "zgubić dokument"
+      },
+      {
+        "id": "c",
+        "text": "kupić formularz"
+      },
+      {
+        "id": "d",
+        "text": "odrzucić prośbę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Подати заяву.",
+      "ru": "Подать заявление."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V02",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Przedłużyć umowę oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "wydłużyć okres jej obowiązywania"
+      },
+      {
+        "id": "b",
+        "text": "zniszczyć umowę"
+      },
+      {
+        "id": "c",
+        "text": "skrócić umowę"
+      },
+      {
+        "id": "d",
+        "text": "zgubić umowę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Продовжити термін договору.",
+      "ru": "Продлить срок договора."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V03",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Synonim słowa niezbędny to ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "konieczny"
+      },
+      {
+        "id": "b",
+        "text": "zbędny"
+      },
+      {
+        "id": "c",
+        "text": "przypadkowy"
+      },
+      {
+        "id": "d",
+        "text": "rzadki"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Необхідний.",
+      "ru": "Необходимый."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V04",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Uregulować należność oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "zapłacić"
+      },
+      {
+        "id": "b",
+        "text": "przeprowadzić się"
+      },
+      {
+        "id": "c",
+        "text": "zrezygnować"
+      },
+      {
+        "id": "d",
+        "text": "zapomnieć"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Сплатити належну суму.",
+      "ru": "Оплатить причитающуюся сумму."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V05",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Przesunąć termin oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "zmienić ustaloną datę lub godzinę"
+      },
+      {
+        "id": "b",
+        "text": "zmienić uczestnika"
+      },
+      {
+        "id": "c",
+        "text": "usunąć dokument"
+      },
+      {
+        "id": "d",
+        "text": "zwiększyć cenę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Перенести термін.",
+      "ru": "Перенести срок."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V06",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Ponosić odpowiedzialność oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "odpowiadać za działania"
+      },
+      {
+        "id": "b",
+        "text": "unikać obowiązków"
+      },
+      {
+        "id": "c",
+        "text": "otrzymywać premię"
+      },
+      {
+        "id": "d",
+        "text": "zmieniać zdanie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Нести відповідальність.",
+      "ru": "Нести ответственность."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V07",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Towar niedostępny to towar ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "którego obecnie nie można kupić"
+      },
+      {
+        "id": "b",
+        "text": "zawsze bezpłatny"
+      },
+      {
+        "id": "c",
+        "text": "zawsze uszkodzony"
+      },
+      {
+        "id": "d",
+        "text": "zawsze przeceniony"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Недоступний товар.",
+      "ru": "Недоступный товар."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V08",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Dodatkowa nagroda finansowa w pracy to ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "premia"
+      },
+      {
+        "id": "b",
+        "text": "mandat"
+      },
+      {
+        "id": "c",
+        "text": "podatek"
+      },
+      {
+        "id": "d",
+        "text": "kaucja"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Premia означає премія.",
+      "ru": "Premia означает премия."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V09",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Nie stać mnie na samochód oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "nie mam wystarczających pieniędzy"
+      },
+      {
+        "id": "b",
+        "text": "nie umiem prowadzić"
+      },
+      {
+        "id": "c",
+        "text": "nie lubię samochodów"
+      },
+      {
+        "id": "d",
+        "text": "nie mam parkingu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Йдеться про фінансову можливість.",
+      "ru": "Речь о финансовой возможности."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V10",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Dotrzymać terminu oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "wykonać zadanie na czas"
+      },
+      {
+        "id": "b",
+        "text": "przełożyć zadanie"
+      },
+      {
+        "id": "c",
+        "text": "odwołać spotkanie"
+      },
+      {
+        "id": "d",
+        "text": "zapomnieć o dacie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Дотриматися строку.",
+      "ru": "Соблюсти срок."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V11",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Kaucja przy wynajmie to ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "zabezpieczenie finansowe"
+      },
+      {
+        "id": "b",
+        "text": "miesięczna pensja"
+      },
+      {
+        "id": "c",
+        "text": "opłata za egzamin"
+      },
+      {
+        "id": "d",
+        "text": "koszt biletu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Грошова застава.",
+      "ru": "Денежный залог."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V12",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Usterka oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "nieprawidłowość w działaniu"
+      },
+      {
+        "id": "b",
+        "text": "nagrodę"
+      },
+      {
+        "id": "c",
+        "text": "promocję"
+      },
+      {
+        "id": "d",
+        "text": "instrukcję"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Несправність.",
+      "ru": "Неисправность."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V13",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Odbiorca przesyłki to osoba ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "do której przesyłka jest adresowana"
+      },
+      {
+        "id": "b",
+        "text": "która ją wysyła"
+      },
+      {
+        "id": "c",
+        "text": "która produkuje karton"
+      },
+      {
+        "id": "d",
+        "text": "która sprzedaje znaczki"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Отримувач відправлення.",
+      "ru": "Получатель отправления."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V14",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Nadawca listu to osoba ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "wysyłająca list"
+      },
+      {
+        "id": "b",
+        "text": "odbierająca list"
+      },
+      {
+        "id": "c",
+        "text": "czytająca cudzy list"
+      },
+      {
+        "id": "d",
+        "text": "sprzedająca papier"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Відправник.",
+      "ru": "Отправитель."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V15",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Zaległość w płatnościach oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "nieopłaconą w terminie należność"
+      },
+      {
+        "id": "b",
+        "text": "nadpłatę"
+      },
+      {
+        "id": "c",
+        "text": "rabat"
+      },
+      {
+        "id": "d",
+        "text": "premię"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Прострочена заборгованість.",
+      "ru": "Просроченная задолженность."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V16",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Zaświadczenie to dokument ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "potwierdzający określony fakt"
+      },
+      {
+        "id": "b",
+        "text": "reklamujący produkt"
+      },
+      {
+        "id": "c",
+        "text": "zawierający menu"
+      },
+      {
+        "id": "d",
+        "text": "zastępujący każdy bilet"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Довідка підтверджує певний факт.",
+      "ru": "Справка подтверждает определённый факт."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V17",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Złożyć reklamację oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "zgłosić zastrzeżenia do produktu lub usługi"
+      },
+      {
+        "id": "b",
+        "text": "przygotować reklamę"
+      },
+      {
+        "id": "c",
+        "text": "kupić drugi produkt"
+      },
+      {
+        "id": "d",
+        "text": "polecić sklep"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Подати претензію щодо товару або послуги.",
+      "ru": "Подать претензию относительно товара или услуги."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V18",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Wstęp wzbroniony oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "zakaz wejścia"
+      },
+      {
+        "id": "b",
+        "text": "darmowe wejście"
+      },
+      {
+        "id": "c",
+        "text": "obowiązkowe wejście"
+      },
+      {
+        "id": "d",
+        "text": "wejście od tyłu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Вхід заборонено.",
+      "ru": "Вход запрещён."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V19",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Pracownik tymczasowy jest zatrudniony ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "na określony czas"
+      },
+      {
+        "id": "b",
+        "text": "zawsze na całe życie"
+      },
+      {
+        "id": "c",
+        "text": "bez żadnych obowiązków"
+      },
+      {
+        "id": "d",
+        "text": "wyłącznie w domu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Тимчасовий працівник.",
+      "ru": "Временный работник."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V20",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Zrezygnować z czegoś oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "odstąpić od czegoś"
+      },
+      {
+        "id": "b",
+        "text": "rozpocząć coś"
+      },
+      {
+        "id": "c",
+        "text": "przyspieszyć coś"
+      },
+      {
+        "id": "d",
+        "text": "podwoić coś"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Відмовитися від чогось.",
+      "ru": "Отказаться от чего-либо."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V21",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Dostępność produktu oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "możliwość jego nabycia"
+      },
+      {
+        "id": "b",
+        "text": "jego kolor"
+      },
+      {
+        "id": "c",
+        "text": "jego wagę"
+      },
+      {
+        "id": "d",
+        "text": "jego opakowanie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Доступність товару.",
+      "ru": "Доступность товара."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V22",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Udzielić informacji oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "przekazać informację"
+      },
+      {
+        "id": "b",
+        "text": "ukryć informację"
+      },
+      {
+        "id": "c",
+        "text": "zgubić informację"
+      },
+      {
+        "id": "d",
+        "text": "usunąć informację"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Надати інформацію.",
+      "ru": "Предоставить информацию."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V23",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Przeprowadzić się oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "zmienić miejsce zamieszkania"
+      },
+      {
+        "id": "b",
+        "text": "zmienić ubranie"
+      },
+      {
+        "id": "c",
+        "text": "zmienić hasło"
+      },
+      {
+        "id": "d",
+        "text": "zmienić numer buta"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Переїхати.",
+      "ru": "Переехать."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V24",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Korzystny oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "przynoszący korzyść"
+      },
+      {
+        "id": "b",
+        "text": "szkodliwy"
+      },
+      {
+        "id": "c",
+        "text": "przypadkowy"
+      },
+      {
+        "id": "d",
+        "text": "niepotrzebny"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Вигідний або сприятливий.",
+      "ru": "Выгодный или благоприятный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V25",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Wydatki to ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "pieniądze przeznaczone na zakupy i opłaty"
+      },
+      {
+        "id": "b",
+        "text": "wyłącznie zarobki"
+      },
+      {
+        "id": "c",
+        "text": "wyłącznie oszczędności"
+      },
+      {
+        "id": "d",
+        "text": "dokumenty osobiste"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Витрати.",
+      "ru": "Расходы."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V26",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Osiągnąć cel oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "uzyskać zamierzony rezultat"
+      },
+      {
+        "id": "b",
+        "text": "zapomnieć o planie"
+      },
+      {
+        "id": "c",
+        "text": "zrezygnować z zadania"
+      },
+      {
+        "id": "d",
+        "text": "zmienić nazwę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Досягти мети.",
+      "ru": "Достичь цели."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V27",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Obowiązkowy oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "wymagany"
+      },
+      {
+        "id": "b",
+        "text": "dobrowolny"
+      },
+      {
+        "id": "c",
+        "text": "zbędny"
+      },
+      {
+        "id": "d",
+        "text": "przypadkowy"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Обов'язковий.",
+      "ru": "Обязательный."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V28",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Odmówić oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "nie wyrazić zgody"
+      },
+      {
+        "id": "b",
+        "text": "potwierdzić zgodę"
+      },
+      {
+        "id": "c",
+        "text": "zaprosić"
+      },
+      {
+        "id": "d",
+        "text": "podziękować"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Відмовити.",
+      "ru": "Отказать."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V29",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Ułatwić zadanie oznacza ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "sprawić, że będzie łatwiejsze"
+      },
+      {
+        "id": "b",
+        "text": "utrudnić zadanie"
+      },
+      {
+        "id": "c",
+        "text": "odwołać zadanie"
+      },
+      {
+        "id": "d",
+        "text": "ukryć zadanie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Полегшити завдання.",
+      "ru": "Облегчить задачу."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-V30",
+    "level": "B1",
+    "category": "vocabulary",
+    "question": "Przewidywany termin to termin ...",
+    "options": [
+      {
+        "id": "a",
+        "text": "spodziewany"
+      },
+      {
+        "id": "b",
+        "text": "zawsze ostateczny"
+      },
+      {
+        "id": "c",
+        "text": "już miniony"
+      },
+      {
+        "id": "d",
+        "text": "nieistniejący"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Очікуваний термін.",
+      "ru": "Предполагаемый срок."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C01",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak uprzejmie przełożysz wizytę?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy moglibyśmy ustalić inny termin?"
+      },
+      {
+        "id": "b",
+        "text": "Nie przyjdę i koniec"
+      },
+      {
+        "id": "c",
+        "text": "Nie potrzebuję lekarza"
+      },
+      {
+        "id": "d",
+        "text": "Proszę mnie nie leczyć"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Ввічлива пропозиція змінити термін.",
+      "ru": "Вежливое предложение изменить срок."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C02",
+    "level": "B1",
+    "category": "communication",
+    "question": "Nie rozumiesz pytania podczas rozmowy kwalifikacyjnej.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy mógłby Pan powtórzyć pytanie?"
+      },
+      {
+        "id": "b",
+        "text": "Nie chcę odpowiadać"
+      },
+      {
+        "id": "c",
+        "text": "Proszę zakończyć rozmowę"
+      },
+      {
+        "id": "d",
+        "text": "To nie jest ważne"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Ввічливе прохання повторити.",
+      "ru": "Вежливая просьба повторить."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C03",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak zgłosisz awarię internetu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Od wczoraj nie działa moje połączenie internetowe"
+      },
+      {
+        "id": "b",
+        "text": "Chcę kupić telewizor"
+      },
+      {
+        "id": "c",
+        "text": "Proszę zamknąć konto bankowe"
+      },
+      {
+        "id": "d",
+        "text": "Nie potrzebuję telefonu"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Точний опис несправності.",
+      "ru": "Точное описание неисправности."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C04",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak uprzejmie wyrazisz odmienne zdanie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rozumiem twój punkt widzenia, ale mam inne zdanie"
+      },
+      {
+        "id": "b",
+        "text": "Nie masz pojęcia"
+      },
+      {
+        "id": "c",
+        "text": "Przestań mówić"
+      },
+      {
+        "id": "d",
+        "text": "Nie wolno ci tak myśleć"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Коректне висловлення незгоди.",
+      "ru": "Корректное выражение несогласия."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C05",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak zapytasz o raty?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy można rozłożyć płatność na raty?"
+      },
+      {
+        "id": "b",
+        "text": "Czy produkt jest nowy?"
+      },
+      {
+        "id": "c",
+        "text": "Czy sklep jest daleko?"
+      },
+      {
+        "id": "d",
+        "text": "Czy mogę otworzyć okno?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Raty означає платежі частинами.",
+      "ru": "Raty означает платежи частями."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C06",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak poinformujesz szefa o chorobie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Źle się czuję i nie będę mógł dziś przyjść do pracy"
+      },
+      {
+        "id": "b",
+        "text": "Nie lubię pracować"
+      },
+      {
+        "id": "c",
+        "text": "Proszę zmienić mi zawód"
+      },
+      {
+        "id": "d",
+        "text": "Nie chcę rozmawiać"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Повідомлення про причину відсутності.",
+      "ru": "Сообщение о причине отсутствия."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C07",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak poprosisz o potwierdzenie rezerwacji?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy mogę otrzymać potwierdzenie rezerwacji?"
+      },
+      {
+        "id": "b",
+        "text": "Czy mogę odwołać wszystkie spotkania?"
+      },
+      {
+        "id": "c",
+        "text": "Czy mogę zmienić nazwisko?"
+      },
+      {
+        "id": "d",
+        "text": "Czy mogę kupić bilet?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Potwierdzenie означає підтвердження.",
+      "ru": "Potwierdzenie означает подтверждение."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C08",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak zgłosisz wadę produktu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chciałbym złożyć reklamację z powodu usterki"
+      },
+      {
+        "id": "b",
+        "text": "Chciałbym zamówić obiad"
+      },
+      {
+        "id": "c",
+        "text": "Chciałbym zapisać się na kurs"
+      },
+      {
+        "id": "d",
+        "text": "Chciałbym kupić mieszkanie"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Коректне подання претензії.",
+      "ru": "Корректная подача претензии."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C09",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak zapytasz o warunki zatrudnienia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy mogę poznać szczegółowe warunki umowy?"
+      },
+      {
+        "id": "b",
+        "text": "Czy mogę poznać cenę obiadu?"
+      },
+      {
+        "id": "c",
+        "text": "Czy mogę dostać receptę?"
+      },
+      {
+        "id": "d",
+        "text": "Czy mogę zmienić peron?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Запитання про умови договору.",
+      "ru": "Вопрос об условиях договора."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C10",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak poprosisz o dodatkowy czas na zadanie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy byłaby możliwość przedłużenia terminu?"
+      },
+      {
+        "id": "b",
+        "text": "Czy mogę wyrzucić dokument?"
+      },
+      {
+        "id": "c",
+        "text": "Czy mogę odwołać urlop?"
+      },
+      {
+        "id": "d",
+        "text": "Czy mogę kupić telefon?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Przedłużenie terminu означає продовження строку.",
+      "ru": "Przedłużenie terminu означает продление срока."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C11",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak poprosisz urzędnika o wyjaśnienie procedury?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy może mi Pan wyjaśnić kolejne kroki?"
+      },
+      {
+        "id": "b",
+        "text": "Czy może Pan wyjść?"
+      },
+      {
+        "id": "c",
+        "text": "Czy może Pan kupić bilet?"
+      },
+      {
+        "id": "d",
+        "text": "Czy może Pan zamknąć sklep?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Kolejne kroki означає наступні кроки.",
+      "ru": "Kolejne kroki означает следующие шаги."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C12",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak zapytasz o koszty dodatkowe?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy oprócz podanej ceny są jeszcze inne opłaty?"
+      },
+      {
+        "id": "b",
+        "text": "Czy to jest mój adres?"
+      },
+      {
+        "id": "c",
+        "text": "Czy autobus już odjechał?"
+      },
+      {
+        "id": "d",
+        "text": "Czy mogę dostać wodę?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Запитання про додаткові платежі.",
+      "ru": "Вопрос о дополнительных платежах."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C13",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak uprzejmie odmówisz zaproszenia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dziękuję za zaproszenie, ale niestety nie będę mógł przyjść"
+      },
+      {
+        "id": "b",
+        "text": "Nie obchodzi mnie to"
+      },
+      {
+        "id": "c",
+        "text": "Nie zapraszaj mnie nigdy"
+      },
+      {
+        "id": "d",
+        "text": "To głupi pomysł"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Ввічлива відмова.",
+      "ru": "Вежливый отказ."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C14",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak poprosisz o zmianę zamówienia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy mogę jeszcze zmienić swoje zamówienie?"
+      },
+      {
+        "id": "b",
+        "text": "Czy mogę zmienić pracodawcę?"
+      },
+      {
+        "id": "c",
+        "text": "Czy mogę dostać paszport?"
+      },
+      {
+        "id": "d",
+        "text": "Czy mogę otworzyć konto?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Запитання стосується замовлення.",
+      "ru": "Вопрос касается заказа."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C15",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak zapytasz o dostępność terminu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy mają Państwo wolny termin w przyszłym tygodniu?"
+      },
+      {
+        "id": "b",
+        "text": "Czy mają Państwo wolne krzesło?"
+      },
+      {
+        "id": "c",
+        "text": "Czy mają Państwo tani samochód?"
+      },
+      {
+        "id": "d",
+        "text": "Czy mają Państwo gazetę?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Wolny termin означає доступний час запису.",
+      "ru": "Wolny termin означает свободное время записи."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C16",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak poinformujesz o pomyłce na fakturze?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zauważyłem błąd na fakturze. Czy można go poprawić?"
+      },
+      {
+        "id": "b",
+        "text": "Zauważyłem autobus"
+      },
+      {
+        "id": "c",
+        "text": "Zgubiłem klucze"
+      },
+      {
+        "id": "d",
+        "text": "Zamówiłem kawę"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Повідомлення про помилку в рахунку.",
+      "ru": "Сообщение об ошибке в счёте."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C17",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak poprosisz o poradę w aptece?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy może mi Pani doradzić, co zrobić z tymi objawami?"
+      },
+      {
+        "id": "b",
+        "text": "Czy może mi Pani sprzedać bilet?"
+      },
+      {
+        "id": "c",
+        "text": "Czy może mi Pani naprawić rower?"
+      },
+      {
+        "id": "d",
+        "text": "Czy może mi Pani wynająć mieszkanie?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Doradzić означає порадити.",
+      "ru": "Doradzić означает посоветовать."
+    },
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "B1-C18",
+    "level": "B1",
+    "category": "communication",
+    "question": "Jak zapytasz o postęp naprawy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Czy wiadomo już, kiedy naprawa zostanie zakończona?"
+      },
+      {
+        "id": "b",
+        "text": "Czy wiadomo, gdzie jest kino?"
+      },
+      {
+        "id": "c",
+        "text": "Czy wiadomo, kto kupił chleb?"
+      },
+      {
+        "id": "d",
+        "text": "Czy wiadomo, jaka będzie pogoda?"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": {
+      "uk": "Запитання про термін завершення ремонту.",
+      "ru": "Вопрос о сроке окончания ремонта."
+    },
+    "reviewStatus": "approved"
+  }
+]
