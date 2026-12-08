@@ -16,8 +16,8 @@ ARTICLE_LABELS = {
 }
 ARTICLE_FIELDS = ('author', 'editor', 'publisher', 'datePublished', 'dateModified')
 LEARNING_LABELS = {
-    'uk': {'educationalLevel': 'Рівень', 'articleSection': 'Категорія', 'interactiveQuiz': 'Інтерактивний тест'},
-    'ru': {'educationalLevel': 'Уровень', 'articleSection': 'Категория', 'interactiveQuiz': 'Интерактивный тест'},
+    'uk': {'educationalLevel': 'Рівень', 'articleSection': 'Категорія', 'interactiveQuiz': 'Інтерактивний тест', 'testingCenter': 'Центр тестування'},
+    'ru': {'educationalLevel': 'Уровень', 'articleSection': 'Категория', 'interactiveQuiz': 'Интерактивный тест', 'testingCenter': 'Центр тестирования'},
 }
 QUIZ_EXPORTS = {
     'geography': 'geography-data.js', 'false-friends': 'false-friends-data.js',
@@ -175,10 +175,12 @@ def markdown(p):
     return out
 
 def learning_metadata(p):
-    if any(n.attrs.get('data-quiz') == 'job-interview' for n in p['main'].all()):
+    if any(n.attrs.get('data-quiz') in ('job-interview', 'apartment-rental') for n in p['main'].all()):
         article = p['article']
         return {'educationalLevel': article['educationalLevel'], 'articleSection': article['articleSection'],
-                'interactiveQuiz': True}
+                'interactiveQuiz': True,
+                **({'testingCenter': BASE + ('/testuvannia/' if p['lang'] == 'uk' else '/ru/testirovanie/')}
+                   if any(n.attrs.get('data-quiz') == 'apartment-rental' for n in p['main'].all()) else {})}
     return {}
 
 

@@ -348,6 +348,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/" />
   </url>
   <url>
+    <loc>https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/" />
+  </url>
+  <url>
     <loc>https://expres-polish.pl/blog/onlain-testy-polskoi-movy/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/onlain-testy-polskoi-movy/" />

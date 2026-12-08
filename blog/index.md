@@ -24,6 +24,12 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## [Як орендувати квартиру в Польщі](https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/)
+
+Навчіться читати оголошення, спілкуватися з власником квартири, домовлятися про перегляд житла та розуміти основні умови оренди польською мовою.
+
+[Читати статтю](https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/)
+
 ## [Expres Polish запускає центр онлайн-тестування польської мови](https://expres-polish.pl/blog/onlain-testy-polskoi-movy/)
 
 Перевіряйте свої знання польської мови безкоштовно. Expres Polish представляє центр онлайн-тестування з 320 завданнями, пробними тестами B1 і B2 та визначенням рівня A1–B2.

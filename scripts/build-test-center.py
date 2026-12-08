@@ -151,20 +151,24 @@ def themed_cards(lang, blog_articles):
         else:
             count_label, minutes, error = 'вопросов', 'мин', 'Тест не загрузился. Откройте статью или попробуйте ещё раз.'
         count = len(quiz['questions'])
-        estimate = max(1, round(count / 2))
+        estimate = quiz.get('estimatedMinutes', max(1, round(count / 2)))
+        duration = quiz.get('durationLabel', {}).get(lang, f'≈ {estimate} {minutes}')
+        kind = 'Тематичний тест' if lang == 'uk' else 'Тематический тест'
         level = ' · ' + escape(quiz['level']) if quiz.get('level') else ''
         url = '/' + data['path']
-        name = data.get('card_title', data['title'])
+        name = quiz['title'][lang] if quiz.get('cardDescription') else data.get('card_title', data['title'])
+        description = quiz.get('cardDescription', {}).get(lang, data['card'])
         anchor = 'topic-' + quiz['id']
         tests.append({
-            'title': name, 'url': BASE + route(lang) + '#' + anchor, 'article': BASE + url,
+            'id': quiz['id'], 'status': 'available', 'category': quiz.get('category', data['category']),
+            'questionSource': BASE + module, 'title': name, 'description': description, 'url': BASE + route(lang) + '#' + anchor, 'article': BASE + url,
             'questionLanguage': lang, 'type': 'topic', 'questionCount': count, 'estimatedMinutes': estimate,
             'modes': ['learn'], 'isAccessibleForFree': True, 'registrationRequired': False,
             'methodology': l['topicMethod'], 'limitations': l['disclaimer'],
             **({'level': quiz['level']} if quiz.get('level') else {}),
         })
         cards.append(f'<article class="card testing-card" id="{anchor}"><div class="testing-card-icon">{ICON}</div><h3>{escape(name)}</h3>'
-                     f'<p>{escape(data["card"])}</p><p class="testing-card-meta">{icon("clock")}{count} {count_label} · ≈ {estimate} {minutes}{level}</p>'
+                     f'<p>{escape(description)}</p><p class="testing-card-meta">{icon("clock")}{count} {count_label} · {duration}{level} · {kind}</p>'
                      f'<div class="testing-card-actions"><details data-topic-module="{module}" data-error="{escape(error)}">'
                      f'<summary class="btn btn--primary" aria-label="{l["startTheme"]}: {escape(name)}">{l["startTheme"]}</summary>'
                      '<div class="learning-widget" data-topic-quiz></div></details>'

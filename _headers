@@ -45,6 +45,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/blog/onlain-testy-polskoi-movy/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
+/blog/orenda-kvartyry-v-polshchi/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /blog/pidgotovka-do-telc-perekaz-tekstiv/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -142,6 +147,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/nasha-komanda/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/blog/arenda-kvartiry-v-polshe/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
 /ru/blog/b1-ili-telc-2026/index.md
   Content-Type: text/markdown; charset=utf-8

@@ -14,6 +14,7 @@ BASE='https://expres-polish.pl'
 PUBLISHER = {'@type': 'EducationalOrganization', '@id': BASE+'/#organization', 'name': 'Expres Polish', 'url': BASE+'/'}
 SCHOOL_BYLINE_IMAGE = '/img/nasha-komanda/expres-polish-byline.png'
 ARTICLES=[
+ {'id': 'apartment-rental', 'author': 'person-nikola', 'published': '2026-12-08', 'modified': '2026-12-08', 'level': 'A1–A2', 'faq': True, 'interactive': True, 'widget': 'apartment-rental', 'uk': {'path': 'blog/orenda-kvartyry-v-polshchi/', 'title': 'Як орендувати квартиру в Польщі: польська лексика, запитання та діалоги', 'seo': 'Як орендувати квартиру в Польщі: польська мова та тест', 'description': 'Як орендувати квартиру в Польщі та спілкуватися з власником польською? 50 слів, 20 запитань, діалоги, приклади повідомлень і тест A1–A2.', 'card_title': 'Як орендувати квартиру в Польщі', 'card': 'Навчіться читати оголошення, спілкуватися з власником квартири, домовлятися про перегляд житла та розуміти основні умови оренди польською мовою.', 'category': 'Практична польська мова'}, 'ru': {'path': 'ru/blog/arenda-kvartiry-v-polshe/', 'title': 'Как снять квартиру в Польше: польская лексика, вопросы и диалоги', 'seo': 'Как снять квартиру в Польше: польский язык и тест', 'description': 'Как снять квартиру в Польше и общаться с владельцем по-польски? 50 слов, 20 вопросов, диалоги, примеры сообщений и интерактивный тест A1–A2.', 'card_title': 'Как снять квартиру в Польше', 'card': 'Научитесь читать объявления, общаться с владельцем квартиры, договариваться о просмотре жилья и понимать основные условия аренды на польском языке.', 'category': 'Практический польский язык'}},
  TESTING_LAUNCH,
  {'id': 'job-interview', 'author': 'person-daria', 'published': '2026-12-07', 'level': 'A2–B1', 'faq': True, 'interactive': True, 'widget': 'job-interview',
   'uk': {'path': 'blog/rozmova-na-spivbesidi-polskoiu/', 'title': 'Як пройти співбесіду польською мовою: 25 запитань роботодавця та готові відповіді', 'seo': 'Співбесіда польською: 25 запитань і відповідей', 'description': 'Як пройти співбесіду польською мовою? 25 запитань роботодавця, готові відповіді, професійна лексика, діалог та інтерактивний тест A2–B1.', 'card_title': 'Як пройти співбесіду польською мовою', 'card': 'Підготуйтеся до співбесіди в Польщі: 25 запитань роботодавця, приклади відповідей, корисні фрази та інтерактивний тест.', 'category': 'Практична польська мова'},
@@ -206,6 +207,10 @@ def render(lang, item=None):
  breadcrumb+='</ol></nav>'
  if item:
   body=(ROOT/'content/blog'/f'{item["id"]}-{lang}.html').read_text()
+  if item.get('interactive'):
+   hub = '/testuvannia/' if lang == 'uk' else '/ru/testirovanie/'
+   label = 'Більше безкоштовних тестів з польської мови' if lang == 'uk' else 'Больше бесплатных тестов по польскому языку'
+   body = re.sub(r'(<div\b[^>]*data-quiz="[^"]+"[^>]*>.*?</div>)', lambda match: match[0] + f'<p><a href="{hub}">{label}</a></p>', body, flags=re.S)
   if item.get('faq'):
    head+=ld(faq_schema(body,lang))
   main=f'<div class="container"><div class="blog-reading">{breadcrumb}<article><header class="blog-intro"><p class="blog-category">{data["category"]}</p><h1>{escape(title)}</h1>{article_byline(lang,author,dates,data.get("byline"))}</header><div class="blog-prose">{body}</div></article><p class="blog-back"><a href="/{cfg["index"]}">{cfg["back"]}</a></p></div></div>'

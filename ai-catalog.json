@@ -89,7 +89,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "ad548390679a4272843fddfa8bfb4a04a1e36247fc956c7a6572b3d397480283"
+      "content_sha256": "6c681cdc6fc2d47360ee1d62531981352a8d1fe9de102e20a0017359de53179d"
     },
     {
       "url": "https://expres-polish.pl/blog/b1-chy-telc-2026/",
@@ -134,7 +134,7 @@
         "ru": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/",
         "x-default": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/"
       },
-      "content_sha256": "ccf1299bba05bcfe8b0c3fec2ffc54156a66b10baaa4526aab0e4f7588f94379",
+      "content_sha256": "c6330c5a881c1eeb0c1c55524f17f3057c4e0930ea7941bd0248bb135e395c35",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -166,7 +166,7 @@
         "ru": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/"
       },
-      "content_sha256": "07a406f36e3f2218f4b095c9882d1ad709c0133b1d16bc00aaa2960dd55cd4d1",
+      "content_sha256": "b193747c1ebe0e74d08708f56c3e8cc2ad26be811f671fb3f901b7f0505925b5",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -326,6 +326,42 @@
           }
         }
       ]
+    },
+    {
+      "url": "https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/",
+      "markdown": "https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/index.md",
+      "language": "uk",
+      "title": "Як орендувати квартиру в Польщі: польська лексика, запитання та діалоги",
+      "description": "Як орендувати квартиру в Польщі та спілкуватися з власником польською? 50 слів, 20 запитань, діалоги, приклади повідомлень і тест A1–A2.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/",
+        "ru": "https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/",
+        "x-default": "https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/"
+      },
+      "content_sha256": "1fa5bc4a7da0d071cfc3fef31486a4c5d5c04c1228123ac3fe25010049de5415",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Нікола",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "educationalLevel": "A1–A2",
+      "articleSection": "Практична польська мова",
+      "interactiveQuiz": true,
+      "testingCenter": "https://expres-polish.pl/testuvannia/"
     },
     {
       "url": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/",
@@ -562,7 +598,7 @@
         "ru": "https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/",
         "x-default": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/"
       },
-      "content_sha256": "3a5d85cab0e6c9d813b04f0be38df8fa8049ba931c8fef51e5d018676663e73e",
+      "content_sha256": "bf5b940bc3425cded879e3c6514fdf5a58251f22afb814abb1831e1615aa6c2d",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-daria",
@@ -597,7 +633,7 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/"
       },
-      "content_sha256": "bc3e4294b64e39b4088a6a21a1d93fd25c5f7ec6447ced3861b8611baca62467",
+      "content_sha256": "ae32bd4662faddf538b01d755b94225172417d726cf6b69bc66e9faba07a4e74",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -629,7 +665,7 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/"
       },
-      "content_sha256": "a11e1bc2119a88286d2cc372907b9ea76a3ed33b07abc4a11846fb8dac78046d",
+      "content_sha256": "54f4898ea16ebb6d553adf6db288702ef8ca91d072a0611c35307bee41664511",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -693,7 +729,7 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/"
       },
-      "content_sha256": "968b3650c2a14f997b6774e021dbcc56d800ef5cdb25ff513d534dab64e9a34c",
+      "content_sha256": "38e7ebba0d1af20c17cff60ba6b8901f51735f82540f55081e466a24528f17ab",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -725,7 +761,7 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/"
       },
-      "content_sha256": "006527f9e336143726b00b528066779ba235e87f2a0cd90be7c209ed0435c55b",
+      "content_sha256": "7323556e01a82bd0ca919b2afeb77574fbf38a360bcbf32081621c7598267fbe",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -880,7 +916,43 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "e0258c202eb314c654f5e00edd5e86c2ca23bfca59dbbd384273b12a405869df"
+      "content_sha256": "6f5d2d456ee2e6a67591d4c0486fbdbee5adf7935900033163870ca000ac469c"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/",
+      "markdown": "https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/index.md",
+      "language": "ru",
+      "title": "Как снять квартиру в Польше: польская лексика, вопросы и диалоги",
+      "description": "Как снять квартиру в Польше и общаться с владельцем по-польски? 50 слов, 20 вопросов, диалоги, примеры сообщений и интерактивный тест A1–A2.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/",
+        "ru": "https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/",
+        "x-default": "https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/"
+      },
+      "content_sha256": "699392d15ffb4a1ee30055cc9e7c1f5dec4f98e8ed83c12008631fade375d408",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Никола",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "educationalLevel": "A1–A2",
+      "articleSection": "Практический польский язык",
+      "interactiveQuiz": true,
+      "testingCenter": "https://expres-polish.pl/ru/testirovanie/"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/",
@@ -925,7 +997,7 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/"
       },
-      "content_sha256": "9948e725d1ca48d31708674cdb1468ffb39150c1fb1f98e1da0de69196091a95",
+      "content_sha256": "f5a554460f03b062ec11076580f3239a816765b76e77643ab9ac55a5059d188e",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -957,7 +1029,7 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/"
       },
-      "content_sha256": "4328031ab0c206c7992ec376f73cf8c124d0ce07fbe117656f48a0c873435b36",
+      "content_sha256": "c4587df18ecaabac63c5126a6c9fadfedbc93e09795a5f97a2cc56c9bc960c2e",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -1021,7 +1093,7 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/"
       },
-      "content_sha256": "b5f6e541dcf8c375136380a17aee1b839841e9d2abc534e77e2663949a671bd4",
+      "content_sha256": "5ca18141e7540021d36f5940460b199cb96e5bbdc844f9b41d97688999fabc14",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -1053,7 +1125,7 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/"
       },
-      "content_sha256": "fd52ac8a8db0dbff5f6714260fd3a35f6340d7f63a0a6b135c805508d1bc5443",
+      "content_sha256": "a25d21a37c3f018a9be5966d9e75747644101ae287d4d5535983b55c33091f13",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -1085,7 +1157,7 @@
         "ru": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/",
         "x-default": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/"
       },
-      "content_sha256": "90e67331c8d479fa322adec38ff591141a997fc0c99e8180a5d18d62b32c07ae",
+      "content_sha256": "ca42fe614c5699fed762ee60147b8626005164c1314774d7cc5690277dffae6d",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -1481,7 +1553,7 @@
         "ru": "https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/",
         "x-default": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/"
       },
-      "content_sha256": "2461bb95c5413dd0b9ba61e26f821b923997c54478046b31d622078263494298",
+      "content_sha256": "45e0db97797a07519bb3ef1af96224c9e0a0dccfbb87c596d16645e33eb490de",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-daria",
@@ -1516,7 +1588,7 @@
         "ru": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/"
       },
-      "content_sha256": "b67efa7bfd6b7bbe1855a74aa4b4c2135cfcf744d4d648ae9d3dad5480aeb45b",
+      "content_sha256": "0d6885c1df6d97b24dda2aa3be92ff312cc3ec320c0e57f5bb08d17687bb304f",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -1613,11 +1685,38 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "34f4ed01684b8d2bd421bbe7eb2ca6977fe0f49b61e027542e81f09c47ef6f2a",
+      "content_sha256": "5a2e82795d879d2729f166b569def7c323a0721fbd4dfc6bfb699a71ce4c5579",
       "bankQuestionCount": 320,
       "tests": [
         {
+          "id": "apartment-rental-pl-a1-a2",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/apartment-rental-data.js",
+          "title": "Аренда квартиры в Польше",
+          "description": "Проверьте, сможете ли вы общаться с владельцем квартиры, договориться о просмотре жилья и понять основные условия аренды на польском языке.",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-apartment-rental-pl-a1-a2",
+          "article": "https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 15,
+          "estimatedMinutes": 7,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A1–A2"
+        },
+        {
+          "id": "job-interview",
+          "status": "available",
+          "category": "Практический польский язык",
+          "questionSource": "https://expres-polish.pl/scripts/job-interview-data.js",
           "title": "Как пройти собеседование на польском языке",
+          "description": "Подготовьтесь к собеседованию в Польше: 25 вопросов работодателя, примеры ответов, полезные фразы и интерактивный тест.",
           "url": "https://expres-polish.pl/ru/testirovanie/#topic-job-interview",
           "article": "https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/",
           "questionLanguage": "ru",
@@ -1634,7 +1733,12 @@
           "level": "A2–B1"
         },
         {
+          "id": "false-friends",
+          "status": "available",
+          "category": "Польский язык",
+          "questionSource": "https://expres-polish.pl/scripts/false-friends-data.js",
           "title": "Ложные друзья переводчика: 30 польских слов",
+          "description": "Почему owoce означает фрукты, pensja — зарплату, а dywan — ковёр? Изучайте польские слова, которые легко понять неправильно, и проверьте свои знания с помощью интерактивного теста.",
           "url": "https://expres-polish.pl/ru/testirovanie/#topic-false-friends",
           "article": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/",
           "questionLanguage": "ru",
@@ -1651,7 +1755,12 @@
           "level": "A1–B1"
         },
         {
+          "id": "geographical-names",
+          "status": "available",
+          "category": "Польский язык",
+          "questionSource": "https://expres-polish.pl/scripts/geography-data.js",
           "title": "Страны и города на польском языке: названия, склонение и тест",
+          "description": "Почему Италия по-польски Włochy, а Германия Niemcy? Изучайте географические названия, правильное склонение и предлоги. Закрепите знания с помощью интерактивного теста из 10 вопросов.",
           "url": "https://expres-polish.pl/ru/testirovanie/#topic-geographical-names",
           "article": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
           "questionLanguage": "ru",
@@ -1668,7 +1777,12 @@
           "level": "A1–B1"
         },
         {
+          "id": "restaurant-guide",
+          "status": "available",
+          "category": "Изучение языка",
+          "questionSource": "https://expres-polish.pl/scripts/restaurant-data.js",
           "title": "Как заказать еду в ресторане на польском: меню, диалоги и полезные фразы",
+          "description": "Учимся заказывать еду в Польше: польские фразы для ресторана, меню, общение с официантом, оплата счёта и тест из 10 вопросов.",
           "url": "https://expres-polish.pl/ru/testirovanie/#topic-restaurant-guide",
           "article": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/",
           "questionLanguage": "ru",
@@ -1685,7 +1799,12 @@
           "level": "A0–A2"
         },
         {
+          "id": "office-visit",
+          "status": "available",
+          "category": "Изучение языка",
+          "questionSource": "https://expres-polish.pl/scripts/office-data.js",
           "title": "Как общаться в польском ужонде: PESEL, meldunek, документы и полезные фразы",
+          "description": "Учим польский для посещения ужонда: PESEL, meldunek, документы, заявления, полезные диалоги и тест из 10 вопросов от Expres Polish.",
           "url": "https://expres-polish.pl/ru/testirovanie/#topic-office-visit",
           "article": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
           "questionLanguage": "ru",
@@ -1702,7 +1821,12 @@
           "level": "A1–B1"
         },
         {
+          "id": "doctor-appointment",
+          "status": "available",
+          "category": "Изучение языка",
+          "questionSource": "https://expres-polish.pl/scripts/doctor-data.js",
           "title": "Как записаться к врачу в Польше: полезные польские фразы и диалоги",
+          "description": "Учимся записываться к врачу на польском языке. Полезные слова, диалоги, запись через NFZ, описание симптомов и тест из 10 вопросов.",
           "url": "https://expres-polish.pl/ru/testirovanie/#topic-doctor-appointment",
           "article": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
           "questionLanguage": "ru",
@@ -1719,7 +1843,12 @@
           "level": "A1–B1"
         },
         {
+          "id": "self-introduction-v1",
+          "status": "available",
+          "category": "Изучение языка",
+          "questionSource": "https://expres-polish.pl/scripts/introduction-data.js",
           "title": "Как рассказать о себе на польском языке: фразы, примеры и тест",
+          "description": "Фразы и примеры самопрезентации на польском, типичные ошибки, тест из 10 вопросов и конструктор собственного рассказа.",
           "url": "https://expres-polish.pl/ru/testirovanie/#topic-self-introduction-v1",
           "article": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/",
           "questionLanguage": "ru",
@@ -1870,11 +1999,38 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "e347653f9e29df9f7ddfbce4387b6f520d1383c032985365a795276df4a4cf88",
+      "content_sha256": "3ce4bbb55a63f084539592b512fc58b43f313c3c8ecf8e965a84378ce9f2e26a",
       "bankQuestionCount": 320,
       "tests": [
         {
+          "id": "apartment-rental-pl-a1-a2",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/apartment-rental-data.js",
+          "title": "Оренда квартири в Польщі",
+          "description": "Перевірте, чи зможете ви спілкуватися з власником квартири, домовитися про перегляд житла та зрозуміти основні умови оренди польською мовою.",
+          "url": "https://expres-polish.pl/testuvannia/#topic-apartment-rental-pl-a1-a2",
+          "article": "https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 15,
+          "estimatedMinutes": 7,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A1–A2"
+        },
+        {
+          "id": "job-interview",
+          "status": "available",
+          "category": "Практична польська мова",
+          "questionSource": "https://expres-polish.pl/scripts/job-interview-data.js",
           "title": "Як пройти співбесіду польською мовою",
+          "description": "Підготуйтеся до співбесіди в Польщі: 25 запитань роботодавця, приклади відповідей, корисні фрази та інтерактивний тест.",
           "url": "https://expres-polish.pl/testuvannia/#topic-job-interview",
           "article": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/",
           "questionLanguage": "uk",
@@ -1891,7 +2047,12 @@
           "level": "A2–B1"
         },
         {
+          "id": "false-friends",
+          "status": "available",
+          "category": "Польська мова",
+          "questionSource": "https://expres-polish.pl/scripts/false-friends-data.js",
           "title": "Фальшиві друзі перекладача: 30 польських слів",
+          "description": "Чому owoce означає фрукти, pensja — зарплату, а dywan — килим? Вивчайте польські слова, які легко зрозуміти неправильно, та перевірте свої знання за допомогою інтерактивного тесту.",
           "url": "https://expres-polish.pl/testuvannia/#topic-false-friends",
           "article": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/",
           "questionLanguage": "uk",
@@ -1908,7 +2069,12 @@
           "level": "A1–B1"
         },
         {
+          "id": "geographical-names",
+          "status": "available",
+          "category": "Польська мова",
+          "questionSource": "https://expres-polish.pl/scripts/geography-data.js",
           "title": "Країни та міста польською мовою: назви, відмінювання і тест",
+          "description": "Чому Італія польською Włochy, а Німеччина Niemcy? Вивчайте географічні назви, правильне відмінювання та прийменники. Закріпіть знання за допомогою інтерактивного тесту з 10 запитань.",
           "url": "https://expres-polish.pl/testuvannia/#topic-geographical-names",
           "article": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/",
           "questionLanguage": "uk",
@@ -1925,7 +2091,12 @@
           "level": "A1–B1"
         },
         {
+          "id": "restaurant-guide",
+          "status": "available",
+          "category": "Вивчення мови",
+          "questionSource": "https://expres-polish.pl/scripts/restaurant-data.js",
           "title": "Як замовити їжу в ресторані польською: меню, діалоги та корисні фрази",
+          "description": "Вчимося замовляти їжу в Польщі: польські фрази для ресторану, меню, спілкування з офіціантом, оплата рахунку та тест із 10 запитань.",
           "url": "https://expres-polish.pl/testuvannia/#topic-restaurant-guide",
           "article": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/",
           "questionLanguage": "uk",
@@ -1942,7 +2113,12 @@
           "level": "A0–A2"
         },
         {
+          "id": "office-visit",
+          "status": "available",
+          "category": "Вивчення мови",
+          "questionSource": "https://expres-polish.pl/scripts/office-data.js",
           "title": "Як спілкуватися в ужонді польською: PESEL, meldunek, документи та корисні фрази",
+          "description": "Вчимо польську для візиту до ужонду: PESEL, meldunek, документи, заяви, корисні діалоги та тест із 10 запитань від Expres Polish.",
           "url": "https://expres-polish.pl/testuvannia/#topic-office-visit",
           "article": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/",
           "questionLanguage": "uk",
@@ -1959,7 +2135,12 @@
           "level": "A1–B1"
         },
         {
+          "id": "doctor-appointment",
+          "status": "available",
+          "category": "Вивчення мови",
+          "questionSource": "https://expres-polish.pl/scripts/doctor-data.js",
           "title": "Як записатися до лікаря в Польщі: корисні польські фрази та діалоги",
+          "description": "Вчимося записуватися до лікаря польською. Корисні слова, діалоги в реєстратурі, NFZ, опис симптомів і тест із 10 запитань.",
           "url": "https://expres-polish.pl/testuvannia/#topic-doctor-appointment",
           "article": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/",
           "questionLanguage": "uk",
@@ -1976,7 +2157,12 @@
           "level": "A1–B1"
         },
         {
+          "id": "self-introduction-v1",
+          "status": "available",
+          "category": "Вивчення мови",
+          "questionSource": "https://expres-polish.pl/scripts/introduction-data.js",
           "title": "Як розповісти про себе польською мовою: фрази, приклади та тест",
+          "description": "Фрази та приклади самопрезентації польською, типові помилки, тест із 10 запитань і конструктор власної розповіді.",
           "url": "https://expres-polish.pl/testuvannia/#topic-self-introduction-v1",
           "article": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/",
           "questionLanguage": "uk",
