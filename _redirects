@@ -1,4 +1,7 @@
 # Permanent, direct redirects to canonical directory URLs. Netlify preserves query strings.
+/blog-100-polskykh-diiesliv /blog/100-polskykh-diiesliv/ 301!
+/blog-100-polskykh-diiesliv.html /blog/100-polskykh-diiesliv/ 301!
+/blog-100-polskykh-diiesliv.md /blog/100-polskykh-diiesliv/index.md 301!
 /blog-b1-chy-telc-2026 /blog/b1-chy-telc-2026/ 301!
 /blog-b1-chy-telc-2026.html /blog/b1-chy-telc-2026/ 301!
 /blog-b1-chy-telc-2026.md /blog/b1-chy-telc-2026/index.md 301!
@@ -64,6 +67,9 @@
 /kontakty.md /kontakty/index.md 301!
 /nasha-komanda.html /nasha-komanda/ 301!
 /nasha-komanda.md /nasha-komanda/index.md 301!
+/ru/blog-100-polskikh-glagolov /ru/blog/100-polskikh-glagolov/ 301!
+/ru/blog-100-polskikh-glagolov.html /ru/blog/100-polskikh-glagolov/ 301!
+/ru/blog-100-polskikh-glagolov.md /ru/blog/100-polskikh-glagolov/index.md 301!
 /ru/blog-arenda-kvartiry-v-polshe /ru/blog/arenda-kvartiry-v-polshe/ 301!
 /ru/blog-arenda-kvartiry-v-polshe.html /ru/blog/arenda-kvartiry-v-polshe/ 301!
 /ru/blog-arenda-kvartiry-v-polshe.md /ru/blog/arenda-kvartiry-v-polshe/index.md 301!

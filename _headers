@@ -20,6 +20,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
 
+/blog/100-polskykh-diiesliv/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/blog/100-polskykh-diiesliv/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /blog/b1-chy-telc-2026/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -147,6 +152,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/nasha-komanda/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/blog/100-polskikh-glagolov/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/blog/100-polskikh-glagolov/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
 /ru/blog/arenda-kvartiry-v-polshe/index.md
   Content-Type: text/markdown; charset=utf-8

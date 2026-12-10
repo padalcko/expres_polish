@@ -24,6 +24,12 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## [100 найуживаніших польських дієслів](https://expres-polish.pl/blog/100-polskykh-diiesliv/)
+
+Вивчіть 100 польських дієслів, які допоможуть вам спілкуватися на роботі, у магазині, транспорті та повсякденному житті. Закріпіть знання інтерактивним тестом.
+
+[Читати статтю](https://expres-polish.pl/blog/100-polskykh-diiesliv/)
+
 ## [Як орендувати квартиру в Польщі](https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/)
 
 Навчіться читати оголошення, спілкуватися з власником квартири, домовлятися про перегляд житла та розуміти основні умови оренди польською мовою.

@@ -348,6 +348,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/" />
   </url>
   <url>
+    <loc>https://expres-polish.pl/blog/100-polskykh-diiesliv/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/100-polskykh-diiesliv/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/100-polskikh-glagolov/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/100-polskykh-diiesliv/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/100-polskikh-glagolov/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/100-polskykh-diiesliv/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/100-polskikh-glagolov/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/100-polskykh-diiesliv/" />
+  </url>
+  <url>
     <loc>https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/" />

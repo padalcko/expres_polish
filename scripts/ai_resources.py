@@ -16,8 +16,8 @@ ARTICLE_LABELS = {
 }
 ARTICLE_FIELDS = ('author', 'editor', 'publisher', 'datePublished', 'dateModified')
 LEARNING_LABELS = {
-    'uk': {'educationalLevel': 'Рівень', 'articleSection': 'Категорія', 'interactiveQuiz': 'Інтерактивний тест', 'testingCenter': 'Центр тестування'},
-    'ru': {'educationalLevel': 'Уровень', 'articleSection': 'Категория', 'interactiveQuiz': 'Интерактивный тест', 'testingCenter': 'Центр тестирования'},
+    'uk': {'educationalLevel': 'Рівень', 'articleSection': 'Категорія', 'interactiveQuiz': 'Інтерактивний тест', 'testingCenter': 'Центр тестування', 'questionCount': 'Запитань'},
+    'ru': {'educationalLevel': 'Уровень', 'articleSection': 'Категория', 'interactiveQuiz': 'Интерактивный тест', 'testingCenter': 'Центр тестирования', 'questionCount': 'Вопросов'},
 }
 QUIZ_EXPORTS = {
     'geography': 'geography-data.js', 'false-friends': 'false-friends-data.js',
@@ -175,6 +175,11 @@ def markdown(p):
     return out
 
 def learning_metadata(p):
+    if any(n.attrs.get('data-quiz') == 'polish-verbs' for n in p['main'].all()):
+        quiz = json.loads((ROOT / 'scripts/polish-verbs-data.js').read_text().removeprefix('export const quizData = ').strip().removesuffix(';'))
+        return {'educationalLevel': quiz['level'], 'articleSection': p['article']['articleSection'],
+                'interactiveQuiz': True, 'questionCount': len(quiz['questions']),
+                'testingCenter': BASE + ('/testuvannia/' if p['lang'] == 'uk' else '/ru/testirovanie/')}
     if any(n.attrs.get('data-quiz') in ('job-interview', 'apartment-rental') for n in p['main'].all()):
         article = p['article']
         return {'educationalLevel': article['educationalLevel'], 'articleSection': article['articleSection'],

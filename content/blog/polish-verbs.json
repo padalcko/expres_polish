@@ -1,0 +1,1622 @@
+{
+  "article": {
+    "id": "polish-verbs",
+    "author": "person-ola",
+    "published": "2026-12-10",
+    "modified": "2026-12-10",
+    "level": "A1–A2",
+    "faq": true,
+    "interactive": true,
+    "widget": "polish-verbs",
+    "uk": {
+      "path": "blog/100-polskykh-diiesliv/",
+      "title": "100 найуживаніших польських дієслів із перекладом та прикладами",
+      "seo": "100 польських дієслів з перекладом і прикладами | Expres Polish",
+      "description": "Вивчайте 100 найуживаніших польських дієслів: переклад, дієвідмінювання, практичні речення, граматика та інтерактивний тест A1–A2.",
+      "card_title": "100 найуживаніших польських дієслів",
+      "card": "Вивчіть 100 польських дієслів, які допоможуть вам спілкуватися на роботі, у магазині, транспорті та повсякденному житті. Закріпіть знання інтерактивним тестом.",
+      "category": "Практична польська мова"
+    },
+    "ru": {
+      "path": "ru/blog/100-polskikh-glagolov/",
+      "title": "100 самых употребительных польских глаголов с переводом и примерами",
+      "seo": "100 польских глаголов с переводом и примерами | Expres Polish",
+      "description": "Изучайте 100 распространённых польских глаголов: перевод, спряжение, практические предложения, грамматика и интерактивный тест A1–A2.",
+      "card_title": "100 самых употребительных польских глаголов",
+      "card": "Выучите 100 польских глаголов, которые помогут вам общаться на работе, в магазине, транспорте и повседневной жизни. Закрепите знания интерактивным тестом.",
+      "category": "Практический польский язык"
+    }
+  },
+  "groups": [
+    {
+      "id": 1,
+      "title": {
+        "uk": "Основні польські дієслова",
+        "ru": "Основные польские глаголы"
+      },
+      "entries": [
+        {
+          "id": 1,
+          "verb": "być",
+          "translation": {
+            "uk": "бути",
+            "ru": "быть"
+          },
+          "ja": "jestem",
+          "ty": "jesteś",
+          "example": "Jestem w domu.",
+          "exampleTranslation": {
+            "uk": "Я вдома.",
+            "ru": "Я дома."
+          }
+        },
+        {
+          "id": 2,
+          "verb": "mieć",
+          "translation": {
+            "uk": "мати",
+            "ru": "иметь"
+          },
+          "ja": "mam",
+          "ty": "masz",
+          "example": "Mam dużo pracy.",
+          "exampleTranslation": {
+            "uk": "У мене багато роботи.",
+            "ru": "У меня много работы."
+          }
+        },
+        {
+          "id": 3,
+          "verb": "robić",
+          "translation": {
+            "uk": "робити",
+            "ru": "делать"
+          },
+          "ja": "robię",
+          "ty": "robisz",
+          "example": "Robię zakupy.",
+          "exampleTranslation": {
+            "uk": "Я роблю покупки.",
+            "ru": "Я делаю покупки."
+          }
+        },
+        {
+          "id": 4,
+          "verb": "chcieć",
+          "translation": {
+            "uk": "хотіти",
+            "ru": "хотеть"
+          },
+          "ja": "chcę",
+          "ty": "chcesz",
+          "example": "Chcę uczyć się polskiego.",
+          "exampleTranslation": {
+            "uk": "Я хочу вивчати польську.",
+            "ru": "Я хочу изучать польский."
+          }
+        },
+        {
+          "id": 5,
+          "verb": "móc",
+          "translation": {
+            "uk": "могти",
+            "ru": "мочь"
+          },
+          "ja": "mogę",
+          "ty": "możesz",
+          "example": "Mogę ci pomóc.",
+          "exampleTranslation": {
+            "uk": "Я можу тобі допомогти.",
+            "ru": "Я могу тебе помочь."
+          }
+        },
+        {
+          "id": 6,
+          "verb": "musieć",
+          "translation": {
+            "uk": "мусити",
+            "ru": "быть должным"
+          },
+          "ja": "muszę",
+          "ty": "musisz",
+          "example": "Muszę iść do pracy.",
+          "exampleTranslation": {
+            "uk": "Я мушу йти на роботу.",
+            "ru": "Мне нужно идти на работу."
+          }
+        },
+        {
+          "id": 7,
+          "verb": "wiedzieć",
+          "translation": {
+            "uk": "знати інформацію",
+            "ru": "знать информацию"
+          },
+          "ja": "wiem",
+          "ty": "wiesz",
+          "example": "Wiem, gdzie jest sklep.",
+          "exampleTranslation": {
+            "uk": "Я знаю, де магазин.",
+            "ru": "Я знаю, где магазин."
+          }
+        },
+        {
+          "id": 8,
+          "verb": "znać",
+          "translation": {
+            "uk": "знати, бути знайомим",
+            "ru": "знать, быть знакомым"
+          },
+          "ja": "znam",
+          "ty": "znasz",
+          "example": "Znam tę osobę.",
+          "exampleTranslation": {
+            "uk": "Я знаю цю людину.",
+            "ru": "Я знаю этого человека."
+          }
+        },
+        {
+          "id": 9,
+          "verb": "rozumieć",
+          "translation": {
+            "uk": "розуміти",
+            "ru": "понимать"
+          },
+          "ja": "rozumiem",
+          "ty": "rozumiesz",
+          "example": "Rozumiem to pytanie.",
+          "exampleTranslation": {
+            "uk": "Я розумію це запитання.",
+            "ru": "Я понимаю этот вопрос."
+          }
+        },
+        {
+          "id": 10,
+          "verb": "potrzebować",
+          "translation": {
+            "uk": "потребувати",
+            "ru": "нуждаться"
+          },
+          "ja": "potrzebuję",
+          "ty": "potrzebujesz",
+          "example": "Potrzebuję pomocy.",
+          "exampleTranslation": {
+            "uk": "Мені потрібна допомога.",
+            "ru": "Мне нужна помощь."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "uk": "Повсякденне життя",
+        "ru": "Повседневная жизнь"
+      },
+      "entries": [
+        {
+          "id": 11,
+          "verb": "mieszkać",
+          "translation": {
+            "uk": "жити, мешкати",
+            "ru": "жить, проживать"
+          },
+          "ja": "mieszkam",
+          "ty": "mieszkasz",
+          "example": "Mieszkam we Wrocławiu.",
+          "exampleTranslation": {
+            "uk": "Я живу у Вроцлаві.",
+            "ru": "Я живу во Вроцлаве."
+          }
+        },
+        {
+          "id": 12,
+          "verb": "żyć",
+          "translation": {
+            "uk": "жити",
+            "ru": "жить"
+          },
+          "ja": "żyję",
+          "ty": "żyjesz",
+          "example": "Żyję w Polsce.",
+          "exampleTranslation": {
+            "uk": "Я живу в Польщі.",
+            "ru": "Я живу в Польше."
+          }
+        },
+        {
+          "id": 13,
+          "verb": "wstawać",
+          "translation": {
+            "uk": "вставати",
+            "ru": "вставать"
+          },
+          "ja": "wstaję",
+          "ty": "wstajesz",
+          "example": "Wstaję o siódmej.",
+          "exampleTranslation": {
+            "uk": "Я встаю о сьомій.",
+            "ru": "Я встаю в семь."
+          }
+        },
+        {
+          "id": 14,
+          "verb": "spać",
+          "translation": {
+            "uk": "спати",
+            "ru": "спать"
+          },
+          "ja": "śpię",
+          "ty": "śpisz",
+          "example": "Śpię osiem godzin.",
+          "exampleTranslation": {
+            "uk": "Я сплю вісім годин.",
+            "ru": "Я сплю восемь часов."
+          }
+        },
+        {
+          "id": 15,
+          "verb": "budzić się",
+          "translation": {
+            "uk": "прокидатися",
+            "ru": "просыпаться"
+          },
+          "ja": "budzę się",
+          "ty": "budzisz się",
+          "example": "Budzę się wcześnie.",
+          "exampleTranslation": {
+            "uk": "Я прокидаюся рано.",
+            "ru": "Я просыпаюсь рано."
+          }
+        },
+        {
+          "id": 16,
+          "verb": "myć się",
+          "translation": {
+            "uk": "митися",
+            "ru": "мыться"
+          },
+          "ja": "myję się",
+          "ty": "myjesz się",
+          "example": "Myję się rano.",
+          "exampleTranslation": {
+            "uk": "Я миюся вранці.",
+            "ru": "Я моюсь утром."
+          }
+        },
+        {
+          "id": 17,
+          "verb": "ubierać się",
+          "translation": {
+            "uk": "одягатися",
+            "ru": "одеваться"
+          },
+          "ja": "ubieram się",
+          "ty": "ubierasz się",
+          "example": "Ubieram się do pracy.",
+          "exampleTranslation": {
+            "uk": "Я одягаюся на роботу.",
+            "ru": "Я одеваюсь на работу."
+          }
+        },
+        {
+          "id": 18,
+          "verb": "zaczynać",
+          "translation": {
+            "uk": "починати",
+            "ru": "начинать"
+          },
+          "ja": "zaczynam",
+          "ty": "zaczynasz",
+          "example": "Zaczynam dzień od kawy.",
+          "exampleTranslation": {
+            "uk": "Я починаю день із кави.",
+            "ru": "Я начинаю день с кофе."
+          }
+        },
+        {
+          "id": 19,
+          "verb": "kończyć",
+          "translation": {
+            "uk": "закінчувати",
+            "ru": "заканчивать"
+          },
+          "ja": "kończę",
+          "ty": "kończysz",
+          "example": "Kończę pracę o piątej.",
+          "exampleTranslation": {
+            "uk": "Я закінчую роботу о п'ятій.",
+            "ru": "Я заканчиваю работу в пять."
+          }
+        },
+        {
+          "id": 20,
+          "verb": "czekać",
+          "translation": {
+            "uk": "чекати",
+            "ru": "ждать"
+          },
+          "ja": "czekam",
+          "ty": "czekasz",
+          "example": "Czekam na kolegę.",
+          "exampleTranslation": {
+            "uk": "Я чекаю на колегу.",
+            "ru": "Я жду коллегу."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "uk": "Спілкування",
+        "ru": "Общение"
+      },
+      "entries": [
+        {
+          "id": 21,
+          "verb": "mówić",
+          "translation": {
+            "uk": "говорити",
+            "ru": "говорить"
+          },
+          "ja": "mówię",
+          "ty": "mówisz",
+          "example": "Mówię trochę po polsku.",
+          "exampleTranslation": {
+            "uk": "Я трохи говорю польською.",
+            "ru": "Я немного говорю по-польски."
+          }
+        },
+        {
+          "id": 22,
+          "verb": "rozmawiać",
+          "translation": {
+            "uk": "розмовляти",
+            "ru": "разговаривать"
+          },
+          "ja": "rozmawiam",
+          "ty": "rozmawiasz",
+          "example": "Rozmawiam z sąsiadem.",
+          "exampleTranslation": {
+            "uk": "Я розмовляю із сусідом.",
+            "ru": "Я разговариваю с соседом."
+          }
+        },
+        {
+          "id": 23,
+          "verb": "pytać",
+          "translation": {
+            "uk": "запитувати",
+            "ru": "спрашивать"
+          },
+          "ja": "pytam",
+          "ty": "pytasz",
+          "example": "Pytam o cenę.",
+          "exampleTranslation": {
+            "uk": "Я запитую про ціну.",
+            "ru": "Я спрашиваю о цене."
+          }
+        },
+        {
+          "id": 24,
+          "verb": "odpowiadać",
+          "translation": {
+            "uk": "відповідати",
+            "ru": "отвечать"
+          },
+          "ja": "odpowiadam",
+          "ty": "odpowiadasz",
+          "example": "Odpowiadam na pytanie.",
+          "exampleTranslation": {
+            "uk": "Я відповідаю на запитання.",
+            "ru": "Я отвечаю на вопрос."
+          }
+        },
+        {
+          "id": 25,
+          "verb": "słuchać",
+          "translation": {
+            "uk": "слухати",
+            "ru": "слушать"
+          },
+          "ja": "słucham",
+          "ty": "słuchasz",
+          "example": "Słucham muzyki.",
+          "exampleTranslation": {
+            "uk": "Я слухаю музику.",
+            "ru": "Я слушаю музыку."
+          }
+        },
+        {
+          "id": 26,
+          "verb": "słyszeć",
+          "translation": {
+            "uk": "чути",
+            "ru": "слышать"
+          },
+          "ja": "słyszę",
+          "ty": "słyszysz",
+          "example": "Słyszę twój głos.",
+          "exampleTranslation": {
+            "uk": "Я чую твій голос.",
+            "ru": "Я слышу твой голос."
+          }
+        },
+        {
+          "id": 27,
+          "verb": "dzwonić",
+          "translation": {
+            "uk": "телефонувати",
+            "ru": "звонить"
+          },
+          "ja": "dzwonię",
+          "ty": "dzwonisz",
+          "example": "Dzwonię do lekarza.",
+          "exampleTranslation": {
+            "uk": "Я телефоную лікарю.",
+            "ru": "Я звоню врачу."
+          }
+        },
+        {
+          "id": 28,
+          "verb": "pisać",
+          "translation": {
+            "uk": "писати",
+            "ru": "писать"
+          },
+          "ja": "piszę",
+          "ty": "piszesz",
+          "example": "Piszę wiadomość.",
+          "exampleTranslation": {
+            "uk": "Я пишу повідомлення.",
+            "ru": "Я пишу сообщение."
+          }
+        },
+        {
+          "id": 29,
+          "verb": "czytać",
+          "translation": {
+            "uk": "читати",
+            "ru": "читать"
+          },
+          "ja": "czytam",
+          "ty": "czytasz",
+          "example": "Czytam książkę.",
+          "exampleTranslation": {
+            "uk": "Я читаю книжку.",
+            "ru": "Я читаю книгу."
+          }
+        },
+        {
+          "id": 30,
+          "verb": "prosić",
+          "translation": {
+            "uk": "просити",
+            "ru": "просить"
+          },
+          "ja": "proszę",
+          "ty": "prosisz",
+          "example": "Proszę o pomoc.",
+          "exampleTranslation": {
+            "uk": "Я прошу про допомогу.",
+            "ru": "Я прошу о помощи."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "uk": "Рух і транспорт",
+        "ru": "Движение и транспорт"
+      },
+      "entries": [
+        {
+          "id": 31,
+          "verb": "iść",
+          "translation": {
+            "uk": "йти пішки",
+            "ru": "идти пешком"
+          },
+          "ja": "idę",
+          "ty": "idziesz",
+          "example": "Idę do sklepu.",
+          "exampleTranslation": {
+            "uk": "Я йду до магазину.",
+            "ru": "Я иду в магазин."
+          }
+        },
+        {
+          "id": 32,
+          "verb": "chodzić",
+          "translation": {
+            "uk": "ходити",
+            "ru": "ходить"
+          },
+          "ja": "chodzę",
+          "ty": "chodzisz",
+          "example": "Chodzę do szkoły.",
+          "exampleTranslation": {
+            "uk": "Я ходжу до школи.",
+            "ru": "Я хожу в школу."
+          }
+        },
+        {
+          "id": 33,
+          "verb": "jechać",
+          "translation": {
+            "uk": "їхати",
+            "ru": "ехать"
+          },
+          "ja": "jadę",
+          "ty": "jedziesz",
+          "example": "Jadę do Warszawy.",
+          "exampleTranslation": {
+            "uk": "Я їду до Варшави.",
+            "ru": "Я еду в Варшаву."
+          }
+        },
+        {
+          "id": 34,
+          "verb": "jeździć",
+          "translation": {
+            "uk": "їздити",
+            "ru": "ездить"
+          },
+          "ja": "jeżdżę",
+          "ty": "jeździsz",
+          "example": "Jeżdżę do pracy tramwajem.",
+          "exampleTranslation": {
+            "uk": "Я їжджу на роботу трамваєм.",
+            "ru": "Я езжу на работу на трамвае."
+          }
+        },
+        {
+          "id": 35,
+          "verb": "wracać",
+          "translation": {
+            "uk": "повертатися",
+            "ru": "возвращаться"
+          },
+          "ja": "wracam",
+          "ty": "wracasz",
+          "example": "Wracam do domu.",
+          "exampleTranslation": {
+            "uk": "Я повертаюся додому.",
+            "ru": "Я возвращаюсь домой."
+          }
+        },
+        {
+          "id": 36,
+          "verb": "wychodzić",
+          "translation": {
+            "uk": "виходити",
+            "ru": "выходить"
+          },
+          "ja": "wychodzę",
+          "ty": "wychodzisz",
+          "example": "Wychodzę z domu o ósmej.",
+          "exampleTranslation": {
+            "uk": "Я виходжу з дому о восьмій.",
+            "ru": "Я выхожу из дома в восемь."
+          }
+        },
+        {
+          "id": 37,
+          "verb": "wchodzić",
+          "translation": {
+            "uk": "входити",
+            "ru": "входить"
+          },
+          "ja": "wchodzę",
+          "ty": "wchodzisz",
+          "example": "Wchodzę do budynku.",
+          "exampleTranslation": {
+            "uk": "Я входжу до будівлі.",
+            "ru": "Я вхожу в здание."
+          }
+        },
+        {
+          "id": 38,
+          "verb": "biegać",
+          "translation": {
+            "uk": "бігати",
+            "ru": "бегать"
+          },
+          "ja": "biegam",
+          "ty": "biegasz",
+          "example": "Biegam w parku.",
+          "exampleTranslation": {
+            "uk": "Я бігаю в парку.",
+            "ru": "Я бегаю в парке."
+          }
+        },
+        {
+          "id": 39,
+          "verb": "latać",
+          "translation": {
+            "uk": "літати",
+            "ru": "летать"
+          },
+          "ja": "latam",
+          "ty": "latasz",
+          "example": "Często latam samolotem.",
+          "exampleTranslation": {
+            "uk": "Я часто літаю літаком.",
+            "ru": "Я часто летаю на самолёте."
+          }
+        },
+        {
+          "id": 40,
+          "verb": "prowadzić",
+          "translation": {
+            "uk": "керувати, вести",
+            "ru": "управлять, вести"
+          },
+          "ja": "prowadzę",
+          "ty": "prowadzisz",
+          "example": "Prowadzę samochód.",
+          "exampleTranslation": {
+            "uk": "Я керую автомобілем.",
+            "ru": "Я вожу автомобиль."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "uk": "Робота та навчання",
+        "ru": "Работа и учёба"
+      },
+      "entries": [
+        {
+          "id": 41,
+          "verb": "pracować",
+          "translation": {
+            "uk": "працювати",
+            "ru": "работать"
+          },
+          "ja": "pracuję",
+          "ty": "pracujesz",
+          "example": "Pracuję w Polsce.",
+          "exampleTranslation": {
+            "uk": "Я працюю в Польщі.",
+            "ru": "Я работаю в Польше."
+          }
+        },
+        {
+          "id": 42,
+          "verb": "uczyć się",
+          "translation": {
+            "uk": "вчитися",
+            "ru": "учиться"
+          },
+          "ja": "uczę się",
+          "ty": "uczysz się",
+          "example": "Uczę się języka polskiego.",
+          "exampleTranslation": {
+            "uk": "Я вивчаю польську мову.",
+            "ru": "Я изучаю польский язык."
+          }
+        },
+        {
+          "id": 43,
+          "verb": "uczyć",
+          "translation": {
+            "uk": "навчати",
+            "ru": "обучать"
+          },
+          "ja": "uczę",
+          "ty": "uczysz",
+          "example": "Uczę dzieci matematyki.",
+          "exampleTranslation": {
+            "uk": "Я навчаю дітей математики.",
+            "ru": "Я обучаю детей математике."
+          }
+        },
+        {
+          "id": 44,
+          "verb": "studiować",
+          "translation": {
+            "uk": "навчатися у виші",
+            "ru": "учиться в вузе"
+          },
+          "ja": "studiuję",
+          "ty": "studiujesz",
+          "example": "Studiuję we Wrocławiu.",
+          "exampleTranslation": {
+            "uk": "Я навчаюся у виші у Вроцлаві.",
+            "ru": "Я учусь в вузе во Вроцлаве."
+          }
+        },
+        {
+          "id": 45,
+          "verb": "pomagać",
+          "translation": {
+            "uk": "допомагати",
+            "ru": "помогать"
+          },
+          "ja": "pomagam",
+          "ty": "pomagasz",
+          "example": "Pomagam koleżance.",
+          "exampleTranslation": {
+            "uk": "Я допомагаю колезі.",
+            "ru": "Я помогаю коллеге."
+          }
+        },
+        {
+          "id": 46,
+          "verb": "szukać",
+          "translation": {
+            "uk": "шукати",
+            "ru": "искать"
+          },
+          "ja": "szukam",
+          "ty": "szukasz",
+          "example": "Szukam pracy.",
+          "exampleTranslation": {
+            "uk": "Я шукаю роботу.",
+            "ru": "Я ищу работу."
+          }
+        },
+        {
+          "id": 47,
+          "verb": "sprawdzać",
+          "translation": {
+            "uk": "перевіряти",
+            "ru": "проверять"
+          },
+          "ja": "sprawdzam",
+          "ty": "sprawdzasz",
+          "example": "Sprawdzam dokumenty.",
+          "exampleTranslation": {
+            "uk": "Я перевіряю документи.",
+            "ru": "Я проверяю документы."
+          }
+        },
+        {
+          "id": 48,
+          "verb": "planować",
+          "translation": {
+            "uk": "планувати",
+            "ru": "планировать"
+          },
+          "ja": "planuję",
+          "ty": "planujesz",
+          "example": "Planuję spotkanie.",
+          "exampleTranslation": {
+            "uk": "Я планую зустріч.",
+            "ru": "Я планирую встречу."
+          }
+        },
+        {
+          "id": 49,
+          "verb": "pamiętać",
+          "translation": {
+            "uk": "пам'ятати",
+            "ru": "помнить"
+          },
+          "ja": "pamiętam",
+          "ty": "pamiętasz",
+          "example": "Pamiętam twój adres.",
+          "exampleTranslation": {
+            "uk": "Я пам'ятаю твою адресу.",
+            "ru": "Я помню твой адрес."
+          }
+        },
+        {
+          "id": 50,
+          "verb": "zapominać",
+          "translation": {
+            "uk": "забувати",
+            "ru": "забывать"
+          },
+          "ja": "zapominam",
+          "ty": "zapominasz",
+          "example": "Czasami zapominam o spotkaniach.",
+          "exampleTranslation": {
+            "uk": "Іноді я забуваю про зустрічі.",
+            "ru": "Иногда я забываю о встречах."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "uk": "Покупки та фінанси",
+        "ru": "Покупки и финансы"
+      },
+      "entries": [
+        {
+          "id": 51,
+          "verb": "kupować",
+          "translation": {
+            "uk": "купувати",
+            "ru": "покупать"
+          },
+          "ja": "kupuję",
+          "ty": "kupujesz",
+          "example": "Kupuję chleb.",
+          "exampleTranslation": {
+            "uk": "Я купую хліб.",
+            "ru": "Я покупаю хлеб."
+          }
+        },
+        {
+          "id": 52,
+          "verb": "sprzedawać",
+          "translation": {
+            "uk": "продавати",
+            "ru": "продавать"
+          },
+          "ja": "sprzedaję",
+          "ty": "sprzedajesz",
+          "example": "Sprzedaję samochód.",
+          "exampleTranslation": {
+            "uk": "Я продаю автомобіль.",
+            "ru": "Я продаю автомобиль."
+          }
+        },
+        {
+          "id": 53,
+          "verb": "płacić",
+          "translation": {
+            "uk": "платити",
+            "ru": "платить"
+          },
+          "ja": "płacę",
+          "ty": "płacisz",
+          "example": "Płacę kartą.",
+          "exampleTranslation": {
+            "uk": "Я плачу карткою.",
+            "ru": "Я плачу картой."
+          }
+        },
+        {
+          "id": 54,
+          "verb": "zamawiać",
+          "translation": {
+            "uk": "замовляти",
+            "ru": "заказывать"
+          },
+          "ja": "zamawiam",
+          "ty": "zamawiasz",
+          "example": "Zamawiam kawę.",
+          "exampleTranslation": {
+            "uk": "Я замовляю каву.",
+            "ru": "Я заказываю кофе."
+          }
+        },
+        {
+          "id": 55,
+          "verb": "wybierać",
+          "translation": {
+            "uk": "вибирати",
+            "ru": "выбирать"
+          },
+          "ja": "wybieram",
+          "ty": "wybierasz",
+          "example": "Wybieram prezent.",
+          "exampleTranslation": {
+            "uk": "Я вибираю подарунок.",
+            "ru": "Я выбираю подарок."
+          }
+        },
+        {
+          "id": 56,
+          "verb": "oszczędzać",
+          "translation": {
+            "uk": "заощаджувати",
+            "ru": "экономить, копить"
+          },
+          "ja": "oszczędzam",
+          "ty": "oszczędzasz",
+          "example": "Oszczędzam pieniądze.",
+          "exampleTranslation": {
+            "uk": "Я заощаджую гроші.",
+            "ru": "Я коплю деньги."
+          }
+        },
+        {
+          "id": 57,
+          "verb": "wydawać",
+          "translation": {
+            "uk": "витрачати",
+            "ru": "тратить"
+          },
+          "ja": "wydaję",
+          "ty": "wydajesz",
+          "example": "Wydaję pieniądze na jedzenie.",
+          "exampleTranslation": {
+            "uk": "Я витрачаю гроші на їжу.",
+            "ru": "Я трачу деньги на еду."
+          }
+        },
+        {
+          "id": 58,
+          "verb": "zarabiać",
+          "translation": {
+            "uk": "заробляти",
+            "ru": "зарабатывать"
+          },
+          "ja": "zarabiam",
+          "ty": "zarabiasz",
+          "example": "Zarabiam na życie.",
+          "exampleTranslation": {
+            "uk": "Я заробляю на життя.",
+            "ru": "Я зарабатываю на жизнь."
+          }
+        },
+        {
+          "id": 59,
+          "verb": "pożyczać",
+          "translation": {
+            "uk": "позичати",
+            "ru": "одалживать, брать взаймы"
+          },
+          "ja": "pożyczam",
+          "ty": "pożyczasz",
+          "example": "Pożyczam książkę od kolegi.",
+          "exampleTranslation": {
+            "uk": "Я позичаю книжку в колеги.",
+            "ru": "Я беру книгу у коллеги."
+          }
+        },
+        {
+          "id": 60,
+          "verb": "zwracać",
+          "translation": {
+            "uk": "повертати",
+            "ru": "возвращать"
+          },
+          "ja": "zwracam",
+          "ty": "zwracasz",
+          "example": "Zwracam towar do sklepu.",
+          "exampleTranslation": {
+            "uk": "Я повертаю товар до магазину.",
+            "ru": "Я возвращаю товар в магазин."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "uk": "Їжа та приготування",
+        "ru": "Еда и приготовление пищи"
+      },
+      "entries": [
+        {
+          "id": 61,
+          "verb": "jeść",
+          "translation": {
+            "uk": "їсти",
+            "ru": "есть"
+          },
+          "ja": "jem",
+          "ty": "jesz",
+          "example": "Jem śniadanie.",
+          "exampleTranslation": {
+            "uk": "Я снідаю.",
+            "ru": "Я завтракаю."
+          }
+        },
+        {
+          "id": 62,
+          "verb": "pić",
+          "translation": {
+            "uk": "пити",
+            "ru": "пить"
+          },
+          "ja": "piję",
+          "ty": "pijesz",
+          "example": "Piję wodę.",
+          "exampleTranslation": {
+            "uk": "Я п'ю воду.",
+            "ru": "Я пью воду."
+          }
+        },
+        {
+          "id": 63,
+          "verb": "gotować",
+          "translation": {
+            "uk": "готувати, варити",
+            "ru": "готовить, варить"
+          },
+          "ja": "gotuję",
+          "ty": "gotujesz",
+          "example": "Gotuję zupę.",
+          "exampleTranslation": {
+            "uk": "Я варю суп.",
+            "ru": "Я варю суп."
+          }
+        },
+        {
+          "id": 64,
+          "verb": "smażyć",
+          "translation": {
+            "uk": "смажити",
+            "ru": "жарить"
+          },
+          "ja": "smażę",
+          "ty": "smażysz",
+          "example": "Smażę jajka.",
+          "exampleTranslation": {
+            "uk": "Я смажу яйця.",
+            "ru": "Я жарю яйца."
+          }
+        },
+        {
+          "id": 65,
+          "verb": "piec",
+          "translation": {
+            "uk": "пекти",
+            "ru": "печь"
+          },
+          "ja": "piekę",
+          "ty": "pieczesz",
+          "example": "Piekę ciasto.",
+          "exampleTranslation": {
+            "uk": "Я печу пиріг.",
+            "ru": "Я пеку пирог."
+          }
+        },
+        {
+          "id": 66,
+          "verb": "kroić",
+          "translation": {
+            "uk": "нарізати",
+            "ru": "нарезать"
+          },
+          "ja": "kroję",
+          "ty": "kroisz",
+          "example": "Kroję warzywa.",
+          "exampleTranslation": {
+            "uk": "Я нарізаю овочі.",
+            "ru": "Я нарезаю овощи."
+          }
+        },
+        {
+          "id": 67,
+          "verb": "przygotowywać",
+          "translation": {
+            "uk": "готувати, підготовлювати",
+            "ru": "готовить, подготавливать"
+          },
+          "ja": "przygotowuję",
+          "ty": "przygotowujesz",
+          "example": "Przygotowuję kolację.",
+          "exampleTranslation": {
+            "uk": "Я готую вечерю.",
+            "ru": "Я готовлю ужин."
+          }
+        },
+        {
+          "id": 68,
+          "verb": "próbować",
+          "translation": {
+            "uk": "куштувати, пробувати",
+            "ru": "пробовать"
+          },
+          "ja": "próbuję",
+          "ty": "próbujesz",
+          "example": "Próbuję nowej potrawy.",
+          "exampleTranslation": {
+            "uk": "Я куштую нову страву.",
+            "ru": "Я пробую новое блюдо."
+          }
+        },
+        {
+          "id": 69,
+          "verb": "dodawać",
+          "translation": {
+            "uk": "додавати",
+            "ru": "добавлять"
+          },
+          "ja": "dodaję",
+          "ty": "dodajesz",
+          "example": "Dodaję cukier do herbaty.",
+          "exampleTranslation": {
+            "uk": "Я додаю цукор до чаю.",
+            "ru": "Я добавляю сахар в чай."
+          }
+        },
+        {
+          "id": 70,
+          "verb": "podawać",
+          "translation": {
+            "uk": "подавати",
+            "ru": "подавать"
+          },
+          "ja": "podaję",
+          "ty": "podajesz",
+          "example": "Podaję obiad.",
+          "exampleTranslation": {
+            "uk": "Я подаю обід.",
+            "ru": "Я подаю обед."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "uk": "Почуття та емоції",
+        "ru": "Чувства и эмоции"
+      },
+      "entries": [
+        {
+          "id": 71,
+          "verb": "lubić",
+          "translation": {
+            "uk": "любити, подобатися",
+            "ru": "любить, нравиться"
+          },
+          "ja": "lubię",
+          "ty": "lubisz",
+          "example": "Lubię kawę.",
+          "exampleTranslation": {
+            "uk": "Мені подобається кава.",
+            "ru": "Мне нравится кофе."
+          }
+        },
+        {
+          "id": 72,
+          "verb": "kochać",
+          "translation": {
+            "uk": "кохати, любити",
+            "ru": "любить"
+          },
+          "ja": "kocham",
+          "ty": "kochasz",
+          "example": "Kocham swoją rodzinę.",
+          "exampleTranslation": {
+            "uk": "Я люблю свою родину.",
+            "ru": "Я люблю свою семью."
+          }
+        },
+        {
+          "id": 73,
+          "verb": "czuć się",
+          "translation": {
+            "uk": "почуватися",
+            "ru": "чувствовать себя"
+          },
+          "ja": "czuję się",
+          "ty": "czujesz się",
+          "example": "Czuję się dobrze.",
+          "exampleTranslation": {
+            "uk": "Я добре почуваюся.",
+            "ru": "Я хорошо себя чувствую."
+          }
+        },
+        {
+          "id": 74,
+          "verb": "bać się",
+          "translation": {
+            "uk": "боятися",
+            "ru": "бояться"
+          },
+          "ja": "boję się",
+          "ty": "boisz się",
+          "example": "Boję się egzaminu.",
+          "exampleTranslation": {
+            "uk": "Я боюся іспиту.",
+            "ru": "Я боюсь экзамена."
+          }
+        },
+        {
+          "id": 75,
+          "verb": "cieszyć się",
+          "translation": {
+            "uk": "радіти",
+            "ru": "радоваться"
+          },
+          "ja": "cieszę się",
+          "ty": "cieszysz się",
+          "example": "Cieszę się z dobrych wiadomości.",
+          "exampleTranslation": {
+            "uk": "Я радію хорошим новинам.",
+            "ru": "Я радуюсь хорошим новостям."
+          }
+        },
+        {
+          "id": 76,
+          "verb": "martwić się",
+          "translation": {
+            "uk": "хвилюватися",
+            "ru": "беспокоиться"
+          },
+          "ja": "martwię się",
+          "ty": "martwisz się",
+          "example": "Martwię się o zdrowie.",
+          "exampleTranslation": {
+            "uk": "Я хвилююся за здоров'я.",
+            "ru": "Я беспокоюсь о здоровье."
+          }
+        },
+        {
+          "id": 77,
+          "verb": "myśleć",
+          "translation": {
+            "uk": "думати",
+            "ru": "думать"
+          },
+          "ja": "myślę",
+          "ty": "myślisz",
+          "example": "Myślę o przyszłości.",
+          "exampleTranslation": {
+            "uk": "Я думаю про майбутнє.",
+            "ru": "Я думаю о будущем."
+          }
+        },
+        {
+          "id": 78,
+          "verb": "wierzyć",
+          "translation": {
+            "uk": "вірити",
+            "ru": "верить"
+          },
+          "ja": "wierzę",
+          "ty": "wierzysz",
+          "example": "Wierzę w siebie.",
+          "exampleTranslation": {
+            "uk": "Я вірю в себе.",
+            "ru": "Я верю в себя."
+          }
+        },
+        {
+          "id": 79,
+          "verb": "marzyć",
+          "translation": {
+            "uk": "мріяти",
+            "ru": "мечтать"
+          },
+          "ja": "marzę",
+          "ty": "marzysz",
+          "example": "Marzę o podróży do Włoch.",
+          "exampleTranslation": {
+            "uk": "Я мрію про подорож до Італії.",
+            "ru": "Я мечтаю о путешествии в Италию."
+          }
+        },
+        {
+          "id": 80,
+          "verb": "uśmiechać się",
+          "translation": {
+            "uk": "усміхатися",
+            "ru": "улыбаться"
+          },
+          "ja": "uśmiecham się",
+          "ty": "uśmiechasz się",
+          "example": "Uśmiecham się do dziecka.",
+          "exampleTranslation": {
+            "uk": "Я усміхаюся дитині.",
+            "ru": "Я улыбаюсь ребёнку."
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": {
+        "uk": "Здоров'я та відпочинок",
+        "ru": "Здоровье и отдых"
+      },
+      "entries": [
+        {
+          "id": 81,
+          "verb": "chorować",
+          "translation": {
+            "uk": "хворіти",
+            "ru": "болеть"
+          },
+          "ja": "choruję",
+          "ty": "chorujesz",
+          "example": "Rzadko choruję.",
+          "exampleTranslation": {
+            "uk": "Я рідко хворію.",
+            "ru": "Я редко болею."
+          }
+        },
+        {
+          "id": 82,
+          "verb": "kaszleć",
+          "translation": {
+            "uk": "кашляти",
+            "ru": "кашлять"
+          },
+          "ja": "kaszlę",
+          "ty": "kaszlesz",
+          "example": "Kaszlę od wczoraj.",
+          "exampleTranslation": {
+            "uk": "Я кашляю від учора.",
+            "ru": "Я кашляю со вчерашнего дня."
+          }
+        },
+        {
+          "id": 83,
+          "verb": "leczyć się",
+          "translation": {
+            "uk": "лікуватися",
+            "ru": "лечиться"
+          },
+          "ja": "leczę się",
+          "ty": "leczysz się",
+          "example": "Leczę się u specjalisty.",
+          "exampleTranslation": {
+            "uk": "Я лікуюся у спеціаліста.",
+            "ru": "Я лечусь у специалиста."
+          }
+        },
+        {
+          "id": 84,
+          "verb": "odpoczywać",
+          "translation": {
+            "uk": "відпочивати",
+            "ru": "отдыхать"
+          },
+          "ja": "odpoczywam",
+          "ty": "odpoczywasz",
+          "example": "Odpoczywam po pracy.",
+          "exampleTranslation": {
+            "uk": "Я відпочиваю після роботи.",
+            "ru": "Я отдыхаю после работы."
+          }
+        },
+        {
+          "id": 85,
+          "verb": "ćwiczyć",
+          "translation": {
+            "uk": "тренуватися, вправлятися",
+            "ru": "тренироваться, упражняться"
+          },
+          "ja": "ćwiczę",
+          "ty": "ćwiczysz",
+          "example": "Ćwiczę trzy razy w tygodniu.",
+          "exampleTranslation": {
+            "uk": "Я тренуюся тричі на тиждень.",
+            "ru": "Я тренируюсь три раза в неделю."
+          }
+        },
+        {
+          "id": 86,
+          "verb": "spacerować",
+          "translation": {
+            "uk": "прогулюватися",
+            "ru": "гулять"
+          },
+          "ja": "spaceruję",
+          "ty": "spacerujesz",
+          "example": "Spaceruję po parku.",
+          "exampleTranslation": {
+            "uk": "Я прогулююся парком.",
+            "ru": "Я гуляю по парку."
+          }
+        },
+        {
+          "id": 87,
+          "verb": "pływać",
+          "translation": {
+            "uk": "плавати",
+            "ru": "плавать"
+          },
+          "ja": "pływam",
+          "ty": "pływasz",
+          "example": "Pływam w basenie.",
+          "exampleTranslation": {
+            "uk": "Я плаваю в басейні.",
+            "ru": "Я плаваю в бассейне."
+          }
+        },
+        {
+          "id": 88,
+          "verb": "oddychać",
+          "translation": {
+            "uk": "дихати",
+            "ru": "дышать"
+          },
+          "ja": "oddycham",
+          "ty": "oddychasz",
+          "example": "Oddycham spokojnie.",
+          "exampleTranslation": {
+            "uk": "Я дихаю спокійно.",
+            "ru": "Я дышу спокойно."
+          }
+        },
+        {
+          "id": 89,
+          "verb": "brać",
+          "translation": {
+            "uk": "брати, приймати",
+            "ru": "брать, принимать"
+          },
+          "ja": "biorę",
+          "ty": "bierzesz",
+          "example": "Biorę leki zgodnie z zaleceniami lekarza.",
+          "exampleTranslation": {
+            "uk": "Я приймаю ліки відповідно до рекомендацій лікаря.",
+            "ru": "Я принимаю лекарства согласно рекомендациям врача."
+          }
+        },
+        {
+          "id": 90,
+          "verb": "dbać",
+          "translation": {
+            "uk": "дбати",
+            "ru": "заботиться"
+          },
+          "ja": "dbam",
+          "ty": "dbasz",
+          "example": "Dbam o zdrowie.",
+          "exampleTranslation": {
+            "uk": "Я дбаю про здоров'я.",
+            "ru": "Я забочусь о здоровье."
+          }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": {
+        "uk": "Побутові справи",
+        "ru": "Бытовые дела"
+      },
+      "entries": [
+        {
+          "id": 91,
+          "verb": "sprzątać",
+          "translation": {
+            "uk": "прибирати",
+            "ru": "убирать"
+          },
+          "ja": "sprzątam",
+          "ty": "sprzątasz",
+          "example": "Sprzątam mieszkanie.",
+          "exampleTranslation": {
+            "uk": "Я прибираю квартиру.",
+            "ru": "Я убираю квартиру."
+          }
+        },
+        {
+          "id": 92,
+          "verb": "prać",
+          "translation": {
+            "uk": "прати",
+            "ru": "стирать"
+          },
+          "ja": "piorę",
+          "ty": "pierzesz",
+          "example": "Piorę ubrania.",
+          "exampleTranslation": {
+            "uk": "Я перу одяг.",
+            "ru": "Я стираю одежду."
+          }
+        },
+        {
+          "id": 93,
+          "verb": "prasować",
+          "translation": {
+            "uk": "прасувати",
+            "ru": "гладить"
+          },
+          "ja": "prasuję",
+          "ty": "prasujesz",
+          "example": "Prasuję koszulę.",
+          "exampleTranslation": {
+            "uk": "Я прасую сорочку.",
+            "ru": "Я глажу рубашку."
+          }
+        },
+        {
+          "id": 94,
+          "verb": "otwierać",
+          "translation": {
+            "uk": "відкривати",
+            "ru": "открывать"
+          },
+          "ja": "otwieram",
+          "ty": "otwierasz",
+          "example": "Otwieram okno.",
+          "exampleTranslation": {
+            "uk": "Я відкриваю вікно.",
+            "ru": "Я открываю окно."
+          }
+        },
+        {
+          "id": 95,
+          "verb": "zamykać",
+          "translation": {
+            "uk": "закривати",
+            "ru": "закрывать"
+          },
+          "ja": "zamykam",
+          "ty": "zamykasz",
+          "example": "Zamykam drzwi.",
+          "exampleTranslation": {
+            "uk": "Я закриваю двері.",
+            "ru": "Я закрываю дверь."
+          }
+        },
+        {
+          "id": 96,
+          "verb": "włączać",
+          "translation": {
+            "uk": "вмикати",
+            "ru": "включать"
+          },
+          "ja": "włączam",
+          "ty": "włączasz",
+          "example": "Włączam światło.",
+          "exampleTranslation": {
+            "uk": "Я вмикаю світло.",
+            "ru": "Я включаю свет."
+          }
+        },
+        {
+          "id": 97,
+          "verb": "wyłączać",
+          "translation": {
+            "uk": "вимикати",
+            "ru": "выключать"
+          },
+          "ja": "wyłączam",
+          "ty": "wyłączasz",
+          "example": "Wyłączam komputer.",
+          "exampleTranslation": {
+            "uk": "Я вимикаю комп'ютер.",
+            "ru": "Я выключаю компьютер."
+          }
+        },
+        {
+          "id": 98,
+          "verb": "naprawiać",
+          "translation": {
+            "uk": "ремонтувати",
+            "ru": "ремонтировать"
+          },
+          "ja": "naprawiam",
+          "ty": "naprawiasz",
+          "example": "Naprawiam rower.",
+          "exampleTranslation": {
+            "uk": "Я ремонтую велосипед.",
+            "ru": "Я ремонтирую велосипед."
+          }
+        },
+        {
+          "id": 99,
+          "verb": "wyrzucać",
+          "translation": {
+            "uk": "викидати",
+            "ru": "выбрасывать"
+          },
+          "ja": "wyrzucam",
+          "ty": "wyrzucasz",
+          "example": "Wyrzucam śmieci.",
+          "exampleTranslation": {
+            "uk": "Я викидаю сміття.",
+            "ru": "Я выбрасываю мусор."
+          }
+        },
+        {
+          "id": 100,
+          "verb": "odkładać",
+          "translation": {
+            "uk": "відкладати, класти на місце",
+            "ru": "откладывать, класть на место"
+          },
+          "ja": "odkładam",
+          "ty": "odkładasz",
+          "example": "Odkładam klucze na półkę.",
+          "exampleTranslation": {
+            "uk": "Я кладу ключі на полицю.",
+            "ru": "Я кладу ключи на полку."
+          }
+        }
+      ]
+    }
+  ]
+}

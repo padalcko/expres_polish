@@ -89,7 +89,44 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "6c681cdc6fc2d47360ee1d62531981352a8d1fe9de102e20a0017359de53179d"
+      "content_sha256": "2f1b1e079c0bf3fde94a40532c08ff458224defb76046952e5caa511190ad8f6"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/100-polskykh-diiesliv/",
+      "markdown": "https://expres-polish.pl/blog/100-polskykh-diiesliv/index.md",
+      "language": "uk",
+      "title": "100 найуживаніших польських дієслів із перекладом та прикладами",
+      "description": "Вивчайте 100 найуживаніших польських дієслів: переклад, дієвідмінювання, практичні речення, граматика та інтерактивний тест A1–A2.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/100-polskykh-diiesliv/",
+        "ru": "https://expres-polish.pl/ru/blog/100-polskikh-glagolov/",
+        "x-default": "https://expres-polish.pl/blog/100-polskykh-diiesliv/"
+      },
+      "content_sha256": "3845f211c044b8198368fd1d808c1a5b7b277e7857df105af7a9761926f1e766",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-ola",
+        "name": "Оля",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Ola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-ola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "educationalLevel": "A1–A2",
+      "articleSection": "Практична польська мова",
+      "interactiveQuiz": true,
+      "questionCount": 25,
+      "testingCenter": "https://expres-polish.pl/testuvannia/"
     },
     {
       "url": "https://expres-polish.pl/blog/b1-chy-telc-2026/",
@@ -916,7 +953,44 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "6f5d2d456ee2e6a67591d4c0486fbdbee5adf7935900033163870ca000ac469c"
+      "content_sha256": "aa58b7f47130b2d67a747980a8b6d371f6acbd25f32729a989b60dfea9f463b1"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/100-polskikh-glagolov/",
+      "markdown": "https://expres-polish.pl/ru/blog/100-polskikh-glagolov/index.md",
+      "language": "ru",
+      "title": "100 самых употребительных польских глаголов с переводом и примерами",
+      "description": "Изучайте 100 распространённых польских глаголов: перевод, спряжение, практические предложения, грамматика и интерактивный тест A1–A2.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/100-polskykh-diiesliv/",
+        "ru": "https://expres-polish.pl/ru/blog/100-polskikh-glagolov/",
+        "x-default": "https://expres-polish.pl/blog/100-polskykh-diiesliv/"
+      },
+      "content_sha256": "331817def2b85e6cfb2cb855db84ed74959b5e5efe858115e71d3adfb55da315",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-ola",
+        "name": "Оля",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Ola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-ola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "educationalLevel": "A1–A2",
+      "articleSection": "Практический польский язык",
+      "interactiveQuiz": true,
+      "questionCount": 25,
+      "testingCenter": "https://expres-polish.pl/ru/testirovanie/"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/",
@@ -1685,9 +1759,31 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "5a2e82795d879d2729f166b569def7c323a0721fbd4dfc6bfb699a71ce4c5579",
+      "content_sha256": "6d2ed19143b34c0b9c70862a7326d98a4477884ef80cf4701d63ac696506de51",
       "bankQuestionCount": 320,
       "tests": [
+        {
+          "id": "polish-verbs-100-a1-a2",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/polish-verbs-data.js",
+          "title": "100 польских глаголов",
+          "description": "Проверьте знание польских глаголов, их форм и употребления в повседневных жизненных ситуациях.",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-polish-verbs-100-a1-a2",
+          "article": "https://expres-polish.pl/ru/blog/100-polskikh-glagolov/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 15,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A1–A2"
+        },
         {
           "id": "apartment-rental-pl-a1-a2",
           "status": "available",
@@ -1999,9 +2095,31 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "3ce4bbb55a63f084539592b512fc58b43f313c3c8ecf8e965a84378ce9f2e26a",
+      "content_sha256": "1e22495b7e94b96965a523d5a5e37e695b95cae2bd7ffd905a9ce24660d43483",
       "bankQuestionCount": 320,
       "tests": [
+        {
+          "id": "polish-verbs-100-a1-a2",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/polish-verbs-data.js",
+          "title": "100 польських дієслів",
+          "description": "Перевірте знання польських дієслів, їхніх форм та використання в повсякденних життєвих ситуаціях.",
+          "url": "https://expres-polish.pl/testuvannia/#topic-polish-verbs-100-a1-a2",
+          "article": "https://expres-polish.pl/blog/100-polskykh-diiesliv/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 15,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A1–A2"
+        },
         {
           "id": "apartment-rental-pl-a1-a2",
           "status": "available",

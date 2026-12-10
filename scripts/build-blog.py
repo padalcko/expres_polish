@@ -13,7 +13,9 @@ ROOT=Path(__file__).resolve().parents[1]
 BASE='https://expres-polish.pl'
 PUBLISHER = {'@type': 'EducationalOrganization', '@id': BASE+'/#organization', 'name': 'Expres Polish', 'url': BASE+'/'}
 SCHOOL_BYLINE_IMAGE = '/img/nasha-komanda/expres-polish-byline.png'
+VERBS = json.loads((ROOT / "content/blog/polish-verbs.json").read_text())
 ARTICLES=[
+ VERBS["article"],
  {'id': 'apartment-rental', 'author': 'person-nikola', 'published': '2026-12-08', 'modified': '2026-12-08', 'level': 'A1–A2', 'faq': True, 'interactive': True, 'widget': 'apartment-rental', 'uk': {'path': 'blog/orenda-kvartyry-v-polshchi/', 'title': 'Як орендувати квартиру в Польщі: польська лексика, запитання та діалоги', 'seo': 'Як орендувати квартиру в Польщі: польська мова та тест', 'description': 'Як орендувати квартиру в Польщі та спілкуватися з власником польською? 50 слів, 20 запитань, діалоги, приклади повідомлень і тест A1–A2.', 'card_title': 'Як орендувати квартиру в Польщі', 'card': 'Навчіться читати оголошення, спілкуватися з власником квартири, домовлятися про перегляд житла та розуміти основні умови оренди польською мовою.', 'category': 'Практична польська мова'}, 'ru': {'path': 'ru/blog/arenda-kvartiry-v-polshe/', 'title': 'Как снять квартиру в Польше: польская лексика, вопросы и диалоги', 'seo': 'Как снять квартиру в Польше: польский язык и тест', 'description': 'Как снять квартиру в Польше и общаться с владельцем по-польски? 50 слов, 20 вопросов, диалоги, примеры сообщений и интерактивный тест A1–A2.', 'card_title': 'Как снять квартиру в Польше', 'card': 'Научитесь читать объявления, общаться с владельцем квартиры, договариваться о просмотре жилья и понимать основные условия аренды на польском языке.', 'category': 'Практический польский язык'}},
  TESTING_LAUNCH,
  {'id': 'job-interview', 'author': 'person-daria', 'published': '2026-12-07', 'level': 'A2–B1', 'faq': True, 'interactive': True, 'widget': 'job-interview',
@@ -207,6 +209,15 @@ def render(lang, item=None):
  breadcrumb+='</ol></nav>'
  if item:
   body=(ROOT/'content/blog'/f'{item["id"]}-{lang}.html').read_text()
+  if item['id'] == 'polish-verbs':
+   dictionary = ''
+   for group in VERBS['groups']:
+    dictionary += f'<h3 id="verbs-group-{group["id"]}">{escape(group["title"][lang])}</h3>'
+    for entry in group['entries']:
+     dictionary += (f'<p><strong>{entry["id"]}. <span lang="pl">{escape(entry["verb"])}</span> — {escape(entry["translation"][lang])}</strong><br>'
+                    f'<span lang="pl">Ja: {escape(entry["ja"])} · Ty: {escape(entry["ty"])}</span><br>'
+                    f'<span lang="pl">{escape(entry["example"])}</span><br>{escape(entry["exampleTranslation"][lang])}</p>')
+   body = body.replace('<!-- POLISH VERBS DICTIONARY -->', dictionary)
   if item.get('interactive'):
    hub = '/testuvannia/' if lang == 'uk' else '/ru/testirovanie/'
    label = 'Більше безкоштовних тестів з польської мови' if lang == 'uk' else 'Больше бесплатных тестов по польскому языку'
@@ -220,7 +231,10 @@ def render(lang, item=None):
    d=a[lang]; card_title=d.get('card_title',d['title'])
    badge="Тест 🔥" if a.get("interactive") else a.get("badges", {}).get(lang, a.get("badge", "Важливо" if lang=="uk" else "Важно"))
    badge_html=f'<span class="blog-badge">{badge}</span>' if badge else ''
-   cards+=f'<article class="card blog-card"><div class="blog-card-top"><p class="blog-category">{d["category"]}</p>{badge_html}</div><h2><a href="/{d["path"]}">{escape(card_title)}</a></h2><p class="blog-card-description">{d["card"]}</p><a class="blog-read" href="/{d["path"]}" aria-label="{escape(cfg["read"]+": "+card_title,quote=True)}">{cfg["read"]}</a></article>\n'
+   card_meta = ''
+   if a['id'] == 'polish-verbs':
+    card_meta = f'<p class="blog-category">{escape(article_credit(lang,a)["author"]["name"])} · 10.12.2026 · {a["level"]}</p>'
+   cards+=f'<article class="card blog-card"><div class="blog-card-top"><p class="blog-category">{d["category"]}</p>{badge_html}</div><h2><a href="/{d["path"]}">{escape(card_title)}</a></h2>{card_meta}<p class="blog-card-description">{d["card"]}</p><a class="blog-read" href="/{d["path"]}" aria-label="{escape(cfg["read"]+": "+card_title,quote=True)}">{cfg["read"]}</a></article>\n'
   main=f'<div class="container">{breadcrumb}<header class="blog-intro"><h1>{title}</h1><p>{desc}</p></header>{blog_motivation(lang)}<div class="cards blog-grid">{cards}</div></div>'
  return integrate('<!doctype html>\n<html lang="'+lang+'">\n<head>'+head+'</head>\n<body id="top" class="has-social-menu blog-page">\n'+gtm_noscript+'\n<a class="blog-skip" href="#blog-main">'+cfg['skip']+'</a>'+chrome+'<main id="blog-main" class="blog-main">'+main+'</main>'+tail, html_path('/'+path))
 

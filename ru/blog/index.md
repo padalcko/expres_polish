@@ -24,6 +24,12 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## [100 самых употребительных польских глаголов](https://expres-polish.pl/ru/blog/100-polskikh-glagolov/)
+
+Выучите 100 польских глаголов, которые помогут вам общаться на работе, в магазине, транспорте и повседневной жизни. Закрепите знания интерактивным тестом.
+
+[Читать статью](https://expres-polish.pl/ru/blog/100-polskikh-glagolov/)
+
 ## [Как снять квартиру в Польше](https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/)
 
 Научитесь читать объявления, общаться с владельцем квартиры, договариваться о просмотре жилья и понимать основные условия аренды на польском языке.
