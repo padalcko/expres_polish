@@ -24,6 +24,12 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## [Польские числительные, даты и время](https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/)
+
+Научитесь считать по-польски, понимать цены, называть даты, договариваться о встречах и говорить о времени. Закрепите знания интерактивным тестом.
+
+[Читать статью](https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/)
+
 ## [100 самых употребительных польских глаголов](https://expres-polish.pl/ru/blog/100-polskikh-glagolov/)
 
 Выучите 100 польских глаголов, которые помогут вам общаться на работе, в магазине, транспорте и повседневной жизни. Закрепите знания интерактивным тестом.

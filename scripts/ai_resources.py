@@ -5,8 +5,11 @@ from urllib.parse import urljoin, urlsplit, quote
 from html import escape
 import re, json, hashlib
 import xml.etree.ElementTree as ET
+from url_routes import (build_route_registry, normalize_html_urls, normalize_internal_url,
+                        normalize_markdown_urls, normalize_sitemap_urls, normalize_url_data)
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://expres-polish.pl'
+ROUTE_REGISTRY = {}
 TESTING_LAUNCH = json.loads((ROOT / 'content/blog/testing-launch.json').read_text())
 ARTICLE_LABELS = {
     'uk': {'author': 'Автор', 'editor': 'Редактор', 'publisher': 'Видавець',
@@ -64,6 +67,8 @@ class Parser(HTMLParser):
         self.current.children.append(Node(parent=self.current, data=data))
 
 def absolute(value, canonical):
+    value = normalize_internal_url(value, source='generated Markdown', base_url=canonical,
+                                   routes=ROUTE_REGISTRY)
     return quote(urljoin(canonical, value), safe=':/?#&=%+@,;~!$\'*-._')
 
 def strip_integration(source):
@@ -81,7 +86,11 @@ def integrate(source, path):
     return source.replace('</head>', block+'</head>', 1)
 
 def discover():
-    urls = [n.text for n in ET.parse(ROOT/'sitemap.xml').findall('{*}url/{*}loc')]
+    global ROUTE_REGISTRY
+    sitemap_source = (ROOT/'sitemap.xml').read_text()
+    ROUTE_REGISTRY = build_route_registry(sitemap_source)
+    sitemap_source = normalize_sitemap_urls(sitemap_source, routes=ROUTE_REGISTRY)
+    urls = [n.text for n in ET.fromstring(sitemap_source).findall('{*}url/{*}loc')]
     assert len(urls) == len(set(urls)), 'Duplicate sitemap URL'
     pages = []
     for url in sorted(urls):
@@ -89,7 +98,8 @@ def discover():
         rel = urlsplit(url).path.lstrip('/')
         path = Path(rel+'index.html' if not rel or rel.endswith('/') else rel)
         assert path.suffix == '.html' and '..' not in path.parts, path
-        source = (ROOT/path).read_text()
+        source = normalize_html_urls((ROOT/path).read_text(), source=path.as_posix(),
+                                     base_url=url, routes=ROUTE_REGISTRY)
         tags = list(Parser(source).root.all())
         meta = {n.attrs.get('name',n.attrs.get('property')):n.attrs.get('content','') for n in tags if n.tag=='meta'}
         assert 'noindex' not in meta.get('robots',''), path
@@ -172,9 +182,15 @@ def markdown(p):
             out+='\n'.join(f"- {o['id']}. {o['label'][lang]}" for o in q['options'])+'\n\n'
             label='Правильна відповідь' if lang=='uk' else 'Правильный ответ'
             out+=label+': '+', '.join(q['correct'])+'. '+q['explanation'][lang]+'\n\n'
-    return out
+    return normalize_markdown_urls(out, source=p['path'].as_posix(),
+                                   base_url=p['canonical'], routes=ROUTE_REGISTRY)
 
 def learning_metadata(p):
+    if any(n.attrs.get('data-quiz') == 'numbers-dates-time' for n in p['main'].all()):
+        quiz = json.loads((ROOT / 'scripts/numbers-dates-time-data.js').read_text().removeprefix('export const quizData = ').strip().removesuffix(';'))
+        return {'educationalLevel': quiz['level'], 'articleSection': p['article']['articleSection'],
+                'interactiveQuiz': True, 'questionCount': len(quiz['questions']),
+                'testingCenter': BASE + ('/testuvannia/' if p['lang'] == 'uk' else '/ru/testirovanie/')}
     if any(n.attrs.get('data-quiz') == 'polish-verbs' for n in p['main'].all()):
         quiz = json.loads((ROOT / 'scripts/polish-verbs-data.js').read_text().removeprefix('export const quizData = ').strip().removesuffix(';'))
         return {'educationalLevel': quiz['level'], 'articleSection': p['article']['articleSection'],
@@ -271,9 +287,11 @@ def outputs():
                 llms+=f'- [{p["title"]}]({p["md"]}): {p["meta"].get("description", "")}{suffix}\n'
         llms+='\n'
     llms+='## Resources\n\n- [Full text](https://expres-polish.pl/llms-full.txt)\n- [JSON catalog](https://expres-polish.pl/ai-catalog.json)\n- [HTML sitemap](https://expres-polish.pl/sitemap.xml)\n'
-    out['llms.txt']=llms
+    out['llms.txt']=normalize_markdown_urls(llms, source='llms.txt', base_url=BASE+'/', routes=ROUTE_REGISTRY)
     out['llms-full.txt']='# Expres Polish — full text\n\nGenerated from canonical HTML. Each section identifies its source and language.\n\n'+'\n---\n\n'.join(out[md_path(p['path']).as_posix()] for p in pages)
-    out['ai-catalog.json']=json.dumps({'site':BASE,'name':'Expres Polish','languages':['uk','ru'],'source':BASE+'/sitemap.xml','pages':catalog},ensure_ascii=False,indent=2)+'\n'
+    catalog_data=normalize_url_data({'site':BASE,'name':'Expres Polish','languages':['uk','ru'],'source':BASE+'/sitemap.xml','pages':catalog},
+                                    source='ai-catalog.json', base_url=BASE+'/', routes=ROUTE_REGISTRY)
+    out['ai-catalog.json']=json.dumps(catalog_data,ensure_ascii=False,indent=2)+'\n'
     # Preserve existing resource URLs, replacing manually maintained summaries with source-derived text.
     aliases={'exams':['ispyty/index.html','ru/ekzameny/index.html'],'b1-exam':['derzhavnyi-ispyt-b1/index.html','ru/gosudarstvennyj-ekzamen-b1/index.html'],'telc-exam':['telc-polskyi/index.html','ru/telc-polskij/index.html']}
     for name,paths in aliases.items():out['ai/'+name+'.md']='\n---\n\n'.join(out[md_path(Path(path)).as_posix()] for path in paths)

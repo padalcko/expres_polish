@@ -348,6 +348,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/" />
   </url>
   <url>
+    <loc>https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/" />
+  </url>
+  <url>
     <loc>https://expres-polish.pl/blog/100-polskykh-diiesliv/</loc>
     <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/100-polskykh-diiesliv/" />

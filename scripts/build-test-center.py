@@ -10,7 +10,8 @@ import sys
 
 sys.dont_write_bytecode = True
 from ai_resources import BASE, ROOT, Parser, integrate, strip_integration
-from url_routes import html_path
+from url_routes import (build_route_registry, html_path, normalize_html_urls,
+                        normalize_sitemap_urls)
 
 CATALOG = json.loads((ROOT / 'content/testing/catalog.json').read_text())
 BANK = json.loads((ROOT / 'content/testing/bank.json').read_text())
@@ -20,6 +21,7 @@ LOCALES = CATALOG['locales']
 ALLOCATION = CATALOG['allocation']
 CATEGORIES = {'R': 'reading', 'G': 'grammar', 'V': 'vocabulary', 'C': 'communication'}
 BANK_COUNTS = {'A1': 40, 'A2': 40, 'B1': 120, 'B2': 120}
+ROUTE_REGISTRY = {}
 ORG = {'@id': BASE + '/#organization'}
 BANK_ASSETS = '/scripts/testing-data/'
 START, END = '<!-- TEST CENTER START -->', '<!-- TEST CENTER END -->'
@@ -338,12 +340,20 @@ def render_page(lang, source, test_id, blog_articles, runtime, bank_size):
     chrome = re.sub(r'<div class="language-switcher"[^>]*>.*?</div>', switch, chrome, flags=re.S)
     chrome = re.sub(r'(<a href="' + re.escape(l['examsPath']) + r'")\s+aria-current="page"', r'\1', chrome)
     page = head + '\n</head>' + chrome + '<main>' + breadcrumb_html(crumbs, lang) + hero + body + cta(l) + '</main>' + tail
-    return integrate(page, html_path(route(lang,test_id)))
+    page = integrate(page, html_path(route(lang,test_id)))
+    return normalize_html_urls(page, source=html_path(route(lang,test_id)),
+                               base_url=url, routes=ROUTE_REGISTRY)
 
 
 def outputs():
+    global ROUTE_REGISTRY
     questions = approved_bank()
     articles = runpy.run_path(str(ROOT / 'scripts/build-blog.py'))['ARTICLES']
+    sitemap_source = (ROOT / 'sitemap.xml').read_text()
+    extra_urls = [BASE + route(lang, test_id) for lang in LOCALES for test_id in (None, *TESTS)]
+    extra_urls.extend(BASE + '/' + article[lang]['path'] for article in articles for lang in LOCALES)
+    extra_urls.extend(BASE + LOCALES[lang]['examsPath'] for lang in LOCALES)
+    ROUTE_REGISTRY = build_route_registry(sitemap_source, extra_urls)
     bank_files = {}
     out = {}
     for level in LEVELS:
@@ -354,6 +364,8 @@ def outputs():
     runtime = {'banks': bank_files, 'version': version, 'levels': LEVELS}
     for lang, l in LOCALES.items():
         source = exam_page(l)
+        source = normalize_html_urls(source, source=html_path(l['examsPath']),
+                                     base_url=BASE + l['examsPath'], routes=ROUTE_REGISTRY)
         out[html_path(l['examsPath'])] = source
         for test_id in (None, *TESTS):
             out[html_path(route(lang,test_id))] = render_page(lang, source, test_id, articles, runtime, len(questions))
@@ -368,7 +380,8 @@ def outputs():
     block.append(END)
     sitemap = (ROOT / 'sitemap.xml').read_text()
     sitemap = re.sub(r'  ' + re.escape(START) + r'.*?' + re.escape(END) + r'\n', '', sitemap, flags=re.S)
-    out['sitemap.xml'] = sitemap.replace('  <!-- BLOG START -->', '  ' + '\n'.join(block) + '\n  <!-- BLOG START -->', 1)
+    sitemap = sitemap.replace('  <!-- BLOG START -->', '  ' + '\n'.join(block) + '\n  <!-- BLOG START -->', 1)
+    out['sitemap.xml'] = normalize_sitemap_urls(sitemap, routes=ROUTE_REGISTRY)
     return out
 
 

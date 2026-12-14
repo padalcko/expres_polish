@@ -8,13 +8,17 @@ from functools import lru_cache
 import json,re,sys
 sys.dont_write_bytecode=True
 from ai_resources import ARTICLE_LABELS, TESTING_LAUNCH, Parser, integrate, strip_integration
-from url_routes import clean_path, html_path, redirects
+from url_routes import (build_route_registry, clean_path, html_path, normalize_html_urls,
+                        normalize_sitemap_urls, redirects)
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://expres-polish.pl'
+ROUTE_REGISTRY = {}
 PUBLISHER = {'@type': 'EducationalOrganization', '@id': BASE+'/#organization', 'name': 'Expres Polish', 'url': BASE+'/'}
 SCHOOL_BYLINE_IMAGE = '/img/nasha-komanda/expres-polish-byline.png'
 VERBS = json.loads((ROOT / "content/blog/polish-verbs.json").read_text())
+NUMBERS = json.loads((ROOT / "content/blog/numbers-dates-time.json").read_text())
 ARTICLES=[
+ NUMBERS['article'],
  VERBS["article"],
  {'id': 'apartment-rental', 'author': 'person-nikola', 'published': '2026-12-08', 'modified': '2026-12-08', 'level': 'A1–A2', 'faq': True, 'interactive': True, 'widget': 'apartment-rental', 'uk': {'path': 'blog/orenda-kvartyry-v-polshchi/', 'title': 'Як орендувати квартиру в Польщі: польська лексика, запитання та діалоги', 'seo': 'Як орендувати квартиру в Польщі: польська мова та тест', 'description': 'Як орендувати квартиру в Польщі та спілкуватися з власником польською? 50 слів, 20 запитань, діалоги, приклади повідомлень і тест A1–A2.', 'card_title': 'Як орендувати квартиру в Польщі', 'card': 'Навчіться читати оголошення, спілкуватися з власником квартири, домовлятися про перегляд житла та розуміти основні умови оренди польською мовою.', 'category': 'Практична польська мова'}, 'ru': {'path': 'ru/blog/arenda-kvartiry-v-polshe/', 'title': 'Как снять квартиру в Польше: польская лексика, вопросы и диалоги', 'seo': 'Как снять квартиру в Польше: польский язык и тест', 'description': 'Как снять квартиру в Польше и общаться с владельцем по-польски? 50 слов, 20 вопросов, диалоги, примеры сообщений и интерактивный тест A1–A2.', 'card_title': 'Как снять квартиру в Польше', 'card': 'Научитесь читать объявления, общаться с владельцем квартиры, договариваться о просмотре жилья и понимать основные условия аренды на польском языке.', 'category': 'Практический польский язык'}},
  TESTING_LAUNCH,
@@ -120,6 +124,14 @@ def article_byline(lang, author, dates, byline=None):
             f'<div>{"".join(lines)}</div></div>')
 
 
+@lru_cache(maxsize=None)
+def article_has_interactive_quiz(article_id, lang):
+    fragment = ROOT / 'content/blog' / f'{article_id}-{lang}.html'
+    if not fragment.is_file():
+        return False
+    return any(node.attrs.get('data-quiz') for node in Parser(fragment.read_text()).root.all())
+
+
 def faq_schema(body, lang):
     faq = next(node for node in Parser(body).root.all('section') if node.has('blog-faq'))
     entries = [node for node in faq.children if node.tag in ('h3', 'p')]
@@ -208,7 +220,9 @@ def render(lang, item=None):
  for i,(n,u) in enumerate(crumbs):breadcrumb+='<li>'+('<span aria-current="page">'+escape(n)+'</span>' if i==len(crumbs)-1 else '<a href="'+u.removeprefix(BASE)+'">'+n+'</a>')+'</li>'
  breadcrumb+='</ol></nav>'
  if item:
-  body=(ROOT/'content/blog'/f'{item["id"]}-{lang}.html').read_text()
+  fragment_path=ROOT/'content/blog'/f'{item["id"]}-{lang}.html'
+  body=normalize_html_urls(fragment_path.read_text(), source=fragment_path.relative_to(ROOT).as_posix(),
+                           base_url=url, routes=ROUTE_REGISTRY)
   if item['id'] == 'polish-verbs':
    dictionary = ''
    for group in VERBS['groups']:
@@ -218,6 +232,20 @@ def render(lang, item=None):
                     f'<span lang="pl">Ja: {escape(entry["ja"])} · Ty: {escape(entry["ty"])}</span><br>'
                     f'<span lang="pl">{escape(entry["example"])}</span><br>{escape(entry["exampleTranslation"][lang])}</p>')
    body = body.replace('<!-- POLISH VERBS DICTIONARY -->', dictionary)
+  if item['id'] == 'polish-numbers-dates-time':
+   dictionary = ''
+   for start, end in ((0, 20), (21, 40), (41, 60), (61, 80), (81, 100)):
+    rows = NUMBERS['numbers'][start:end + 1]
+    group_title = f'{start}–{end}'
+    dictionary += f'<h3 id="numbers-group-{start}">{group_title}</h3><div class="blog-table-wrap"><table><thead><tr><th scope="col">Число</th><th scope="col">{("Польською" if lang == "uk" else "По-польски")}</th><th scope="col">{("Українською" if lang == "uk" else "По-русски")}</th></tr></thead><tbody>'
+    for row in rows:
+     translation = row[lang]
+     labels = ('Число', 'Польською', 'Українською') if lang == 'uk' else ('Число', 'По-польски', 'По-русски')
+     dictionary += (f'<tr><td data-label="{labels[0]}">{row["n"]}</td>'
+                    f'<td data-label="{labels[1]}" lang="pl">{escape(row["pl"])}</td>'
+                    f'<td data-label="{labels[2]}">{escape(translation)}</td></tr>')
+    dictionary += '</tbody></table></div>'
+   body = body.replace('<!-- NUMBERS DICTIONARY -->', dictionary)
   if item.get('interactive'):
    hub = '/testuvannia/' if lang == 'uk' else '/ru/testirovanie/'
    label = 'Більше безкоштовних тестів з польської мови' if lang == 'uk' else 'Больше бесплатных тестов по польскому языку'
@@ -229,17 +257,21 @@ def render(lang, item=None):
   cards=''
   for a in ARTICLES:
    d=a[lang]; card_title=d.get('card_title',d['title'])
-   badge="Тест 🔥" if a.get("interactive") else a.get("badges", {}).get(lang, a.get("badge", "Важливо" if lang=="uk" else "Важно"))
+   badge=("Тест 🔥" if article_has_interactive_quiz(a['id'], lang)
+          else a.get("badges", {}).get(lang, a.get("badge", "Важливо" if lang=="uk" else "Важно")))
    badge_html=f'<span class="blog-badge">{badge}</span>' if badge else ''
-   card_meta = ''
-   if a['id'] == 'polish-verbs':
-    card_meta = f'<p class="blog-category">{escape(article_credit(lang,a)["author"]["name"])} · 10.12.2026 · {a["level"]}</p>'
-   cards+=f'<article class="card blog-card"><div class="blog-card-top"><p class="blog-category">{d["category"]}</p>{badge_html}</div><h2><a href="/{d["path"]}">{escape(card_title)}</a></h2>{card_meta}<p class="blog-card-description">{d["card"]}</p><a class="blog-read" href="/{d["path"]}" aria-label="{escape(cfg["read"]+": "+card_title,quote=True)}">{cfg["read"]}</a></article>\n'
+   cards+=f'<article class="card blog-card"><div class="blog-card-top"><p class="blog-category">{d["category"]}</p>{badge_html}</div><h2><a href="/{d["path"]}">{escape(card_title)}</a></h2><p class="blog-card-description">{d["card"]}</p><a class="blog-read" href="/{d["path"]}" aria-label="{escape(cfg["read"]+": "+card_title,quote=True)}">{cfg["read"]}</a></article>\n'
   main=f'<div class="container">{breadcrumb}<header class="blog-intro"><h1>{title}</h1><p>{desc}</p></header>{blog_motivation(lang)}<div class="cards blog-grid">{cards}</div></div>'
- return integrate('<!doctype html>\n<html lang="'+lang+'">\n<head>'+head+'</head>\n<body id="top" class="has-social-menu blog-page">\n'+gtm_noscript+'\n<a class="blog-skip" href="#blog-main">'+cfg['skip']+'</a>'+chrome+'<main id="blog-main" class="blog-main">'+main+'</main>'+tail, html_path('/'+path))
+ page = integrate('<!doctype html>\n<html lang="'+lang+'">\n<head>'+head+'</head>\n<body id="top" class="has-social-menu blog-page">\n'+gtm_noscript+'\n<a class="blog-skip" href="#blog-main">'+cfg['skip']+'</a>'+chrome+'<main id="blog-main" class="blog-main">'+main+'</main>'+tail, html_path('/'+path))
+ return normalize_html_urls(page, source=html_path('/'+path), base_url=url, routes=ROUTE_REGISTRY)
 
 def outputs():
+ global ROUTE_REGISTRY
  out={}
+ sitemap_source=(ROOT/'sitemap.xml').read_text()
+ article_urls=[BASE+'/'+item[lang]['path'] for item in ARTICLES for lang in LOCALES]
+ article_urls.extend(BASE+'/'+locale['index'] for locale in LOCALES.values())
+ ROUTE_REGISTRY=build_route_registry(sitemap_source, article_urls)
  for lang,cfg in LOCALES.items():
   out[html_path('/'+cfg['index'])]=render(lang)
   for a in ARTICLES:out[html_path('/'+a[lang]['path'])]=render(lang,a)
@@ -255,7 +287,8 @@ def outputs():
    for l,v in {**pairs,'x-default':pairs['uk']}.items():block+=f'    <xhtml:link rel="alternate" hreflang="{l}" href="{v}" />\n'
    block+='  </url>\n'
  block+='  <!-- BLOG END -->\n'
- out['sitemap.xml']=sitemap.replace('</urlset>',block+'</urlset>')
+ out['sitemap.xml']=normalize_sitemap_urls(sitemap.replace('</urlset>',block+'</urlset>'),
+                                            routes=ROUTE_REGISTRY, source='sitemap.xml')
  # Stable output on repeated builds.
  out['sitemap.xml']=re.sub(r'\n+  <!-- BLOG START -->','\n  <!-- BLOG START -->',out['sitemap.xml'])
  out['_redirects']=redirects(out['sitemap.xml'])

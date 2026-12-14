@@ -89,7 +89,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "2f1b1e079c0bf3fde94a40532c08ff458224defb76046952e5caa511190ad8f6"
+      "content_sha256": "c2c122356964220cf6fc93775a29998ad28578e13aaafe47b8a36c4168cb928f"
     },
     {
       "url": "https://expres-polish.pl/blog/100-polskykh-diiesliv/",
@@ -463,6 +463,43 @@
       },
       "datePublished": "2026-10-26",
       "dateModified": "2026-10-26"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/",
+      "markdown": "https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/index.md",
+      "language": "uk",
+      "title": "Польські числівники, дати та час: повний практичний посібник",
+      "description": "Вивчайте польські числівники від 0 до 100, дати, години, ціни та номери телефонів. Практичні діалоги, граматика й безкоштовний тест A0–A2.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/",
+        "ru": "https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/",
+        "x-default": "https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/"
+      },
+      "content_sha256": "1d8bdf17d6853cd122aaa0ffb1d02c80539ff6e9b7f12509124ab1dddea03e6a",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарія",
+        "jobTitle": "Засновниця школи та викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "educationalLevel": "A0–A2",
+      "articleSection": "Практична польська мова",
+      "interactiveQuiz": true,
+      "questionCount": 30,
+      "testingCenter": "https://expres-polish.pl/testuvannia/"
     },
     {
       "url": "https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/",
@@ -953,7 +990,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "aa58b7f47130b2d67a747980a8b6d371f6acbd25f32729a989b60dfea9f463b1"
+      "content_sha256": "87afd4cb9108f3b07bca760cc4e86d70655040e9151c0bc2f9c9a6d5dc919aff"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/100-polskikh-glagolov/",
@@ -1457,6 +1494,43 @@
       "dateModified": "2026-11-30"
     },
     {
+      "url": "https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/",
+      "markdown": "https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/index.md",
+      "language": "ru",
+      "title": "Польские числительные, даты и время: полное практическое руководство",
+      "description": "Изучайте польские числительные от 0 до 100, даты, время, цены и номера телефонов. Практические диалоги, грамматика и бесплатный тест A0–A2.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/",
+        "ru": "https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/",
+        "x-default": "https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/"
+      },
+      "content_sha256": "cbf89e02166846093b88c7efb9ed48d3f2c4624587d0523de61e134675c070cd",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарья",
+        "jobTitle": "Основательница школы и преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "educationalLevel": "A0–A2",
+      "articleSection": "Практический польский язык",
+      "interactiveQuiz": true,
+      "questionCount": 30,
+      "testingCenter": "https://expres-polish.pl/ru/testirovanie/"
+    },
+    {
       "url": "https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/",
       "markdown": "https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/index.md",
       "language": "ru",
@@ -1759,9 +1833,31 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "6d2ed19143b34c0b9c70862a7326d98a4477884ef80cf4701d63ac696506de51",
+      "content_sha256": "bcf7d34b06e742577e13e21d98627c91f589ee31f9deb649091373446998da80",
       "bankQuestionCount": 320,
       "tests": [
+        {
+          "id": "polish-numbers-dates-time-a0-a2",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/numbers-dates-time-data.js",
+          "title": "Польские числительные, даты и время",
+          "description": "Проверьте знания польских чисел, дат, времени, денежных сумм и практических грамматических конструкций.",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-polish-numbers-dates-time-a0-a2",
+          "article": "https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 30,
+          "estimatedMinutes": 18,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A0–A2"
+        },
         {
           "id": "polish-verbs-100-a1-a2",
           "status": "available",
@@ -2095,9 +2191,31 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "1e22495b7e94b96965a523d5a5e37e695b95cae2bd7ffd905a9ce24660d43483",
+      "content_sha256": "861caea36f6402ed5aa15bb945f5ba3e4b951ced09733ab715bc8d911643da39",
       "bankQuestionCount": 320,
       "tests": [
+        {
+          "id": "polish-numbers-dates-time-a0-a2",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/numbers-dates-time-data.js",
+          "title": "Польські числівники, дати та час",
+          "description": "Перевірте знання польських чисел, дат, часу, грошових сум та практичних граматичних конструкцій.",
+          "url": "https://expres-polish.pl/testuvannia/#topic-polish-numbers-dates-time-a0-a2",
+          "article": "https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 30,
+          "estimatedMinutes": 18,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A0–A2"
+        },
         {
           "id": "polish-verbs-100-a1-a2",
           "status": "available",

@@ -24,6 +24,12 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## [Польські числівники, дати та час](https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/)
+
+Навчіться рахувати польською, розуміти ціни, називати дати, домовлятися про зустрічі та повідомляти час. Закріпіть знання інтерактивним тестом.
+
+[Читати статтю](https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/)
+
 ## [100 найуживаніших польських дієслів](https://expres-polish.pl/blog/100-polskykh-diiesliv/)
 
 Вивчіть 100 польських дієслів, які допоможуть вам спілкуватися на роботі, у магазині, транспорті та повсякденному житті. Закріпіть знання інтерактивним тестом.
