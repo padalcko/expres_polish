@@ -18,6 +18,42 @@ ARTICLE_LABELS = {
            'datePublished': 'Опубликовано', 'dateModified': 'Обновлено'},
 }
 ARTICLE_FIELDS = ('author', 'editor', 'publisher', 'datePublished', 'dateModified')
+TRUST_CATEGORIES = {
+    'uk': {
+        'lidl': 'Роздрібна торгівля', 'biedronka': 'Роздрібна торгівля',
+        'kaufland': 'Роздрібна торгівля', 'carrefour': 'Роздрібна торгівля',
+        'zabka': 'Роздрібна торгівля', 'amazon': 'Електронна комерція',
+        'bolt': 'Міська мобільність', 'uber': 'Міська мобільність',
+        'uber-eats': 'Доставка їжі', 'glovo': 'Доставка їжі',
+        'nova-poshta': 'Поштова та кур’єрська логістика',
+        'nestle': 'Харчові продукти та напої',
+        'lg-energy-solution': 'Акумуляторні системи та енергетика',
+        'epam': 'ІТ-послуги та розробка програмного забезпечення',
+        'softserve': 'ІТ-послуги та розробка програмного забезпечення',
+        'raccoon-seo-studio': 'SEO та digital-маркетинг',
+        'laser-tech-service': 'Сервіс косметологічного обладнання',
+        'lts-market': 'Продаж косметологічного обладнання',
+        'velora-studio': 'Косметологічні послуги',
+        'gloss-garage': 'Автомобільний сервіс',
+    },
+    'ru': {
+        'lidl': 'Розничная торговля', 'biedronka': 'Розничная торговля',
+        'kaufland': 'Розничная торговля', 'carrefour': 'Розничная торговля',
+        'zabka': 'Розничная торговля', 'amazon': 'Электронная коммерция',
+        'bolt': 'Городская мобильность', 'uber': 'Городская мобильность',
+        'uber-eats': 'Доставка еды', 'glovo': 'Доставка еды',
+        'nova-poshta': 'Почтовая и курьерская логистика',
+        'nestle': 'Продукты питания и напитки',
+        'lg-energy-solution': 'Аккумуляторные системы и энергетика',
+        'epam': 'ИТ-услуги и разработка программного обеспечения',
+        'softserve': 'ИТ-услуги и разработка программного обеспечения',
+        'raccoon-seo-studio': 'SEO и digital-маркетинг',
+        'laser-tech-service': 'Сервис косметологического оборудования',
+        'lts-market': 'Продажа косметологического оборудования',
+        'velora-studio': 'Косметологические услуги',
+        'gloss-garage': 'Автомобильный сервис',
+    },
+}
 LEARNING_LABELS = {
     'uk': {'educationalLevel': 'Рівень', 'articleSection': 'Категорія', 'interactiveQuiz': 'Інтерактивний тест', 'testingCenter': 'Центр тестування', 'questionCount': 'Запитань'},
     'ru': {'educationalLevel': 'Уровень', 'articleSection': 'Категория', 'interactiveQuiz': 'Интерактивный тест', 'testingCenter': 'Центр тестирования', 'questionCount': 'Вопросов'},
@@ -226,6 +262,201 @@ def home_navigation(p):
     return sections
 
 
+def home_section(p, section_id):
+    return next((node for node in p['main'].all('section')
+                 if node.attrs.get('id') == section_id), None)
+
+
+def course_programs(p):
+    section = home_section(p, 'programs')
+    if section is None:
+        raise ValueError(f'{p["path"]}: missing #programs section')
+    heading = next((node for node in section.all('h2')), None)
+    if heading is None:
+        raise ValueError(f'{p["path"]}: missing #programs heading')
+    programs = []
+    for card in (node for node in section.all('div') if node.has('pricing__card')):
+        name_node = next((node for node in card.all('h3')), None)
+        description_node = next((node for node in card.all('p')
+                                 if node.has('pricing__tagline')), None)
+        if name_node is None:
+            raise ValueError(f'{p["path"]}: program card missing its name')
+        name = name_node.text()
+        program = {'name': name}
+        if description_node is not None and description_node.text():
+            program['description'] = description_node.text()
+
+        lower_name = name.lower()
+        if 'груп' in lower_name:
+            program['format'] = 'group'
+        elif 'індивід' in lower_name or 'индивиду' in lower_name:
+            program['format'] = 'individual'
+        elif 'парн' in lower_name:
+            program['format'] = 'pair'
+
+        list_node = next((node for node in card.all('ul')
+                          if node.has('pricing__list')), None)
+        details = [node.text() for node in list_node.all('li')] if list_node else []
+        price_node = next((node for node in card.all('div')
+                           if node.has('pricing__prices')), None)
+        price_lines = [node.text() for node in price_node.all('p')] if price_node else []
+        options = []
+        for line in price_lines:
+            amount_match = re.search(r'(\d+(?:[.,]\d+)?)\s*(зл|zł)', line, re.I)
+            if amount_match is None:
+                continue
+            mode = re.search(r'(онлайн|офлайн)', line, re.I)
+            if mode is None:
+                continue
+            numeric_price = float(amount_match.group(1).replace(',', '.'))
+            option = {
+                'mode': 'online' if mode.group(1).lower() == 'онлайн' else 'offline',
+                'price': int(numeric_price) if numeric_price.is_integer() else numeric_price,
+                'currency': 'PLN',
+                'sourceText': line,
+            }
+            location = re.search(r'\(([^)]+)\)', line)
+            if location:
+                option['location'] = location.group(1)
+            unit = re.search(r'/\s*(.+)$', line)
+            if unit:
+                payment_period = re.search(r'(місяць|месяц)', unit.group(1), re.I)
+                if payment_period:
+                    option['paymentPeriod'] = payment_period.group(1)
+                else:
+                    option['priceBasis'] = unit.group(1).strip()
+            options.append(option)
+        if options:
+            program['deliveryOptions'] = options
+
+        duration_source = details + price_lines
+        duration = next((match for text in duration_source
+                         if (match := re.search(r'\b(\d+)\s*(?:хвилин(?:и)?|хв|минут(?:ы)?|мин)\b', text, re.I))), None)
+        if duration:
+            program['lessonDurationMinutes'] = int(duration.group(1))
+
+        group_size = next((text for text in details if re.search(
+            r'(?:\d+\s*[–-]\s*\d+\s*(?:людей|человек)|\d+\s+(?:людини|человек|человека|людей)|1\s+на\s+1)',
+            text, re.I)), None)
+        if group_size:
+            program['groupSize'] = group_size
+        additional = [text for text in details
+                      if text != group_size and not re.search(
+                          r'\b\d+\s*(?:хвилин(?:и)?|хв|минут(?:ы)?|мин)\b', text, re.I)]
+        note = next((node.text() for node in card.all('p')
+                     if node.has('pricing__note') and node.text()), None)
+        if note:
+            additional.append(note)
+        if additional:
+            program['additionalConditions'] = additional
+        programs.append(program)
+    return {
+        'coursePrograms': {
+            'title': heading.text(),
+            'url': p['canonical'] + '#programs',
+            'programs': programs,
+        }
+    }
+
+
+def learning_process(p):
+    section = home_section(p, 'how')
+    if section is None:
+        raise ValueError(f'{p["path"]}: missing #how section')
+    heading = next((node for node in section.all('h2')), None)
+    if heading is None:
+        raise ValueError(f'{p["path"]}: missing #how heading')
+    steps = []
+    for index, article in enumerate(section.all('article'), 1):
+        title = next((node for node in article.all('h3')
+                      if node.has('step__title')), None)
+        description = next((node for node in article.all('p')
+                            if node.has('step__text')), None)
+        if title is None or description is None:
+            continue
+        number = next((node.text() for node in article.all('div')
+                       if node.has('step__number')), '')
+        position_match = re.search(r'\d+', number)
+        step = {
+            'position': int(position_match.group()) if position_match else index,
+            'title': title.text(),
+            'description': description.text(),
+        }
+        link = next((node for node in article.all('a') if node.attrs.get('href')), None)
+        if link is not None:
+            step['url'] = absolute(link.attrs['href'], p['canonical'])
+        steps.append(step)
+    if len(steps) != 5:
+        raise ValueError(f'{p["path"]}: expected 5 learning stages, found {len(steps)}')
+    return {
+        'learningProcess': {
+            'title': heading.text(),
+            'url': p['canonical'] + '#how',
+            'steps': steps,
+        }
+    }
+
+
+def trust_brands(p):
+    section = next((node for node in p['main'].all('section')
+                    if node.attrs.get('id') == 'trust'), None)
+    if section is None:
+        raise ValueError(f'{p["path"]}: missing home trust section')
+    heading = next((node for node in section.all('h2')), None)
+    if heading is None:
+        raise ValueError(f'{p["path"]}: missing home trust heading')
+    result = {
+        'title': heading.text(),
+        'url': p['canonical'] + '#trust',
+        'companies': [],
+    }
+    description = next((node for node in section.all('p')
+                        if node.has('trust-brand__intro')), None)
+    if description is not None and description.text():
+        result['description'] = description.text()
+    for item in section.all('li'):
+        if not item.has('trust-brand'):
+            continue
+        name = next((node for node in item.all('span')
+                     if node.has('trust-brand__name')), None)
+        slug = item.attrs.get('data-brand')
+        if name is None or slug not in TRUST_CATEGORIES[p['lang']]:
+            raise ValueError(f'{p["path"]}: invalid trust brand data ({slug!r})')
+        company = {
+            'name': name.text(),
+            'category': TRUST_CATEGORIES[p['lang']][slug],
+        }
+        link = next((node for node in item.all('a') if node.attrs.get('href')), None)
+        if link is not None:
+            company['url'] = link.attrs['href']
+        result['companies'].append(company)
+    if len(result['companies']) != 20:
+        raise ValueError(f'{p["path"]}: expected 20 trust brands, found {len(result["companies"])}')
+    return {'trustBrands': result}
+
+
+def home_content(p):
+    return {
+        **course_programs(p),
+        **learning_process(p),
+        **trust_brands(p),
+    }
+
+
+def home_section_links(p):
+    if p['canonical'] not in (BASE + '/', BASE + '/ru/'):
+        return []
+    links = []
+    for section_id in ('programs', 'trust', 'how'):
+        section = next((node for node in p['main'].all('section')
+                        if node.attrs.get('id') == section_id), None)
+        heading = next((node for node in section.all('h2')), None) if section else None
+        if heading is not None:
+            links.append({'title': heading.text(),
+                          'url': p['canonical'] + '#' + section_id})
+    return links
+
+
 def outputs():
     pages=discover(); out={}; catalog=[]
     navigation = {p['canonical']: home_navigation(p) for p in pages}
@@ -260,7 +491,8 @@ def outputs():
                         **{key: p['article'][key] for key in ARTICLE_FIELDS if key in p['article']}, **learning,
                         **article_details,
                         **(p['testing'] or {}),
-                        **({'homeNavigation': navigation[p['canonical']]} if navigation[p['canonical']] else {})})
+                        **({'homeNavigation': navigation[p['canonical']]} if navigation[p['canonical']] else {}),
+                        **(home_content(p) if p['canonical'] in (BASE + '/', BASE + '/ru/') else {})})
     llms='# Expres Polish\n\n> Polish language school in Wrocław and online. Website languages: Ukrainian and Russian.\n\nCanonical HTML pages are the source of truth. Markdown preserves their language and public text; navigation, forms and interactive controls are omitted. Course enrolment is not exam registration.\n\n'
     for lang,label in [('uk','Українською'),('ru','На русском')]:
         llms+='## '+label+'\n\n'
@@ -279,6 +511,8 @@ def outputs():
             article_info.extend(learning_summary(p, learning_metadata(p)))
             article_info.extend(f'[{section["title"]}]({section["url"]})'
                                 for section in navigation[p['canonical']])
+            article_info.extend(f'[{section["title"]}]({section["url"]})'
+                                for section in home_section_links(p))
             suffix = ' (' + ', '.join(article_info) + ')' if article_info else ''
             if launch := launch_locales.get(p['canonical']):
                 title, description = launch['llms_description'].split(': ', 1)

@@ -18,7 +18,7 @@
         "ru": "https://expres-polish.pl/ru/",
         "x-default": "https://expres-polish.pl/"
       },
-      "content_sha256": "64a691e494ed08c51951ee77807641ede3cdfe53070163584912ff8944d62dc6",
+      "content_sha256": "82f8f4adde48ac28081696fb6755bb398dea71a94326f4e6c278def60ba2f810",
       "homeNavigation": [
         {
           "title": "Наші викладачі",
@@ -76,7 +76,227 @@
             }
           ]
         }
-      ]
+      ],
+      "coursePrograms": {
+        "title": "Курси польської мови — програми і ціни",
+        "url": "https://expres-polish.pl/#programs",
+        "programs": [
+          {
+            "name": "Групові заняття",
+            "description": "Для тих, хто хоче регулярно практикувати польську та навчатися у невеликій групі.",
+            "format": "group",
+            "deliveryOptions": [
+              {
+                "mode": "online",
+                "price": 399,
+                "currency": "PLN",
+                "sourceText": "Онлайн — 399 зл / місяць",
+                "paymentPeriod": "місяць"
+              },
+              {
+                "mode": "offline",
+                "price": 430,
+                "currency": "PLN",
+                "sourceText": "Офлайн (Вроцлав) — 430 зл / місяць",
+                "location": "Вроцлав",
+                "paymentPeriod": "місяць"
+              }
+            ],
+            "lessonDurationMinutes": 90,
+            "groupSize": "3–6 людей у групі",
+            "additionalConditions": [
+              "2 рази на тиждень",
+              "Рівні A1–B2",
+              "Розмовна практика та підтримка",
+              "Знижка при оплаті за курс"
+            ]
+          },
+          {
+            "name": "Індивідуальні заняття",
+            "description": "Персональна програма під ваш рівень, графік та конкретну ціль.",
+            "format": "individual",
+            "deliveryOptions": [
+              {
+                "mode": "online",
+                "price": 90,
+                "currency": "PLN",
+                "sourceText": "Онлайн — 90 зл / 60 хв",
+                "priceBasis": "60 хв"
+              },
+              {
+                "mode": "offline",
+                "price": 105,
+                "currency": "PLN",
+                "sourceText": "Офлайн (Вроцлав) — 105 зл / 60 хв",
+                "location": "Вроцлав",
+                "priceBasis": "60 хв"
+              }
+            ],
+            "lessonDurationMinutes": 60,
+            "groupSize": "1 на 1 з викладачем",
+            "additionalConditions": [
+              "Гнучкий графік",
+              "Програма під ваші потреби",
+              "Польська для життя, роботи та іспитів"
+            ]
+          },
+          {
+            "name": "Парні заняття",
+            "description": "Формат для двох студентів, які хочуть навчатися разом.",
+            "format": "pair",
+            "deliveryOptions": [
+              {
+                "mode": "online",
+                "price": 120,
+                "currency": "PLN",
+                "sourceText": "Онлайн — 120 зл / 60 хв за 2 людей",
+                "priceBasis": "60 хв за 2 людей"
+              },
+              {
+                "mode": "offline",
+                "price": 140,
+                "currency": "PLN",
+                "sourceText": "Офлайн (Вроцлав) — 140 зл / 60 хв за 2 людей",
+                "location": "Вроцлав",
+                "priceBasis": "60 хв за 2 людей"
+              }
+            ],
+            "lessonDurationMinutes": 60,
+            "groupSize": "2 людини",
+            "additionalConditions": [
+              "Спільний темп навчання",
+              "Гнучкий графік",
+              "Більше практики, ніж у великій групі"
+            ]
+          }
+        ]
+      },
+      "learningProcess": {
+        "title": "Як проходить навчання в Expres Polish",
+        "url": "https://expres-polish.pl/#how",
+        "steps": [
+          {
+            "position": 1,
+            "title": "Заявка",
+            "description": "Залиште контакти у формі або зв’яжіться зі школою. Ми уточнимо вашу мету, зручний графік і формат занять та обговоримо, з чого почати.",
+            "url": "https://expres-polish.pl/#cta"
+          },
+          {
+            "position": 2,
+            "title": "Визначення рівня та підбір групи",
+            "description": "Оцініть свій рівень A1–B2 за допомогою онлайн-тесту. Під час консультації допоможемо підібрати групу, парні або індивідуальні заняття: онлайн чи офлайн у Вроцлаві.",
+            "url": "https://expres-polish.pl/testuvannia/vyznachennia-rivnia/"
+          },
+          {
+            "position": 3,
+            "title": "Підбір програми",
+            "description": "Обираємо програму відповідно до вашої мети: загальна польська для життя й роботи, персональна програма або підготовка до державного B1 чи TELC.",
+            "url": "https://expres-polish.pl/#programs"
+          },
+          {
+            "position": 4,
+            "title": "Навчання",
+            "description": "Живі заняття з викладачем, розмовна практика, speaking clubs, зрозумілі пояснення граматики, навчальні матеріали та домашні завдання. Поступово переносимо знання в реальні ситуації."
+          },
+          {
+            "position": 5,
+            "title": "Результат і підтримка",
+            "description": "Працюємо над вашою метою: спілкуванням у побуті, роботою або підготовкою до іспиту. Після курсу можна звернутися до школи за порадою щодо подальшої практики та наступного етапу навчання.",
+            "url": "https://expres-polish.pl/#location"
+          }
+        ]
+      },
+      "trustBrands": {
+        "title": "Нам довіряють",
+        "url": "https://expres-polish.pl/#trust",
+        "companies": [
+          {
+            "name": "Lidl",
+            "category": "Роздрібна торгівля"
+          },
+          {
+            "name": "Biedronka",
+            "category": "Роздрібна торгівля"
+          },
+          {
+            "name": "Kaufland",
+            "category": "Роздрібна торгівля"
+          },
+          {
+            "name": "Carrefour",
+            "category": "Роздрібна торгівля"
+          },
+          {
+            "name": "Żabka",
+            "category": "Роздрібна торгівля"
+          },
+          {
+            "name": "Amazon",
+            "category": "Електронна комерція"
+          },
+          {
+            "name": "Bolt",
+            "category": "Міська мобільність"
+          },
+          {
+            "name": "Uber",
+            "category": "Міська мобільність"
+          },
+          {
+            "name": "Uber Eats",
+            "category": "Доставка їжі"
+          },
+          {
+            "name": "Glovo",
+            "category": "Доставка їжі"
+          },
+          {
+            "name": "Нова пошта",
+            "category": "Поштова та кур’єрська логістика"
+          },
+          {
+            "name": "Nestlé",
+            "category": "Харчові продукти та напої"
+          },
+          {
+            "name": "LG Energy Solution",
+            "category": "Акумуляторні системи та енергетика"
+          },
+          {
+            "name": "EPAM",
+            "category": "ІТ-послуги та розробка програмного забезпечення"
+          },
+          {
+            "name": "SoftServe",
+            "category": "ІТ-послуги та розробка програмного забезпечення"
+          },
+          {
+            "name": "Raccoon SEO Studio",
+            "category": "SEO та digital-маркетинг",
+            "url": "https://raccoon-studio.com.ua/"
+          },
+          {
+            "name": "Laser Tech Service",
+            "category": "Сервіс косметологічного обладнання",
+            "url": "https://lasertechservice.pl/"
+          },
+          {
+            "name": "LTS Market",
+            "category": "Продаж косметологічного обладнання",
+            "url": "https://ltsmarket.pl/"
+          },
+          {
+            "name": "VELORA Studio",
+            "category": "Косметологічні послуги",
+            "url": "https://velora-studio.pl/"
+          },
+          {
+            "name": "Gloss Garage",
+            "category": "Автомобільний сервіс",
+            "url": "https://gg-pdr.pl/"
+          }
+        ]
+      }
     },
     {
       "url": "https://expres-polish.pl/blog/",
@@ -951,7 +1171,7 @@
         "ru": "https://expres-polish.pl/ru/",
         "x-default": "https://expres-polish.pl/"
       },
-      "content_sha256": "1ae3db1a1de671171770740dba68364bf887e85f062821093ff8ebeb55950705",
+      "content_sha256": "529d9aebd43b083706b69745b660e6da51b7709cd5072ff0b3f2e5f6ce1b9195",
       "homeNavigation": [
         {
           "title": "Наши преподаватели",
@@ -1009,7 +1229,227 @@
             }
           ]
         }
-      ]
+      ],
+      "coursePrograms": {
+        "title": "Курсы польского языка — программы и цены",
+        "url": "https://expres-polish.pl/ru/#programs",
+        "programs": [
+          {
+            "name": "Групповые занятия",
+            "description": "Для тех, кто хочет регулярно практиковать польский и заниматься в небольшой группе.",
+            "format": "group",
+            "deliveryOptions": [
+              {
+                "mode": "online",
+                "price": 399,
+                "currency": "PLN",
+                "sourceText": "Онлайн — 399 зл / месяц",
+                "paymentPeriod": "месяц"
+              },
+              {
+                "mode": "offline",
+                "price": 430,
+                "currency": "PLN",
+                "sourceText": "Офлайн (Вроцлав) — 430 зл / месяц",
+                "location": "Вроцлав",
+                "paymentPeriod": "месяц"
+              }
+            ],
+            "lessonDurationMinutes": 90,
+            "groupSize": "3–6 человек в группе",
+            "additionalConditions": [
+              "2 раза в неделю",
+              "Уровни A1–B2",
+              "Разговорная практика и поддержка",
+              "Скидка при оплате за курс"
+            ]
+          },
+          {
+            "name": "Индивидуальные занятия",
+            "description": "Персональная программа под ваш уровень, график и конкретную цель.",
+            "format": "individual",
+            "deliveryOptions": [
+              {
+                "mode": "online",
+                "price": 90,
+                "currency": "PLN",
+                "sourceText": "Онлайн — 90 зл / 60 мин",
+                "priceBasis": "60 мин"
+              },
+              {
+                "mode": "offline",
+                "price": 105,
+                "currency": "PLN",
+                "sourceText": "Офлайн (Вроцлав) — 105 зл / 60 мин",
+                "location": "Вроцлав",
+                "priceBasis": "60 мин"
+              }
+            ],
+            "lessonDurationMinutes": 60,
+            "groupSize": "1 на 1 с преподавателем",
+            "additionalConditions": [
+              "Гибкий график",
+              "Программа под ваши задачи",
+              "Польский для жизни, работы и экзаменов"
+            ]
+          },
+          {
+            "name": "Парные занятия",
+            "description": "Формат для двух студентов, которые хотят заниматься вместе.",
+            "format": "pair",
+            "deliveryOptions": [
+              {
+                "mode": "online",
+                "price": 120,
+                "currency": "PLN",
+                "sourceText": "Онлайн — 120 зл / 60 мин за 2 человек",
+                "priceBasis": "60 мин за 2 человек"
+              },
+              {
+                "mode": "offline",
+                "price": 140,
+                "currency": "PLN",
+                "sourceText": "Офлайн (Вроцлав) — 140 зл / 60 мин за 2 человек",
+                "location": "Вроцлав",
+                "priceBasis": "60 мин за 2 человек"
+              }
+            ],
+            "lessonDurationMinutes": 60,
+            "groupSize": "2 человека",
+            "additionalConditions": [
+              "Общий темп обучения",
+              "Гибкий график",
+              "Больше практики, чем в большой группе"
+            ]
+          }
+        ]
+      },
+      "learningProcess": {
+        "title": "Как проходит обучение в Expres Polish",
+        "url": "https://expres-polish.pl/ru/#how",
+        "steps": [
+          {
+            "position": 1,
+            "title": "Заявка",
+            "description": "Оставьте контакты в форме или свяжитесь со школой. Мы уточним вашу цель, удобный график и формат занятий и обсудим, с чего начать.",
+            "url": "https://expres-polish.pl/ru/#cta"
+          },
+          {
+            "position": 2,
+            "title": "Определение уровня и подбор группы",
+            "description": "Оцените свой уровень A1–B2 с помощью онлайн-теста. На консультации поможем подобрать группу, парные или индивидуальные занятия: онлайн или офлайн во Вроцлаве.",
+            "url": "https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/"
+          },
+          {
+            "position": 3,
+            "title": "Подбор программы",
+            "description": "Выбираем программу в соответствии с вашей целью: общий польский для жизни и работы, персональная программа или подготовка к государственному B1 либо TELC.",
+            "url": "https://expres-polish.pl/ru/#programs"
+          },
+          {
+            "position": 4,
+            "title": "Обучение",
+            "description": "Живые занятия с преподавателем, разговорная практика, speaking clubs, понятные объяснения грамматики, учебные материалы и домашние задания. Постепенно применяем знания в реальных ситуациях."
+          },
+          {
+            "position": 5,
+            "title": "Результат и поддержка",
+            "description": "Работаем над вашей целью: общением в быту, работой или подготовкой к экзамену. После курса можно обратиться в школу за советом о дальнейшей практике и следующем этапе обучения.",
+            "url": "https://expres-polish.pl/ru/#location"
+          }
+        ]
+      },
+      "trustBrands": {
+        "title": "Нам доверяют",
+        "url": "https://expres-polish.pl/ru/#trust",
+        "companies": [
+          {
+            "name": "Lidl",
+            "category": "Розничная торговля"
+          },
+          {
+            "name": "Biedronka",
+            "category": "Розничная торговля"
+          },
+          {
+            "name": "Kaufland",
+            "category": "Розничная торговля"
+          },
+          {
+            "name": "Carrefour",
+            "category": "Розничная торговля"
+          },
+          {
+            "name": "Żabka",
+            "category": "Розничная торговля"
+          },
+          {
+            "name": "Amazon",
+            "category": "Электронная коммерция"
+          },
+          {
+            "name": "Bolt",
+            "category": "Городская мобильность"
+          },
+          {
+            "name": "Uber",
+            "category": "Городская мобильность"
+          },
+          {
+            "name": "Uber Eats",
+            "category": "Доставка еды"
+          },
+          {
+            "name": "Glovo",
+            "category": "Доставка еды"
+          },
+          {
+            "name": "Новая почта",
+            "category": "Почтовая и курьерская логистика"
+          },
+          {
+            "name": "Nestlé",
+            "category": "Продукты питания и напитки"
+          },
+          {
+            "name": "LG Energy Solution",
+            "category": "Аккумуляторные системы и энергетика"
+          },
+          {
+            "name": "EPAM",
+            "category": "ИТ-услуги и разработка программного обеспечения"
+          },
+          {
+            "name": "SoftServe",
+            "category": "ИТ-услуги и разработка программного обеспечения"
+          },
+          {
+            "name": "Raccoon SEO Studio",
+            "category": "SEO и digital-маркетинг",
+            "url": "https://raccoon-studio.com.ua/"
+          },
+          {
+            "name": "Laser Tech Service",
+            "category": "Сервис косметологического оборудования",
+            "url": "https://lasertechservice.pl/"
+          },
+          {
+            "name": "LTS Market",
+            "category": "Продажа косметологического оборудования",
+            "url": "https://ltsmarket.pl/"
+          },
+          {
+            "name": "VELORA Studio",
+            "category": "Косметологические услуги",
+            "url": "https://velora-studio.pl/"
+          },
+          {
+            "name": "Gloss Garage",
+            "category": "Автомобильный сервис",
+            "url": "https://gg-pdr.pl/"
+          }
+        ]
+      }
     },
     {
       "url": "https://expres-polish.pl/ru/blog/",
