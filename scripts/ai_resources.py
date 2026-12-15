@@ -367,18 +367,15 @@ def learning_process(p):
     if heading is None:
         raise ValueError(f'{p["path"]}: missing #how heading')
     steps = []
-    for index, article in enumerate(section.all('article'), 1):
+    for index, article in enumerate(section.all('li'), 1):
         title = next((node for node in article.all('h3')
                       if node.has('step__title')), None)
         description = next((node for node in article.all('p')
                             if node.has('step__text')), None)
         if title is None or description is None:
             continue
-        number = next((node.text() for node in article.all('div')
-                       if node.has('step__number')), '')
-        position_match = re.search(r'\d+', number)
         step = {
-            'position': int(position_match.group()) if position_match else index,
+            'position': index,
             'title': title.text(),
             'description': description.text(),
         }

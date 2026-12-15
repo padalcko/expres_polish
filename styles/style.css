@@ -1853,57 +1853,80 @@ body.modal-open .social-tab { visibility: hidden; }
   .has-social-menu main :is(h1, h2, h3) { overflow-wrap: anywhere; }
 }
 
-/* Homepage trust and learning journey; scoped to the two landing pages. */
-.home-learning__steps > .step {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  min-width: 0;
-  text-align: left;
-  gap: 12px;
-}
-
-.home-learning__steps .step__title,
-.home-learning__steps .step__number {
-  margin: 0;
-}
-
-.home-learning__steps .step__text {
-  margin: 0;
-  line-height: 1.65;
-}
-
-.home-learning__steps .home-section-link {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 8px;
-  margin-top: auto;
-  padding-top: 6px;
-  color: #0a4d8c;
-  font-size: 15px;
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.home-section-link:hover { color: #007b86; }
-.home-section-link:focus-visible { outline: 2px solid #0a4d8c; outline-offset: 4px; }
-
-.home-learning .home-learning__steps {
+/* Responsive learning timeline; isolated to the homepage #how section. */
+.home-learning { background: #f0f9ff; }
+.home-learning .section__title, .home-learning .section__subtitle { text-align: center; }
+.home-learning .section__subtitle { margin-inline: auto; }
+.home-learning__steps {
+  --learning-marker: 48px;
+  position: relative;
+  display: grid;
   grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  max-width: 1120px;
+  margin: 32px auto 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: learning-step;
 }
-.home-learning__steps > .step { padding: 24px; }
-
-@media (min-width: 660px) {
-  .home-learning .home-learning__steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .home-learning__steps > .step { grid-column: span 2; }
-  .home-learning__steps > .step:last-child { grid-column: 2 / span 2; }
+.home-learning__steps::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--learning-marker) / 2 - 1px);
+  top: calc(var(--learning-marker) / 2);
+  bottom: calc(var(--learning-marker) / 2);
+  width: 2px;
+  background: #0a4d8c;
 }
-
-@media (min-width: 1024px) {
-  .home-learning .home-learning__steps { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .home-learning__steps > .step:nth-child(4) { grid-column: 2 / span 2; }
-  .home-learning__steps > .step:last-child { grid-column: 4 / span 2; }
+.home-learning__step {
+  counter-increment: learning-step;
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--learning-marker) minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  column-gap: 18px;
+  align-items: start;
+  min-width: 0;
+}
+.home-learning__step::before {
+  content: counter(learning-step);
+  z-index: 1;
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  display: grid;
+  place-items: center;
+  width: var(--learning-marker);
+  height: var(--learning-marker);
+  border-radius: 50%;
+  color: #fff;
+  background: #00aaa7;
+  font-size: 22px;
+  font-weight: 700;
+}
+.home-learning__step .step__title {
+  grid-column: 2;
+  margin: 0 0 4px;
+  color: #0a3f70;
+  font-size: 20px;
+  line-height: 1.25;
+}
+.home-learning__step .step__text { grid-column: 2; margin: 0; line-height: 1.45; }
+.home-learning__step .step__text a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.home-learning__cta { display: flex; align-items: center; justify-content: center; gap: 40px; margin: 36px auto 0; }
+.home-learning__cta .btn--primary { min-width: 280px; }
+.home-learning__test-link { color: #00a7a4; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.home-learning__test-link:focus-visible, .home-learning__step a:focus-visible { outline: 2px solid #0a4d8c; outline-offset: 4px; }
+@media (min-width: 900px) {
+  .home-learning__steps { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+  .home-learning__steps::before { left: 10%; right: 10%; top: calc(var(--learning-marker) / 2 - 1px); bottom: auto; width: auto; height: 2px; }
+  .home-learning__step { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: var(--learning-marker) minmax(52px, auto) auto; justify-items: center; text-align: center; row-gap: 14px; }
+  .home-learning__step::before { grid-column: 1; grid-row: 1; }
+  .home-learning__step .step__title { grid-column: 1; grid-row: 2; align-self: end; margin: 0; }
+  .home-learning__step .step__text { grid-column: 1; grid-row: 3; }
+}
+@media (max-width: 899px) {
+  .home-learning__cta { flex-direction: column; gap: 20px; }
+  .home-learning__cta .btn--primary { width: 100%; min-width: 0; text-align: center; }
 }
 
 /* Trust: manual navigation, local marks, no third-party dependencies. */
