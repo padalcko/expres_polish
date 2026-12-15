@@ -24,6 +24,12 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## [Як спілкуватися телефоном польською мовою](https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/)
+
+Навчіться телефонувати польською, домовлятися про зустрічі, записуватися до лікаря та спілкуватися з роботодавцями. 60 фраз, діалоги й тест.
+
+[Читати статтю](https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/)
+
 ## [Польські числівники, дати та час](https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/)
 
 Навчіться рахувати польською, розуміти ціни, називати дати, домовлятися про зустрічі та повідомляти час. Закріпіть знання інтерактивним тестом.

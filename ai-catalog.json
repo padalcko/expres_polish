@@ -89,7 +89,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "c2c122356964220cf6fc93775a29998ad28578e13aaafe47b8a36c4168cb928f"
+      "content_sha256": "e6eb6aae374cbf4b69229e0d04315465e37bf48dce30cbcf4c238aff140b33d4"
     },
     {
       "url": "https://expres-polish.pl/blog/100-polskykh-diiesliv/",
@@ -697,6 +697,38 @@
       "interactiveQuiz": true
     },
     {
+      "url": "https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/",
+      "markdown": "https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/index.md",
+      "language": "uk",
+      "title": "Як спілкуватися телефоном польською мовою: 60 корисних фраз, діалоги та тест",
+      "description": "Навчіться спілкуватися телефоном польською мовою. 60 корисних фраз, 6 практичних діалогів, типові помилки та безкоштовний інтерактивний тест.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/",
+        "ru": "https://expres-polish.pl/ru/blog/obshchenie-po-telefonu-na-polskom/",
+        "x-default": "https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/"
+      },
+      "content_sha256": "1904ae8053392ecf882510fe9e71ae5be4e76b04b3bd31c03523b3cc0313196a",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
+        "name": "Світлана Загвоздкіна",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/svitlana-zahvozdkina.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15"
+    },
+    {
       "url": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/",
       "markdown": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/index.md",
       "language": "uk",
@@ -990,7 +1022,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "87afd4cb9108f3b07bca760cc4e86d70655040e9151c0bc2f9c9a6d5dc919aff"
+      "content_sha256": "12056e1451e2133fbe982475cf2c436b212b11ed42282994035c57d0a0d00b87"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/100-polskikh-glagolov/",
@@ -1288,6 +1320,38 @@
       },
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/obshchenie-po-telefonu-na-polskom/",
+      "markdown": "https://expres-polish.pl/ru/blog/obshchenie-po-telefonu-na-polskom/index.md",
+      "language": "ru",
+      "title": "Как разговаривать по телефону на польском языке: 60 полезных фраз, диалоги и тест",
+      "description": "Научитесь разговаривать по телефону на польском языке. 60 полезных фраз, 6 практических диалогов, типичные ошибки и бесплатный интерактивный тест.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/",
+        "ru": "https://expres-polish.pl/ru/blog/obshchenie-po-telefonu-na-polskom/",
+        "x-default": "https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/"
+      },
+      "content_sha256": "e8be95aa18579f52f1399cd05f42fa5cb4010b2428d2f8e44e4be040add18aca",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
+        "name": "Светлана Загвоздкина",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/svitlana-zahvozdkina.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/onlain-testy-polskogo-yazyka/",
@@ -1833,9 +1897,31 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "bcf7d34b06e742577e13e21d98627c91f589ee31f9deb649091373446998da80",
+      "content_sha256": "f42a6b24a255e39dda36a99468feddaca5debc5b3f436f116e894ae23c790c11",
       "bankQuestionCount": 320,
       "tests": [
+        {
+          "id": "polish-phone-conversations",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/phone-conversations-data.js",
+          "title": "Телефонные разговоры на польском языке",
+          "description": "Проверьте знание польских фраз для телефонных разговоров, записи к врачу, общения с работодателем и повседневных ситуаций.",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-polish-phone-conversations",
+          "article": "https://expres-polish.pl/ru/blog/obshchenie-po-telefonu-na-polskom/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 10,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A1–B1"
+        },
         {
           "id": "polish-numbers-dates-time-a0-a2",
           "status": "available",
@@ -2191,9 +2277,31 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "861caea36f6402ed5aa15bb945f5ba3e4b951ced09733ab715bc8d911643da39",
+      "content_sha256": "b25021c38857b8213de2172887abc246799a7b175dec621c18fdf6253a99078a",
       "bankQuestionCount": 320,
       "tests": [
+        {
+          "id": "polish-phone-conversations",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/phone-conversations-data.js",
+          "title": "Телефонні розмови польською мовою",
+          "description": "Перевірте знання польських фраз для телефонних розмов, запису до лікаря, спілкування з роботодавцем та повсякденних ситуацій.",
+          "url": "https://expres-polish.pl/testuvannia/#topic-polish-phone-conversations",
+          "article": "https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 10,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A1–B1"
+        },
         {
           "id": "polish-numbers-dates-time-a0-a2",
           "status": "available",
