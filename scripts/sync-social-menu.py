@@ -5,8 +5,17 @@ Run after generating public pages; --check is CI-safe.
 from pathlib import Path
 import re
 import sys
+import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
+SITEMAP = ET.parse(ROOT / 'sitemap.xml').getroot()
+LANGUAGE_ROUTES = {}
+for group in SITEMAP.findall('{*}url'):
+    alternates = {node.attrib.get('hreflang'): node.attrib.get('href')
+                  for node in group.findall('{*}link') if node.attrib.get('hreflang') in {'uk', 'ru'}}
+    if set(alternates) == {'uk', 'ru'}:
+        LANGUAGE_ROUTES[alternates['uk'].replace('https://expres-polish.pl', '')] = alternates['ru'].replace('https://expres-polish.pl', '')
+        LANGUAGE_ROUTES[alternates['ru'].replace('https://expres-polish.pl', '')] = alternates['uk'].replace('https://expres-polish.pl', '')
 MENU = re.compile(r'<aside class="social-tab"[^>]*>.*?</aside>', re.S)
 HEADER = re.compile(r'<header class="header"[^>]*>.*?</header>', re.S)
 NAV = re.compile(r'(<nav class="(?:header__nav|mobile-nav)"[^>]*>)(.*?)(</nav>)', re.S)
@@ -27,7 +36,7 @@ def active_href(header):
     return None
 
 
-def sync_header(current, source):
+def sync_header(current, source, current_route):
     if not HEADER.search(current):
         return current
     current_header = HEADER.search(current).group()
@@ -40,6 +49,13 @@ def sync_header(current, source):
         if switcher_index < len(switchers):
             result = switchers[switcher_index]
             switcher_index += 1
+            destination = LANGUAGE_ROUTES.get(current_route)
+            if destination:
+                targets = ({'uk': current_route, 'ru': destination} if destination.startswith('/ru/')
+                           else {'ru': current_route, 'uk': destination})
+                for target_lang, target_url in targets.items():
+                    result = re.sub(r'(<a\b(?=[^>]*\blang="' + target_lang + r'")[^>]*\bhref=")[^"]*(")',
+                                    lambda m, url=target_url: m.group(1) + url + m.group(2), result)
             return result
         return _[0]
 
@@ -75,7 +91,9 @@ for path in sorted(ROOT.rglob('*.html')):
     if len(menus) > 1:
         issues.append(str(path.relative_to(ROOT)) + ': duplicate social menus')
         continue
-    updated = sync_header(original, header)
+    route_path = path.relative_to(ROOT).parent.as_posix()
+    current_route = '/' if route_path == '.' else '/' + route_path + '/'
+    updated = sync_header(original, header, current_route)
     if menus:
         updated = MENU.sub(lambda _: component, updated, count=1)
     else:
