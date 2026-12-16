@@ -272,6 +272,18 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/telc-polskij/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/telc-polskyi/" />
   </url>
+  <url>
+    <loc>https://expres-polish.pl/programy-ta-tsiny/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/programy-ta-tsiny/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/programmy-i-ceny/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/programy-ta-tsiny/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/programmy-i-ceny/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/programy-ta-tsiny/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/programmy-i-ceny/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/programy-ta-tsiny/" />
+  </url>
   <!-- TEST CENTER START -->
   <url>
     <loc>https://expres-polish.pl/testuvannia/</loc>
@@ -346,6 +358,20 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/polska-mova-v-mahazyni/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-mahazyni/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-v-mahazyni/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-mahazyni/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-v-mahazyni/" />
   </url>
   <url>
     <loc>https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/</loc>

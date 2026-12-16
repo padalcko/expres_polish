@@ -10,6 +10,9 @@ Language versions: [uk](https://expres-polish.pl/blog/onlain-testy-polskoi-movy/
 
 Издатель: Expres Polish
 
+Категория: Новости школы
+Category ID: `school-news`
+
 Обновлено: 2026-12-07
 
 Автор: [Команда школы польского языка Expres Polish](https://expres-polish.pl/ru/)

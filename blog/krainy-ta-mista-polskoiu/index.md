@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/)
 
 Видавець: Expres Polish
 
+Категорія: Лексика та граматика
+Category ID: `vocabulary-grammar`
+
 Оновлено: 2026-11-25
 
 Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)

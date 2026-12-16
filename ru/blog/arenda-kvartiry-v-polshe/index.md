@@ -1,6 +1,6 @@
 # Как снять квартиру в Польше: польская лексика, вопросы и диалоги
 
-Уровень: A1–A2 · Категория: Практический польский язык · Интерактивный тест · Центр тестирования: https://expres-polish.pl/ru/testirovanie/
+Уровень: A1–A2 · Категория: Польский для жизни · Интерактивный тест · Центр тестирования: https://expres-polish.pl/ru/testirovanie/
 
 Источник HTML: https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/
 
@@ -13,6 +13,9 @@ Language versions: [uk](https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi
 Автор (@id): `https://expres-polish.pl/#person-nikola`
 
 Издатель: Expres Polish
+
+Категория: Польский для жизни
+Category ID: `everyday-polish`
 
 Обновлено: 2026-12-08
 

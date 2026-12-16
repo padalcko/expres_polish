@@ -17,6 +17,22 @@
 .blog-page .blog-motivation p:last-child { margin-bottom:0; }
 .blog-page .blog-motivation .blog-badge { display:inline-block; vertical-align:baseline; }
 .blog-page .blog-motivation__challenge { color:#0a4d8c; font-size:18px; }
+.blog-page .blog-filters { margin:0 0 28px; min-width:0; }
+.blog-page .blog-filters > h2 { margin:0 0 8px; color:#0a4d8c; font-family:"Nunito",sans-serif; font-size:24px; line-height:1.3; }
+.blog-page .blog-filters > p { margin:0 0 16px; color:#4b5563; }
+.blog-page .blog-filter-chips { display:flex; flex-wrap:wrap; gap:8px; max-width:100%; }
+.blog-page .blog-filter-chip { display:inline-flex; align-items:center; justify-content:center; gap:7px; min-height:44px; max-width:100%; padding:8px 14px; border:1px solid #cbd5e1; border-radius:999px; background:#fff; color:#0a4d8c; font-size:14px; font-weight:600; line-height:1.35; text-align:left; overflow-wrap:anywhere; cursor:pointer; transition:background-color .18s ease,border-color .18s ease,color .18s ease; }
+.blog-page .blog-filter-chip:hover { border-color:#00b8c8; background:#f0fcfd; }
+.blog-page .blog-filter-chip.is-active { border-color:#0a4d8c; background:#0a4d8c; color:#fff; }
+.blog-page .blog-filter-chip__count { padding-left:7px; border-left:1px solid currentColor; font-variant-numeric:tabular-nums; }
+.blog-page .blog-filter-results { display:flex; align-items:center; flex-wrap:wrap; gap:4px 14px; min-height:44px; margin-top:8px; color:#4b5563; font-size:14px; }
+.blog-page .blog-filter-results p { margin:0; }
+.blog-page .blog-filter-reset { min-height:44px; padding:4px 0; border:0; background:transparent; color:#0a4d8c; font-size:14px; font-weight:600; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
+.blog-page .blog-filter-empty { margin:4px 0 0; padding:16px; border-radius:12px; background:#e6f8f8; color:#1a1a1a; }
+.blog-page .blog-filter-empty p { margin:0 0 8px; }
+.blog-page .blog-filter-empty p:last-of-type { margin-bottom:12px; }
+.blog-page .blog-filter-empty[hidden], .blog-page .blog-filter-results [hidden], .blog-page .blog-card[hidden] { display:none !important; }
+@media (prefers-reduced-motion:reduce) { .blog-page .blog-filter-chip { transition:none; } }
 @media (min-width:768px) { .blog-page .blog-motivation { padding:28px 32px; } }
 .blog-page .blog-grid { grid-template-columns:minmax(0,1fr); }
 .blog-page .blog-card { display:flex; flex-direction:column; min-width:0; padding:24px; }

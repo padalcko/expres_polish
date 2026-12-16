@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/
 
 Видавець: Expres Polish
 
+Категорія: Розмовна польська
+Category ID: `spoken-polish`
+
 Оновлено: 2026-11-26
 
 Автор: [Нікола](https://expres-polish.pl/nasha-komanda/#person-nikola)

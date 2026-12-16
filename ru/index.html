@@ -293,6 +293,7 @@
         <nav class="header__nav" aria-label="Главная навигация">
           <a href="/ru/" aria-current="page"> Главная </a>
 
+          <a href="/ru/programmy-i-ceny/"> Программы и цены </a>
           <a href="/ru/nasha-komanda/"> Учителя </a>
 
           <a href="/ru/ekzameny/"> Экзамены </a>
@@ -333,7 +334,8 @@
       <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация">
         <a href="/ru/" aria-current="page"> Главная </a>
 
-        <a href="/ru/nasha-komanda/"> Учителя </a>
+        <a href="/ru/programmy-i-ceny/"> Программы и цены </a>
+          <a href="/ru/nasha-komanda/"> Учителя </a>
 
         <a href="/ru/ekzameny/"> Экзамены </a>
 
@@ -723,13 +725,15 @@
 
               <p class="pricing__note">Скидка при оплате за курс</p>
 
-              <button
-                class="btn btn--primary open-modal"
-                type="button"
-                data-program="Групповые занятия"
-              >
-                Записаться на консультацию
-              </button>
+              <div class="pricing__action">
+                <button
+                  class="btn btn--primary open-modal"
+                  type="button"
+                  data-program="Групповые занятия"
+                >
+                  Записаться на консультацию
+                </button>
+              </div>
             </div>
 
             <!-- INDIVIDUAL -->
@@ -755,13 +759,15 @@
                 <p>Офлайн (Вроцлав) — 105 зл / 60 мин</p>
               </div>
 
-              <button
-                class="btn btn--primary open-modal"
-                type="button"
-                data-program="Индивидуальные занятия"
-              >
-                Записаться на консультацию
-              </button>
+              <div class="pricing__action">
+                <button
+                  class="btn btn--primary open-modal"
+                  type="button"
+                  data-program="Индивидуальные занятия"
+                >
+                  Записаться на консультацию
+                </button>
+              </div>
             </div>
 
             <!-- PAIR -->
@@ -786,13 +792,15 @@
                 <p>Офлайн (Вроцлав) — 140 зл / 60 мин за 2 человек</p>
               </div>
 
-              <button
-                class="btn btn--primary open-modal"
-                type="button"
-                data-program="Парные занятия"
-              >
-                Записаться на консультацию
-              </button>
+              <div class="pricing__action">
+                <button
+                  class="btn btn--primary open-modal"
+                  type="button"
+                  data-program="Парные занятия"
+                >
+                  Записаться на консультацию
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -1040,32 +1048,16 @@
 
             <input type="hidden" name="program" id="modalProgram" value="" />
 
-            <input type="text" name="name" placeholder="Ваше имя" required />
+            <input name="name" placeholder="Ваше имя" type="text" autocomplete="name" required>
 
             <input
-              type="tel"
               name="phone"
               placeholder="Телефон или WhatsApp"
-              required
-            />
+            / type="tel" autocomplete="tel" required>
 
-            <input type="email" name="email" placeholder="Email" required />
+            <input name="email" placeholder="Email" type="email" autocomplete="email">
 
-            <select name="level">
-              <option value="">Уровень польского</option>
 
-              <option value="A0">С нуля</option>
-
-              <option value="A1">A1</option>
-
-              <option value="A2">A2</option>
-
-              <option value="B1">B1</option>
-
-              <option value="B2">B2</option>
-
-              <option value="unknown">Не знаю</option>
-            </select>
 
             <button type="submit" class="btn btn--primary">Отправить</button>
 
@@ -1363,73 +1355,35 @@
               <label for="name"> Имя </label>
 
               <input
-                type="text"
                 id="name"
                 name="name"
                 placeholder="Ваше имя"
-                required
-              />
+              / type="text" autocomplete="name" required>
             </div>
 
             <div class="form__field">
               <label for="phone"> Телефон или WhatsApp </label>
 
               <input
-                type="tel"
                 id="phone"
                 name="phone"
                 placeholder="+48 ..."
-                required
-              />
+              / type="tel" autocomplete="tel" required>
             </div>
 
             <div class="form__field">
               <label for="email"> Email </label>
 
               <input
-                type="email"
                 id="email"
                 name="email"
                 placeholder="your@email.com"
-                required
-              />
+              / type="email" autocomplete="email">
             </div>
 
-            <div class="form__field">
-              <label for="level"> Уровень польского </label>
 
-              <select id="level" name="level">
-                <option value="">Выберите уровень</option>
 
-                <option value="A0">С нуля</option>
 
-                <option value="A1">A1</option>
-
-                <option value="A2">A2</option>
-
-                <option value="B1">B1</option>
-
-                <option value="B2">B2</option>
-
-                <option value="unknown">Не знаю</option>
-              </select>
-            </div>
-
-            <div class="form__field">
-              <label for="goal"> Ваша цель </label>
-
-              <select id="goal" name="goal">
-                <option value="">Выберите вариант</option>
-
-                <option value="work">Для работы</option>
-
-                <option value="life">Для жизни в Польше</option>
-
-                <option value="exam">Подготовка к экзамену B1</option>
-
-                <option value="other">Другое</option>
-              </select>
-            </div>
 
             <button type="submit" class="btn btn--primary form__btn">
               Отправить заявку

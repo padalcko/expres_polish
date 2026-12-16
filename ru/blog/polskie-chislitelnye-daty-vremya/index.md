@@ -1,6 +1,6 @@
 # Польские числительные, даты и время: полное практическое руководство
 
-Уровень: A0–A2 · Категория: Практический польский язык · Интерактивный тест · Вопросов: 30 · Центр тестирования: https://expres-polish.pl/ru/testirovanie/
+Уровень: A0–A2 · Категория: Лексика и грамматика · Интерактивный тест · Вопросов: 30 · Центр тестирования: https://expres-polish.pl/ru/testirovanie/
 
 Источник HTML: https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/
 
@@ -13,6 +13,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-chyslivnyky-daty-ch
 Автор (@id): `https://expres-polish.pl/#person-daria`
 
 Издатель: Expres Polish
+
+Категория: Лексика и грамматика
+Category ID: `vocabulary-grammar`
 
 Обновлено: 2026-12-14
 

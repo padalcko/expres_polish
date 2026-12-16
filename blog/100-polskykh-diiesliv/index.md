@@ -1,6 +1,6 @@
 # 100 найуживаніших польських дієслів із перекладом та прикладами
 
-Рівень: A1–A2 · Категорія: Практична польська мова · Інтерактивний тест · Запитань: 25 · Центр тестування: https://expres-polish.pl/testuvannia/
+Рівень: A1–A2 · Категорія: Лексика та граматика · Інтерактивний тест · Запитань: 25 · Центр тестування: https://expres-polish.pl/testuvannia/
 
 Джерело HTML: https://expres-polish.pl/blog/100-polskykh-diiesliv/
 
@@ -13,6 +13,9 @@ Language versions: [uk](https://expres-polish.pl/blog/100-polskykh-diiesliv/), [
 Автор (@id): `https://expres-polish.pl/#person-ola`
 
 Видавець: Expres Polish
+
+Категорія: Лексика та граматика
+Category ID: `vocabulary-grammar`
 
 Оновлено: 2026-12-10
 

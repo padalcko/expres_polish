@@ -32,3 +32,11 @@ When an article contains an interactive quiz, the shared blog card generator mus
 - Do not run unrelated audits or expensive browser tests.
 
 Activate the versioned hook in each clone with `git config --local core.hooksPath .githooks`.
+
+## Blog Taxonomy and Filtering Contract
+
+- Use `content/blog/categories.json` for the seven approved category IDs, localized names, icons and order. Store each article's `category_id` in the existing central article catalog or its source record.
+- Approved IDs are `everyday-polish`, `vocabulary-grammar`, `exams-certificates`, `spoken-polish`, `culture-traditions`, `learning-tips` and `school-news`. Every article has one category ID, shared by its UA and RU versions. Unknown IDs must stop generation with the article ID in the error. Do not add categories without explicit user approval.
+- Generate category labels, card attributes, chip counts and article `articleSection` from the category registry and article catalog. Keep category IDs in the static card attributes and generated AI catalog.
+- Determine quiz presence from the article fragment's quiz mount and use the same result for the `Тест 🔥` badge and the independent `with-quiz` filter. Do not maintain a separate quiz list.
+- Keep every article card in static HTML. Filtering may hide cards in the browser, but must not create URLs or alter browser history. Do not display author, publication date or learning level on blog cards.

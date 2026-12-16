@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/b1-chy-telc-2026/), [ru](h
 
 Издатель: Expres Polish
 
+Категория: Экзамены и сертификаты
+Category ID: `exams-certificates`
+
 Обновлено: 2026-10-26
 
 Автор: [Дарья](https://expres-polish.pl/ru/nasha-komanda/#person-daria)

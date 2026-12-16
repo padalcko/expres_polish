@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoy
 
 Видавець: Expres Polish
 
+Категорія: Польська для життя
+Category ID: `everyday-polish`
+
 Оновлено: 2026-11-21
 
 Автор: [Оля](https://expres-polish.pl/nasha-komanda/#person-ola)

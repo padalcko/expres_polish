@@ -346,180 +346,85 @@ HEADER
 ===================================================== -->
 
 <header class="header">
-
-  <div class="container header__inner">
-
-    <a
-      href="/ru/"
-      class="header__logo"
-      aria-label="Expres Polish — на главную"
-    >
-
-      <div class="header__brand">
-
-        <span class="brand__name">
-          Expres Polish
-        </span>
-
-        <span class="brand__tagline">
-          Życie bez granic
-        </span>
-
-      </div>
-
-    </a>
-
-
-    <!-- DESKTOP NAVIGATION -->
-
-    <nav
-      class="header__nav"
-      aria-label="Главная навигация"
-    >
-
-      <a href="/ru/">
-        Главная
-      </a>
-
-      <a href="/ru/ekzameny/"> Экзамены </a>
-
-      <a href="#exam-structure">
-        Структура
-      </a>
-
-      <a href="#preparation">
-        Подготовка
-      </a>
-
-      <a href="#location">
-        Контакты
-      </a>
-
-      <a href="#faq">
-        FAQ
-      </a>
-
-
-      <a href="/ru/blog/"> Блог </a>
-
-      <div
-        class="language-switcher"
-        aria-label="Выбор языка"
-      >
-
+      <div class="container header__inner">
         <a
-          href="/derzhavnyi-ispyt-b1/"
-          lang="uk"
+          href="/ru/"
+          class="header__logo"
+          aria-label="Expres Polish — на главную"
         >
-          UA
+          <div class="header__brand">
+            <span class="brand__name"> Expres Polish </span>
+
+            <span class="brand__tagline"> Życie bez granic </span>
+          </div>
         </a>
 
-        <a
-          href="/ru/gosudarstvennyj-ekzamen-b1/"
-          lang="ru"
-          aria-current="page"
-        >
-          RU
-        </a>
+        <!-- DESKTOP NAV -->
 
+        <nav class="header__nav" aria-label="Главная навигация">
+          <a href="/ru/"> Главная </a>
+
+          <a href="/ru/programmy-i-ceny/"> Программы и цены </a>
+          <a href="/ru/nasha-komanda/"> Учителя </a>
+
+          <a href="/ru/ekzameny/"> Экзамены </a>
+
+          <a href="/ru/blog/"> Блог </a>
+
+          <a href="/ru/kontakty/"> Контакты </a>
+
+          <div class="language-switcher" aria-label="Выбор языка">
+            <a href="/" lang="uk"> UA </a>
+
+            <a href="/ru/" lang="ru" aria-current="page"> RU </a>
+          </div>
+
+          <button class="btn btn--primary js-chat-open" type="button">
+            Спросить консультанта
+          </button>
+        </nav>
+
+        <!-- BURGER -->
+
+        <button
+          class="burger"
+          id="burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
 
+      <!-- MOBILE NAV -->
 
-      <button
-        class="btn btn--primary js-chat-open"
-        type="button"
-      >
-        Спросить консультанта
-      </button>
+      <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация">
+        <a href="/ru/"> Главная </a>
 
-    </nav>
+        <a href="/ru/programmy-i-ceny/"> Программы и цены </a>
+          <a href="/ru/nasha-komanda/"> Учителя </a>
 
+        <a href="/ru/ekzameny/"> Экзамены </a>
 
-    <!-- BURGER -->
+        <a href="/ru/blog/"> Блог </a>
 
-    <button
-      class="burger"
-      id="burger"
-      type="button"
-      aria-label="Открыть меню"
-      aria-expanded="false"
-    >
+        <a href="/ru/kontakty/"> Контакты </a>
 
-      <span></span>
-      <span></span>
-      <span></span>
+        <div class="language-switcher" aria-label="Выбор языка">
+          <a href="/" lang="uk"> UA </a>
 
-    </button>
+          <a href="/ru/" lang="ru" aria-current="page"> RU </a>
+        </div>
 
-  </div>
-
-
-  <!-- MOBILE NAVIGATION -->
-
-  <nav
-    class="mobile-nav"
-    id="mobileNav"
-    aria-label="Мобильная навигация"
-  >
-
-    <a href="/ru/">
-      Главная
-    </a>
-
-    <a href="/ru/ekzameny/"> Экзамены </a>
-
-    <a href="#exam-structure">
-      Структура
-    </a>
-
-    <a href="#preparation">
-      Подготовка
-    </a>
-
-    <a href="#location">
-      Контакты
-    </a>
-
-    <a href="#faq">
-      FAQ
-    </a>
-
-
-    <a href="/ru/blog/"> Блог </a>
-
-      <div
-      class="language-switcher"
-      aria-label="Выбор языка"
-    >
-
-      <a
-        href="/derzhavnyi-ispyt-b1/"
-        lang="uk"
-      >
-        UA
-      </a>
-
-      <a
-        href="/ru/gosudarstvennyj-ekzamen-b1/"
-        lang="ru"
-        aria-current="page"
-      >
-        RU
-      </a>
-
-    </div>
-
-
-    <button
-      class="btn btn--primary js-chat-open"
-      type="button"
-    >
-      Спросить консультанта
-    </button>
-
-  </nav>
-
-</header>
+        <button class="btn btn--primary js-chat-open" type="button">
+          Спросить консультанта
+        </button>
+      </nav>
+    </header>
 
     <aside class="social-tab" aria-label="Быстрая связь">
       <!-- INSTAGRAM -->

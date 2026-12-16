@@ -51,7 +51,7 @@
       content="Підготовка до іспитів з польської мови у Вроцлаві та онлайн. Порівняйте державний B1 і TELC та оберіть формат підготовки з Expres Polish."
     />
 
-    
+
 
     <meta name="author" content="Expres Polish" />
 
@@ -67,11 +67,11 @@
     LANGUAGE VERSIONS
     ====================================================== -->
 
-    
 
-    
 
-    
+
+
+
 
     <!-- =====================================================
     OPEN GRAPH
@@ -174,7 +174,7 @@
         "sameAs": ["https://www.instagram.com/expres.polish"]
       }
     </script>
-  
+
 <link rel="alternate" hreflang="uk" href="https://expres-polish.pl/ispyty/">
 <link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/ekzameny/">
 <link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/ispyty/">
@@ -238,6 +238,7 @@
         <nav class="header__nav" aria-label="Головна навігація">
           <a href="/"> Головна </a>
 
+          <a href="/programy-ta-tsiny/"> Програми та ціни </a>
           <a href="/nasha-komanda/"> Викладачі </a>
 
           <a href="/ispyty/" aria-current="page"> Іспити </a>
@@ -278,7 +279,8 @@
       <nav class="mobile-nav" id="mobileNav" aria-label="Мобільна навігація">
         <a href="/"> Головна </a>
 
-        <a href="/nasha-komanda/"> Викладачі </a>
+        <a href="/programy-ta-tsiny/"> Програми та ціни </a>
+          <a href="/nasha-komanda/"> Викладачі </a>
 
         <a href="/ispyty/" aria-current="page"> Іспити </a>
 
@@ -548,55 +550,33 @@
               <label for="name"> Ім’я </label>
 
               <input
-                type="text"
                 id="name"
                 name="name"
                 placeholder="Ваше ім’я"
-                required
-              />
+              / type="text" autocomplete="name" required>
             </div>
 
             <div class="form__field">
               <label for="phone"> Телефон або WhatsApp </label>
 
               <input
-                type="tel"
                 id="phone"
                 name="phone"
                 placeholder="+48 ..."
-                required
-              />
+              / type="tel" autocomplete="tel" required>
             </div>
 
             <div class="form__field">
               <label for="email"> Email </label>
 
               <input
-                type="email"
                 id="email"
                 name="email"
                 placeholder="your@email.com"
-                required
-              />
+              / type="email" autocomplete="email">
             </div>
 
-            <div class="form__field">
-              <label for="level"> Ваш поточний рівень польської </label>
 
-              <select id="level" name="level">
-                <option value="">Оберіть рівень</option>
-
-                <option value="A0">З нуля</option>
-
-                <option value="A1">A1</option>
-
-                <option value="A2">A2</option>
-
-                <option value="B1">B1</option>
-
-                <option value="unknown">Не знаю</option>
-              </select>
-            </div>
 
             <button type="submit" class="btn btn--primary form__btn">
               Записатися на консультацію

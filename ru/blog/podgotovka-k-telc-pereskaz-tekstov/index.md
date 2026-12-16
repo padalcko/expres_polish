@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz
 
 Издатель: Expres Polish
 
+Категория: Экзамены и сертификаты
+Category ID: `exams-certificates`
+
 Обновлено: 2026-11-30
 
 Автор: [Дарья](https://expres-polish.pl/ru/nasha-komanda/#person-daria)

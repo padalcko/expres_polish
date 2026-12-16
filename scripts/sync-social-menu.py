@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Sync the static social menu from each language homepage; --check is CI-safe.
-Run after adding a public HTML page. No browser JS or runtime request is needed.
+"""Sync the shared header and social menu from each language homepage.
+Run after generating public pages; --check is CI-safe.
 """
 from pathlib import Path
 import re
@@ -8,9 +8,55 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 MENU = re.compile(r'<aside class="social-tab"[^>]*>.*?</aside>', re.S)
+HEADER = re.compile(r'<header class="header"[^>]*>.*?</header>', re.S)
+NAV = re.compile(r'(<nav class="(?:header__nav|mobile-nav)"[^>]*>)(.*?)(</nav>)', re.S)
+SWITCHER = re.compile(r'<div class="language-switcher"[^>]*>.*?</div>', re.S)
 check = '--check' in sys.argv
-sources = {lang: MENU.search((ROOT / file).read_text()).group() for lang, file in
-           [('uk', 'index.html'), ('ru', 'ru/index.html')]}
+sources = {}
+for lang, file in [('uk', 'index.html'), ('ru', 'ru/index.html')]:
+    home = (ROOT / file).read_text()
+    sources[lang] = (HEADER.search(home).group(), MENU.search(home).group())
+
+
+def active_href(header):
+    for nav in NAV.finditer(header):
+        before_switcher = nav[2].split('<div class="language-switcher"', 1)[0]
+        active = re.findall(r'<a\b(?=[^>]*\baria-current="page")(?=[^>]*\bhref="([^"]+)")[^>]*>', before_switcher)
+        if active:
+            return active[-1]
+    return None
+
+
+def sync_header(current, source):
+    if not HEADER.search(current):
+        return current
+    current_header = HEADER.search(current).group()
+    active = active_href(current_header)
+    switchers = SWITCHER.findall(current_header)
+    switcher_index = 0
+
+    def preserve_switcher(_):
+        nonlocal switcher_index
+        if switcher_index < len(switchers):
+            result = switchers[switcher_index]
+            switcher_index += 1
+            return result
+        return _[0]
+
+    updated = SWITCHER.sub(preserve_switcher, source)
+
+    def update_nav(match):
+        opening, content, closing = match.groups()
+        main, marker, language = content.partition('<div class="language-switcher"')
+        main = re.sub(r'\s+aria-current="page"', '', main)
+        if active:
+            main = re.sub(
+                r'(<a\b(?=[^>]*\bhref="' + re.escape(active) + r'")[^>]*)(>)',
+                r'\1 aria-current="page"\2', main, count=1)
+        return opening + main + (marker + language if marker else '') + closing
+
+    updated = NAV.sub(update_nav, updated)
+    return HEADER.sub(lambda _: updated, current, count=1)
 issues = []
 count = 0
 for path in sorted(ROOT.rglob('*.html')):
@@ -24,15 +70,16 @@ for path in sorted(ROOT.rglob('*.html')):
     if not lang or lang[1] not in sources:
         issues.append(str(path.relative_to(ROOT)) + ': unsupported or missing language')
         continue
-    component = sources[lang[1]]
+    header, component = sources[lang[1]]
     menus = list(MENU.finditer(original))
     if len(menus) > 1:
         issues.append(str(path.relative_to(ROOT)) + ': duplicate social menus')
         continue
+    updated = sync_header(original, header)
     if menus:
-        updated = MENU.sub(lambda _: component, original, count=1)
+        updated = MENU.sub(lambda _: component, updated, count=1)
     else:
-        updated = original.replace('</header>', '</header>\n\n    ' + component, 1)
+        updated = updated.replace('</header>', '</header>\n\n    ' + component, 1)
     if 'has-social-menu' not in updated:
         def body(m):
             tag = m[0]
@@ -44,7 +91,7 @@ for path in sorted(ROOT.rglob('*.html')):
         issues.append(str(path.relative_to(ROOT)) + ': missing chat or duplicated/missing language script')
     if updated != original:
         if check:
-            issues.append(str(path.relative_to(ROOT)) + ': social menu needs synchronization')
+            issues.append(str(path.relative_to(ROOT)) + ': shared header or social menu needs synchronization')
         else:
             path.write_text(updated)
             print('Updated', path.relative_to(ROOT))

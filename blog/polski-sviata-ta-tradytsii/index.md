@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-sviata-ta-tradytsii
 
 Видавець: Expres Polish
 
+Категорія: Культура та традиції
+Category ID: `culture-traditions`
+
 Оновлено: 2026-11-05
 
 Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)

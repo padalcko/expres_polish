@@ -1,6 +1,6 @@
 # Як орендувати квартиру в Польщі: польська лексика, запитання та діалоги
 
-Рівень: A1–A2 · Категорія: Практична польська мова · Інтерактивний тест · Центр тестування: https://expres-polish.pl/testuvannia/
+Рівень: A1–A2 · Категорія: Польська для життя · Інтерактивний тест · Центр тестування: https://expres-polish.pl/testuvannia/
 
 Джерело HTML: https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/
 
@@ -13,6 +13,9 @@ Language versions: [uk](https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi
 Автор (@id): `https://expres-polish.pl/#person-nikola`
 
 Видавець: Expres Polish
+
+Категорія: Польська для життя
+Category ID: `everyday-polish`
 
 Оновлено: 2026-12-08
 

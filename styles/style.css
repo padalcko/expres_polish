@@ -831,7 +831,10 @@ PRICING
 }
 
 .pricing__card {
+  display: flex;
+  flex-direction: column;
   position: relative;
+  min-width: 0;
   background: #ffffff;
   border-radius: 30px;
   border: 1px solid #e6eef7;
@@ -864,26 +867,34 @@ PRICING
   font-size: 28px;
   line-height: 1.2;
   color: #0a4d8c;
-  margin: 0 0 14px;
+  min-height: 2lh;
+  margin: 0 0 16px;
 }
 
 .pricing__tagline {
   font-size: 15px;
   line-height: 1.6;
   color: #6b7280;
-  margin-bottom: 24px;
+  min-height: 3lh;
+  margin: 0 0 24px;
 }
 
 .pricing__list {
   list-style: none;
   padding: 0;
-  margin: 0 0 26px;
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: calc(5 * 1.6em + 4 * 12px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 0 24px;
 }
 
 .pricing__list li {
   position: relative;
   padding-left: 20px;
-  margin-bottom: 14px;
+  margin: 0;
   color: #374151;
   font-size: 15px;
 }
@@ -900,23 +911,32 @@ PRICING
 }
 
 .pricing__prices {
-  margin-bottom: 18px;
+  margin: 0;
 }
 
 .pricing__prices p {
-  margin: 0 0 8px;
+  margin: 0;
   font-size: 16px;
   font-weight: 600;
   color: #0a4d8c;
 }
 
-.pricing__note {
-  font-size: 14px;
-  color: #00b8c8;
-  font-weight: 600;
-  margin-bottom: 24px;
+.pricing__prices p + p {
+  margin-top: 12px;
 }
 
+.pricing__note {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #00b8c8;
+  font-weight: 600;
+  margin: 16px 0 0;
+}
+
+.pricing__action {
+  margin-top: auto;
+  padding-top: 24px;
+}
 
 /* =====================================================
 MODAL
@@ -1562,6 +1582,21 @@ RESPONSIVE — 1100
 
   .pricing {
     grid-template-columns: 1fr;
+    grid-template-rows: none;
+  }
+
+  .pricing__card {
+    display: flex;
+  }
+
+  .pricing__card h3,
+  .pricing__tagline,
+  .pricing__list {
+    min-height: 0;
+  }
+
+  .pricing__prices {
+    display: block;
   }
 
   .steps {

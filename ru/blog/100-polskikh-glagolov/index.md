@@ -1,6 +1,6 @@
 # 100 самых употребительных польских глаголов с переводом и примерами
 
-Уровень: A1–A2 · Категория: Практический польский язык · Интерактивный тест · Вопросов: 25 · Центр тестирования: https://expres-polish.pl/ru/testirovanie/
+Уровень: A1–A2 · Категория: Лексика и грамматика · Интерактивный тест · Вопросов: 25 · Центр тестирования: https://expres-polish.pl/ru/testirovanie/
 
 Источник HTML: https://expres-polish.pl/ru/blog/100-polskikh-glagolov/
 
@@ -13,6 +13,9 @@ Language versions: [uk](https://expres-polish.pl/blog/100-polskykh-diiesliv/), [
 Автор (@id): `https://expres-polish.pl/#person-ola`
 
 Издатель: Expres Polish
+
+Категория: Лексика и грамматика
+Category ID: `vocabulary-grammar`
 
 Обновлено: 2026-12-10
 

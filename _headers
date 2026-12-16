@@ -65,6 +65,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/blog/pidhotovka-do-b1/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
+/blog/polska-mova-v-mahazyni/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/blog/polska-mova-v-mahazyni/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /blog/polski-chyslivnyky-daty-chas/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -163,6 +168,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/nasha-komanda/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
+/programy-ta-tsiny/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/programy-ta-tsiny/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /ru/blog/100-polskikh-glagolov/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -258,6 +268,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
+/ru/blog/polskij-yazyk-v-magazine/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /ru/blog/rozhdestvo-novyy-god-v-polshe/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -297,6 +312,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/ru/nasha-komanda/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/programmy-i-ceny/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/programmy-i-ceny/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
 /ru/telc-polskij/index.md
   Content-Type: text/markdown; charset=utf-8

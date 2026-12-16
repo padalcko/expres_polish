@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-filmy-ta-serialy-dl
 
 Видавець: Expres Polish
 
+Категорія: Поради для навчання
+Category ID: `learning-tips`
+
 Оновлено: 2026-10-28
 
 Автор: [Нікола](https://expres-polish.pl/nasha-komanda/#person-nikola)

@@ -307,7 +307,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "e6eb6aae374cbf4b69229e0d04315465e37bf48dce30cbcf4c238aff140b33d4"
+      "content_sha256": "60fddd928c9552a26ef7a5618040a01de5349209ef9d862f310b28164b14e46d"
     },
     {
       "url": "https://expres-polish.pl/blog/100-polskykh-diiesliv/",
@@ -320,7 +320,9 @@
         "ru": "https://expres-polish.pl/ru/blog/100-polskikh-glagolov/",
         "x-default": "https://expres-polish.pl/blog/100-polskykh-diiesliv/"
       },
-      "content_sha256": "3845f211c044b8198368fd1d808c1a5b7b277e7857df105af7a9761926f1e766",
+      "content_sha256": "1e88f0aed325da87a1e1f2cb170bcdaed49de9a3db43cb09f5147c3b4f07d35f",
+      "categoryId": "vocabulary-grammar",
+      "articleSection": "Лексика та граматика",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -341,7 +343,6 @@
       "datePublished": "2026-12-10",
       "dateModified": "2026-12-10",
       "educationalLevel": "A1–A2",
-      "articleSection": "Практична польська мова",
       "interactiveQuiz": true,
       "questionCount": 25,
       "testingCenter": "https://expres-polish.pl/testuvannia/"
@@ -357,7 +358,9 @@
         "ru": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/",
         "x-default": "https://expres-polish.pl/blog/b1-chy-telc-2026/"
       },
-      "content_sha256": "a2981690100ab8645663e847f6454b4ca42ef68aaed89a4320d1e366122342e1",
+      "content_sha256": "1aee0340d701ce976dfffec8b118c2f7b2428f62c370373ce44157cc60eafdaf",
+      "categoryId": "exams-certificates",
+      "articleSection": "Іспити та сертифікати",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-daria",
@@ -389,7 +392,9 @@
         "ru": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/",
         "x-default": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/"
       },
-      "content_sha256": "c6330c5a881c1eeb0c1c55524f17f3057c4e0930ea7941bd0248bb135e395c35",
+      "content_sha256": "35954440b65a101cd96cb2e0c062c2f00c4fddaa2827a58075c81044e9bd815f",
+      "categoryId": "vocabulary-grammar",
+      "articleSection": "Лексика та граматика",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -421,7 +426,9 @@
         "ru": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/"
       },
-      "content_sha256": "b193747c1ebe0e74d08708f56c3e8cc2ad26be811f671fb3f901b7f0505925b5",
+      "content_sha256": "9602e525e2da91811788c5a1e6e98b32c30533ca7798f822a7c9a26b785ce50f",
+      "categoryId": "vocabulary-grammar",
+      "articleSection": "Лексика та граматика",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -453,7 +460,9 @@
         "ru": "https://expres-polish.pl/ru/blog/onlain-testy-polskogo-yazyka/",
         "x-default": "https://expres-polish.pl/blog/onlain-testy-polskoi-movy/"
       },
-      "content_sha256": "9b9ab3518537b5d2742416797d27f8165dcf1fc0651e828f5f461bedade1d3fe",
+      "content_sha256": "4b5d1123904314cc8f05d616d372506879a4fb0854f691e2289b63effe1f52ed",
+      "categoryId": "school-news",
+      "articleSection": "Новини школи",
       "author": {
         "@type": "EducationalOrganization",
         "@id": "https://expres-polish.pl/#organization",
@@ -470,7 +479,6 @@
       "dateModified": "2026-12-07",
       "id": "testing-launch",
       "type": "BlogPosting",
-      "articleSection": "Новини школи",
       "about": [
         "Польська мова",
         "Онлайн-тестування",
@@ -593,7 +601,9 @@
         "ru": "https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/"
       },
-      "content_sha256": "1fa5bc4a7da0d071cfc3fef31486a4c5d5c04c1228123ac3fe25010049de5415",
+      "content_sha256": "b81b3aeb6e928ecd5ac631b707d1f4c153ef785c38cf43904b38c5cca19b6a99",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польська для життя",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-nikola",
@@ -614,7 +624,6 @@
       "datePublished": "2026-12-08",
       "dateModified": "2026-12-08",
       "educationalLevel": "A1–A2",
-      "articleSection": "Практична польська мова",
       "interactiveQuiz": true,
       "testingCenter": "https://expres-polish.pl/testuvannia/"
     },
@@ -629,7 +638,9 @@
         "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/",
         "x-default": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/"
       },
-      "content_sha256": "93877e3e1c4da000d4ffcf9e721a69c3d44c29bb88cc8e6660b9ce15f4e5547b",
+      "content_sha256": "6b075f715c00a91f16a4bb5c159dfd41ad82939a9651d8a4be60b3a25b8b7014",
+      "categoryId": "exams-certificates",
+      "articleSection": "Іспити та сертифікати",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-daria",
@@ -661,7 +672,9 @@
         "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-b1/",
         "x-default": "https://expres-polish.pl/blog/pidhotovka-do-b1/"
       },
-      "content_sha256": "c05477f723014134fd578c290d87b090ecb56350a0e58d193d5fac03e89eefae",
+      "content_sha256": "a6ca281ed5bb9712e4a11bf8b04fa49460b06a91d92a4905627712bb5cee203a",
+      "categoryId": "exams-certificates",
+      "articleSection": "Іспити та сертифікати",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-daria",
@@ -683,6 +696,40 @@
       "dateModified": "2026-10-26"
     },
     {
+      "url": "https://expres-polish.pl/blog/polska-mova-v-mahazyni/",
+      "markdown": "https://expres-polish.pl/blog/polska-mova-v-mahazyni/index.md",
+      "language": "uk",
+      "title": "Польська мова в магазині та супермаркеті: 60 корисних слів, діалоги та тест",
+      "description": "Вивчіть польську мову для покупок у Польщі. 60 корисних слів і фраз, 6 практичних діалогів, пояснення цін, акцій та інтерактивний тест.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polska-mova-v-mahazyni/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/",
+        "x-default": "https://expres-polish.pl/blog/polska-mova-v-mahazyni/"
+      },
+      "content_sha256": "1552027c8c3772b48e226ce9700a7587d22f594016159ca039091ccb6fbf06f9",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польська для життя",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Нікола",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16"
+    },
+    {
       "url": "https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/",
       "markdown": "https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/index.md",
       "language": "uk",
@@ -693,7 +740,9 @@
         "ru": "https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/",
         "x-default": "https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/"
       },
-      "content_sha256": "1d8bdf17d6853cd122aaa0ffb1d02c80539ff6e9b7f12509124ab1dddea03e6a",
+      "content_sha256": "cb019230496e21b9112a02a069dd8267e35b6234a2bc5f09228d3adb2e0572f9",
+      "categoryId": "vocabulary-grammar",
+      "articleSection": "Лексика та граматика",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-daria",
@@ -714,7 +763,6 @@
       "datePublished": "2026-12-14",
       "dateModified": "2026-12-14",
       "educationalLevel": "A0–A2",
-      "articleSection": "Практична польська мова",
       "interactiveQuiz": true,
       "questionCount": 30,
       "testingCenter": "https://expres-polish.pl/testuvannia/"
@@ -730,7 +778,9 @@
         "ru": "https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/",
         "x-default": "https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/"
       },
-      "content_sha256": "25eabeecfdc5eba25557acf982ef32dc2736e61c6ab82eadd5f9b35f1e3cf518",
+      "content_sha256": "980e4d943ef1b24d730c7ab1573cfcef7032b3fa0163c59bd4e5db648050a71c",
+      "categoryId": "learning-tips",
+      "articleSection": "Поради для навчання",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-nikola",
@@ -762,7 +812,9 @@
         "ru": "https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/",
         "x-default": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/"
       },
-      "content_sha256": "357f734e04dcff07fffe3edc33eacdd6a0d85ba4e4d611fbc570aaaaf272cde9",
+      "content_sha256": "249ba52146c475ab4e425c93df67825a1a79cfb60183f8eeeea6338747494ce3",
+      "categoryId": "culture-traditions",
+      "articleSection": "Культура та традиції",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -794,7 +846,9 @@
         "ru": "https://expres-polish.pl/ru/blog/polskij-molodezhnyj-sleng/",
         "x-default": "https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/"
       },
-      "content_sha256": "0d0c369a9155796ffb8eecf39cc0e78a751fddc5d9ddb0451404038a67c94e2f",
+      "content_sha256": "7509e6741ca7b7f96db71377f49841bc47264bcbbf9ae9de716f0c7794b6ab8a",
+      "categoryId": "spoken-polish",
+      "articleSection": "Розмовна польська",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-nikola",
@@ -826,7 +880,9 @@
         "ru": "https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/",
         "x-default": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/"
       },
-      "content_sha256": "d265ddeae714dcadd62b950a2b7dd41111b5be469d07dbecf0408f86f58339ac",
+      "content_sha256": "db29be96030970a59e5d3809d88c1787728cf564b5079d20ffa8adf1124b9b48",
+      "categoryId": "spoken-polish",
+      "articleSection": "Розмовна польська",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-nikola",
@@ -858,7 +914,9 @@
         "ru": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/"
       },
-      "content_sha256": "6a2e7cbeab75e0f24b03038f5e1b6d0cae19ff00eb5e34e3f1dd26104bd02a9e",
+      "content_sha256": "723a0e17f761936677127175df8f75bc9a5eee735d347939fe130bbaffe3a4e2",
+      "categoryId": "culture-traditions",
+      "articleSection": "Культура та традиції",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-nikola",
@@ -890,7 +948,9 @@
         "ru": "https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/",
         "x-default": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/"
       },
-      "content_sha256": "bf5b940bc3425cded879e3c6514fdf5a58251f22afb814abb1831e1615aa6c2d",
+      "content_sha256": "c5a5dc8bb0207f0c5e023068497a90f871d55a69beb7a0033e6bfaf89aa30dca",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польська для життя",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-daria",
@@ -911,7 +971,6 @@
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-07",
       "educationalLevel": "A2–B1",
-      "articleSection": "Практична польська мова",
       "interactiveQuiz": true
     },
     {
@@ -925,7 +984,9 @@
         "ru": "https://expres-polish.pl/ru/blog/obshchenie-po-telefonu-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/"
       },
-      "content_sha256": "1904ae8053392ecf882510fe9e71ae5be4e76b04b3bd31c03523b3cc0313196a",
+      "content_sha256": "cc63dc706396996882dcfa954aefa6ce2aea3f06851fafa5098bc73a12f20884",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польська для життя",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -957,7 +1018,9 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/"
       },
-      "content_sha256": "ae32bd4662faddf538b01d755b94225172417d726cf6b69bc66e9faba07a4e74",
+      "content_sha256": "a3163cf8e0928307046522a9e148434e3884e51de746779096223f3c2bb44b6e",
+      "categoryId": "spoken-polish",
+      "articleSection": "Розмовна польська",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -989,7 +1052,9 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/"
       },
-      "content_sha256": "54f4898ea16ebb6d553adf6db288702ef8ca91d072a0611c35307bee41664511",
+      "content_sha256": "46f4093ab1547dd4763fec56b2651a496f5b5baa4ad3f67c5853a578c9889e91",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польська для життя",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -1021,7 +1086,9 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/",
         "x-default": "https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/"
       },
-      "content_sha256": "b8afae869a6d1a0a9b414b9cd6e3d0190ce04c5d5e0953423a93809d2b0cad38",
+      "content_sha256": "a2ef76b550939aaf502bcdee82048b15a21bb940f1bb14d961db31654e994645",
+      "categoryId": "learning-tips",
+      "articleSection": "Поради для навчання",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -1053,7 +1120,9 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/"
       },
-      "content_sha256": "38e7ebba0d1af20c17cff60ba6b8901f51735f82540f55081e466a24528f17ab",
+      "content_sha256": "aeabb747a1df3a15e89f441c0932819ecf98a28357fee36ebf3a1e652fcac43b",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польська для життя",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -1085,7 +1154,9 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/"
       },
-      "content_sha256": "7323556e01a82bd0ca919b2afeb77574fbf38a360bcbf32081621c7598267fbe",
+      "content_sha256": "32640f5ac0c7e5eb2010519c08234ecc20dfc5aac20f14de4a99645cd7d6963f",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польська для життя",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -1157,6 +1228,113 @@
         "x-default": "https://expres-polish.pl/nasha-komanda/"
       },
       "content_sha256": "dcc769364c71b9521cf2487e2dbfcf4bc10a89eb3ae43e0cc2225e8220025678"
+    },
+    {
+      "url": "https://expres-polish.pl/programy-ta-tsiny/",
+      "markdown": "https://expres-polish.pl/programy-ta-tsiny/index.md",
+      "language": "uk",
+      "title": "Курси польської мови у Вроцлаві та онлайн: програми і ціни",
+      "description": "Курси A0–C1, групові від 399 zł на місяць, індивідуальні та парні заняття. Знижка 20% за повний груповий курс. Розклад і запис.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/programy-ta-tsiny/",
+        "ru": "https://expres-polish.pl/ru/programmy-i-ceny/",
+        "x-default": "https://expres-polish.pl/programy-ta-tsiny/"
+      },
+      "content_sha256": "6af494f4f9e604f8ee805bb821fafa48cd2804f2b6cf9e7d5eae1d99aab328c0",
+      "coursePrograms": {
+        "title": "Формати навчання та ціни",
+        "url": "https://expres-polish.pl/programy-ta-tsiny/#programs",
+        "programs": [
+          {
+            "name": "Групові заняття",
+            "description": "Для тих, хто хоче регулярно практикувати польську та навчатися у невеликій групі.",
+            "format": "group",
+            "deliveryOptions": [
+              {
+                "mode": "online",
+                "price": 399,
+                "currency": "PLN",
+                "sourceText": "Онлайн — 399 зл / місяць",
+                "paymentPeriod": "місяць"
+              },
+              {
+                "mode": "offline",
+                "price": 430,
+                "currency": "PLN",
+                "sourceText": "Офлайн (Вроцлав) — 430 зл / місяць",
+                "location": "Вроцлав",
+                "paymentPeriod": "місяць"
+              }
+            ],
+            "lessonDurationMinutes": 90,
+            "groupSize": "3–6 людей у групі",
+            "additionalConditions": [
+              "2 рази на тиждень",
+              "Рівні A0–C1",
+              "Розмовна практика та підтримка",
+              "Знижка 20% при оплаті повного курсу"
+            ]
+          },
+          {
+            "name": "Індивідуальні заняття",
+            "description": "Персональна програма під ваш рівень, графік та конкретну ціль.",
+            "format": "individual",
+            "deliveryOptions": [
+              {
+                "mode": "online",
+                "price": 90,
+                "currency": "PLN",
+                "sourceText": "Онлайн — 90 зл / 60 хв",
+                "priceBasis": "60 хв"
+              },
+              {
+                "mode": "offline",
+                "price": 105,
+                "currency": "PLN",
+                "sourceText": "Офлайн (Вроцлав) — 105 зл / 60 хв",
+                "location": "Вроцлав",
+                "priceBasis": "60 хв"
+              }
+            ],
+            "lessonDurationMinutes": 60,
+            "groupSize": "1 на 1 з викладачем",
+            "additionalConditions": [
+              "Гнучкий графік",
+              "Програма під ваші потреби",
+              "Польська для життя, роботи та іспитів"
+            ]
+          },
+          {
+            "name": "Парні заняття",
+            "description": "Формат для двох студентів, які хочуть навчатися разом.",
+            "format": "pair",
+            "deliveryOptions": [
+              {
+                "mode": "online",
+                "price": 120,
+                "currency": "PLN",
+                "sourceText": "Онлайн — 120 зл / 60 хв за 2 людей",
+                "priceBasis": "60 хв за 2 людей"
+              },
+              {
+                "mode": "offline",
+                "price": 140,
+                "currency": "PLN",
+                "sourceText": "Офлайн (Вроцлав) — 140 зл / 60 хв за 2 людей",
+                "location": "Вроцлав",
+                "priceBasis": "60 хв за 2 людей"
+              }
+            ],
+            "lessonDurationMinutes": 60,
+            "groupSize": "2 людини",
+            "additionalConditions": [
+              "Спільний темп навчання",
+              "Гнучкий графік",
+              "Більше практики, ніж у великій групі"
+            ]
+          }
+        ]
+      }
     },
     {
       "url": "https://expres-polish.pl/ru/",
@@ -1458,7 +1636,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "12056e1451e2133fbe982475cf2c436b212b11ed42282994035c57d0a0d00b87"
+      "content_sha256": "ecd0a29d57c9244b2890d308d80b27240ce46305b282b1532d8b016a8832af93"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/100-polskikh-glagolov/",
@@ -1471,7 +1649,9 @@
         "ru": "https://expres-polish.pl/ru/blog/100-polskikh-glagolov/",
         "x-default": "https://expres-polish.pl/blog/100-polskykh-diiesliv/"
       },
-      "content_sha256": "331817def2b85e6cfb2cb855db84ed74959b5e5efe858115e71d3adfb55da315",
+      "content_sha256": "15092f0026bd834e9aee8f6fb13b9cb1df455c0fa5c0d1359d08f1d0a54def74",
+      "categoryId": "vocabulary-grammar",
+      "articleSection": "Лексика и грамматика",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -1492,7 +1672,6 @@
       "datePublished": "2026-12-10",
       "dateModified": "2026-12-10",
       "educationalLevel": "A1–A2",
-      "articleSection": "Практический польский язык",
       "interactiveQuiz": true,
       "questionCount": 25,
       "testingCenter": "https://expres-polish.pl/ru/testirovanie/"
@@ -1508,7 +1687,9 @@
         "ru": "https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/"
       },
-      "content_sha256": "699392d15ffb4a1ee30055cc9e7c1f5dec4f98e8ed83c12008631fade375d408",
+      "content_sha256": "526955ec9ede08cf04459cc53331dcc84b4e146bfce84545e661920f5fd86262",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польский для жизни",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-nikola",
@@ -1529,7 +1710,6 @@
       "datePublished": "2026-12-08",
       "dateModified": "2026-12-08",
       "educationalLevel": "A1–A2",
-      "articleSection": "Практический польский язык",
       "interactiveQuiz": true,
       "testingCenter": "https://expres-polish.pl/ru/testirovanie/"
     },
@@ -1544,7 +1724,9 @@
         "ru": "https://expres-polish.pl/ru/blog/b1-ili-telc-2026/",
         "x-default": "https://expres-polish.pl/blog/b1-chy-telc-2026/"
       },
-      "content_sha256": "64ef075e7d75e52a91cc0d437139d8a9866efd52981daa39bd36607713132339",
+      "content_sha256": "281601484cfcf23654ecef68fef5f80cf72da0be9c908fc6cd8e472e9eed470a",
+      "categoryId": "exams-certificates",
+      "articleSection": "Экзамены и сертификаты",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-daria",
@@ -1576,7 +1758,9 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/"
       },
-      "content_sha256": "f5a554460f03b062ec11076580f3239a816765b76e77643ab9ac55a5059d188e",
+      "content_sha256": "8ba088155f10ab2b61d849630dccfe16cc332b074d64ffc45166c5bef3bb6ce3",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польский для жизни",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -1608,7 +1792,9 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-rasskazat-o-sebe-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/"
       },
-      "content_sha256": "c4587df18ecaabac63c5126a6c9fadfedbc93e09795a5f97a2cc56c9bc960c2e",
+      "content_sha256": "3ac902f4ae09e3bce77ce960fd891556c230b231163df58e7c5273b5830d5ecc",
+      "categoryId": "spoken-polish",
+      "articleSection": "Разговорный польский",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -1640,7 +1826,9 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-vyuchit-polskij-yazyk-doma/",
         "x-default": "https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-vdoma/"
       },
-      "content_sha256": "030c5ea536859c72b10c5be67565002d8acaaefb146921218c1a5607f33cf347",
+      "content_sha256": "f2dbfd1c74d664f52ee7299703d59922955d13824e46a45828174eab6ab74462",
+      "categoryId": "learning-tips",
+      "articleSection": "Советы по обучению",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -1672,7 +1860,9 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/"
       },
-      "content_sha256": "5ca18141e7540021d36f5940460b199cb96e5bbdc844f9b41d97688999fabc14",
+      "content_sha256": "d7dfe9d3694b4eab084044a8613d83f643d458e1ab4ed63d897a31d47d0900bd",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польский для жизни",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -1704,7 +1894,9 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/"
       },
-      "content_sha256": "a25d21a37c3f018a9be5966d9e75747644101ae287d4d5535983b55c33091f13",
+      "content_sha256": "956bae3f56702d03a146841ac5da233ea4b1821862bb2424253b2e14d497d139",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польский для жизни",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -1736,7 +1928,9 @@
         "ru": "https://expres-polish.pl/ru/blog/lozhnye-druzya-perevodchika/",
         "x-default": "https://expres-polish.pl/blog/falshyvi-druzi-perekladacha/"
       },
-      "content_sha256": "ca42fe614c5699fed762ee60147b8626005164c1314774d7cc5690277dffae6d",
+      "content_sha256": "4218fcade91e6982a171a57b513ee056d4e6edb504004b81cfece7af74b19605",
+      "categoryId": "vocabulary-grammar",
+      "articleSection": "Лексика и грамматика",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-ola",
@@ -1768,7 +1962,9 @@
         "ru": "https://expres-polish.pl/ru/blog/obshchenie-po-telefonu-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/"
       },
-      "content_sha256": "e8be95aa18579f52f1399cd05f42fa5cb4010b2428d2f8e44e4be040add18aca",
+      "content_sha256": "da95a5d09b6125c661da409e10bdada881ab9b3abec0449861eed5b8567ff69e",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польский для жизни",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -1800,7 +1996,9 @@
         "ru": "https://expres-polish.pl/ru/blog/onlain-testy-polskogo-yazyka/",
         "x-default": "https://expres-polish.pl/blog/onlain-testy-polskoi-movy/"
       },
-      "content_sha256": "cf67e3c775f62f4b3b64c3c1aafd5c519ad716c8f2a13fe5572b5aec862a05f3",
+      "content_sha256": "20996408e497c550781c49b061b8b24860f46332e187d8bfe1fb03134fbc9ae0",
+      "categoryId": "school-news",
+      "articleSection": "Новости школы",
       "author": {
         "@type": "EducationalOrganization",
         "@id": "https://expres-polish.pl/#organization",
@@ -1817,7 +2015,6 @@
       "dateModified": "2026-12-07",
       "id": "testing-launch",
       "type": "BlogPosting",
-      "articleSection": "Новости школы",
       "about": [
         "Польский язык",
         "Онлайн-тестирование",
@@ -1940,7 +2137,9 @@
         "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-b1/",
         "x-default": "https://expres-polish.pl/blog/pidhotovka-do-b1/"
       },
-      "content_sha256": "d8c729fbe9ad9e12a3e8202337fd7dfe739bc5e3431b45791a990f1e94cb27d7",
+      "content_sha256": "56f6bc8f25ec4e5773b586e5fce2950fb45444bf928e9946c081e61a183fac7a",
+      "categoryId": "exams-certificates",
+      "articleSection": "Экзамены и сертификаты",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-daria",
@@ -1972,7 +2171,9 @@
         "ru": "https://expres-polish.pl/ru/blog/podgotovka-k-telc-pereskaz-tekstov/",
         "x-default": "https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz-tekstiv/"
       },
-      "content_sha256": "21ee85628c727388384fb5a4e4da48f54beb660c50d89173a2873697444c98ca",
+      "content_sha256": "65de5bf7033eaac79fccac3cbc694e228a5798c1858621b672e4d793d7e48b40",
+      "categoryId": "exams-certificates",
+      "articleSection": "Экзамены и сертификаты",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-daria",
@@ -2004,7 +2205,9 @@
         "ru": "https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/",
         "x-default": "https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/"
       },
-      "content_sha256": "cbf89e02166846093b88c7efb9ed48d3f2c4624587d0523de61e134675c070cd",
+      "content_sha256": "418593bd3d2ce6403221dd740cecaf01aad0468e6f5f61370c18f8a4a44b1f5c",
+      "categoryId": "vocabulary-grammar",
+      "articleSection": "Лексика и грамматика",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-daria",
@@ -2025,7 +2228,6 @@
       "datePublished": "2026-12-14",
       "dateModified": "2026-12-14",
       "educationalLevel": "A0–A2",
-      "articleSection": "Практический польский язык",
       "interactiveQuiz": true,
       "questionCount": 30,
       "testingCenter": "https://expres-polish.pl/ru/testirovanie/"
@@ -2041,7 +2243,9 @@
         "ru": "https://expres-polish.pl/ru/blog/polskie-filmy-i-serialy-dlya-izucheniya-yazyka/",
         "x-default": "https://expres-polish.pl/blog/polski-filmy-ta-serialy-dlya-vyvchennya-movy/"
       },
-      "content_sha256": "94c2b763f8743b01454a1a2037a38333777dfb07a78d9aedfcb694f35312281e",
+      "content_sha256": "1cc8832a479a8319e1db3cb233f1b349223841d283c17c328177fa241fbb010d",
+      "categoryId": "learning-tips",
+      "articleSection": "Советы по обучению",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-nikola",
@@ -2073,7 +2277,9 @@
         "ru": "https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/",
         "x-default": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/"
       },
-      "content_sha256": "af5d3c44b145461b1880e0b4fb06238e50342c28eb2fa3474a3405661f2a8fd7",
+      "content_sha256": "864c043dbc05072cf35b07e427ffac6a19143e68b0cdd78cd3814ac656713867",
+      "categoryId": "culture-traditions",
+      "articleSection": "Культура и традиции",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -2105,7 +2311,9 @@
         "ru": "https://expres-polish.pl/ru/blog/polskij-molodezhnyj-sleng/",
         "x-default": "https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/"
       },
-      "content_sha256": "c4ce4f5345ac407bfa8dac0291049c18640397d6c11a2f258577336c8bb2812e",
+      "content_sha256": "20d8fdb73176d9800992deb295674b20f74754b4c5f345284edbb7eeed480ed8",
+      "categoryId": "spoken-polish",
+      "articleSection": "Разговорный польский",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-nikola",
@@ -2137,7 +2345,9 @@
         "ru": "https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/",
         "x-default": "https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-vyrazy/"
       },
-      "content_sha256": "2bd39a06b8b90fba29ac739f80bba0bfddbbc71c64d8dfa036207f2295f21be7",
+      "content_sha256": "85e8c0b998ca8225b3debfa3b0b983832a438ddf2ee979aa45bbedf9166db7e5",
+      "categoryId": "spoken-polish",
+      "articleSection": "Разговорный польский",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-nikola",
@@ -2159,6 +2369,40 @@
       "dateModified": "2026-11-11"
     },
     {
+      "url": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/",
+      "markdown": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/index.md",
+      "language": "ru",
+      "title": "Польский язык в магазине и супермаркете: 60 полезных слов, диалоги и тест",
+      "description": "Выучите польский язык для покупок в Польше. 60 полезных слов и фраз, 6 практических диалогов, объяснение цен, акций и интерактивный тест.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polska-mova-v-mahazyni/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/",
+        "x-default": "https://expres-polish.pl/blog/polska-mova-v-mahazyni/"
+      },
+      "content_sha256": "c260ffcdd3c0a3a1b7e98c55cc49cb549ba53b783feaf5c5a0a1399898f26eea",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польский для жизни",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Никола",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16"
+    },
+    {
       "url": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
       "markdown": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/index.md",
       "language": "ru",
@@ -2169,7 +2413,9 @@
         "ru": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/"
       },
-      "content_sha256": "0460998394a02f49e74af93468e6ad342f749bd270da5b72ff1a73b427bb1eaf",
+      "content_sha256": "957fab270496f0e9f96c61cf6b7c4e06f2a03e6fec42a4d6194c2938ec7f7090",
+      "categoryId": "culture-traditions",
+      "articleSection": "Культура и традиции",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-nikola",
@@ -2201,7 +2447,9 @@
         "ru": "https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/",
         "x-default": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/"
       },
-      "content_sha256": "45e0db97797a07519bb3ef1af96224c9e0a0dccfbb87c596d16645e33eb490de",
+      "content_sha256": "9a7afb3f1ab69de691c5e0997804d025c8cdd89ce0bca5797c0f67c906983986",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польский для жизни",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-daria",
@@ -2222,7 +2470,6 @@
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-07",
       "educationalLevel": "A2–B1",
-      "articleSection": "Практический польский язык",
       "interactiveQuiz": true
     },
     {
@@ -2236,7 +2483,9 @@
         "ru": "https://expres-polish.pl/ru/blog/strany-i-goroda-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/"
       },
-      "content_sha256": "0d6885c1df6d97b24dda2aa3be92ff312cc3ec320c0e57f5bb08d17687bb304f",
+      "content_sha256": "b604b6ad3a3ad0345a188366a60f0b716e01b8a7975fa2d08a2f5a67fdeec0a5",
+      "categoryId": "vocabulary-grammar",
+      "articleSection": "Лексика и грамматика",
       "author": {
         "@type": "Person",
         "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
@@ -2310,6 +2559,113 @@
       "content_sha256": "7b550f4f3c49929f4240c07d47cba2fd2ab2b65680a9cc7a828ecf8401f2c21f"
     },
     {
+      "url": "https://expres-polish.pl/ru/programmy-i-ceny/",
+      "markdown": "https://expres-polish.pl/ru/programmy-i-ceny/index.md",
+      "language": "ru",
+      "title": "Курсы польского языка во Вроцлаве и онлайн: программы и цены",
+      "description": "Курсы A0–C1, групповые от 399 zł в месяц, индивидуальные и парные занятия. Скидка 20% за полный групповой курс. Расписание и запись.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/programy-ta-tsiny/",
+        "ru": "https://expres-polish.pl/ru/programmy-i-ceny/",
+        "x-default": "https://expres-polish.pl/programy-ta-tsiny/"
+      },
+      "content_sha256": "5ea74bdbceeac1bf8db6f76f047b115ed279dec7ef62394c4f3472e72c7ac925",
+      "coursePrograms": {
+        "title": "Форматы обучения и цены",
+        "url": "https://expres-polish.pl/ru/programmy-i-ceny/#programs",
+        "programs": [
+          {
+            "name": "Групповые занятия",
+            "description": "Для тех, кто хочет регулярно практиковать польский и заниматься в небольшой группе.",
+            "format": "group",
+            "deliveryOptions": [
+              {
+                "mode": "online",
+                "price": 399,
+                "currency": "PLN",
+                "sourceText": "Онлайн — 399 зл / месяц",
+                "paymentPeriod": "месяц"
+              },
+              {
+                "mode": "offline",
+                "price": 430,
+                "currency": "PLN",
+                "sourceText": "Офлайн (Вроцлав) — 430 зл / месяц",
+                "location": "Вроцлав",
+                "paymentPeriod": "месяц"
+              }
+            ],
+            "lessonDurationMinutes": 90,
+            "groupSize": "3–6 человек в группе",
+            "additionalConditions": [
+              "2 раза в неделю",
+              "Уровни A0–C1",
+              "Разговорная практика и поддержка",
+              "Скидка 20% при оплате полного курса"
+            ]
+          },
+          {
+            "name": "Индивидуальные занятия",
+            "description": "Персональная программа под ваш уровень, график и конкретную цель.",
+            "format": "individual",
+            "deliveryOptions": [
+              {
+                "mode": "online",
+                "price": 90,
+                "currency": "PLN",
+                "sourceText": "Онлайн — 90 зл / 60 мин",
+                "priceBasis": "60 мин"
+              },
+              {
+                "mode": "offline",
+                "price": 105,
+                "currency": "PLN",
+                "sourceText": "Офлайн (Вроцлав) — 105 зл / 60 мин",
+                "location": "Вроцлав",
+                "priceBasis": "60 мин"
+              }
+            ],
+            "lessonDurationMinutes": 60,
+            "groupSize": "1 на 1 с преподавателем",
+            "additionalConditions": [
+              "Гибкий график",
+              "Программа под ваши задачи",
+              "Польский для жизни, работы и экзаменов"
+            ]
+          },
+          {
+            "name": "Парные занятия",
+            "description": "Формат для двух студентов, которые хотят заниматься вместе.",
+            "format": "pair",
+            "deliveryOptions": [
+              {
+                "mode": "online",
+                "price": 120,
+                "currency": "PLN",
+                "sourceText": "Онлайн — 120 зл / 60 мин за 2 человек",
+                "priceBasis": "60 мин за 2 человек"
+              },
+              {
+                "mode": "offline",
+                "price": 140,
+                "currency": "PLN",
+                "sourceText": "Офлайн (Вроцлав) — 140 зл / 60 мин за 2 человек",
+                "location": "Вроцлав",
+                "priceBasis": "60 мин за 2 человек"
+              }
+            ],
+            "lessonDurationMinutes": 60,
+            "groupSize": "2 человека",
+            "additionalConditions": [
+              "Общий темп обучения",
+              "Гибкий график",
+              "Больше практики, чем в большой группе"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "url": "https://expres-polish.pl/ru/telc-polskij/",
       "markdown": "https://expres-polish.pl/ru/telc-polskij/index.md",
       "language": "ru",
@@ -2333,9 +2689,31 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "f42a6b24a255e39dda36a99468feddaca5debc5b3f436f116e894ae23c790c11",
+      "content_sha256": "7e9664c40a513cc0a1c12f6c1e9c9727c3ee398b10590f71b539f4f461894d5f",
       "bankQuestionCount": 320,
       "tests": [
+        {
+          "id": "polish-shopping",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/polish-shopping-data.js",
+          "title": "Польский язык в магазине и супермаркете",
+          "description": "Проверьте знание польской лексики для покупок, цен, акций, веса продуктов и общения с продавцами.",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-polish-shopping",
+          "article": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 10,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A0–A2"
+        },
         {
           "id": "polish-phone-conversations",
           "status": "available",
@@ -2427,7 +2805,7 @@
         {
           "id": "job-interview",
           "status": "available",
-          "category": "Практический польский язык",
+          "category": "Польский для жизни",
           "questionSource": "https://expres-polish.pl/scripts/job-interview-data.js",
           "title": "Как пройти собеседование на польском языке",
           "description": "Подготовьтесь к собеседованию в Польше: 25 вопросов работодателя, примеры ответов, полезные фразы и интерактивный тест.",
@@ -2449,7 +2827,7 @@
         {
           "id": "false-friends",
           "status": "available",
-          "category": "Польский язык",
+          "category": "Лексика и грамматика",
           "questionSource": "https://expres-polish.pl/scripts/false-friends-data.js",
           "title": "Ложные друзья переводчика: 30 польских слов",
           "description": "Почему owoce означает фрукты, pensja — зарплату, а dywan — ковёр? Изучайте польские слова, которые легко понять неправильно, и проверьте свои знания с помощью интерактивного теста.",
@@ -2471,7 +2849,7 @@
         {
           "id": "geographical-names",
           "status": "available",
-          "category": "Польский язык",
+          "category": "Лексика и грамматика",
           "questionSource": "https://expres-polish.pl/scripts/geography-data.js",
           "title": "Страны и города на польском языке: названия, склонение и тест",
           "description": "Почему Италия по-польски Włochy, а Германия Niemcy? Изучайте географические названия, правильное склонение и предлоги. Закрепите знания с помощью интерактивного теста из 10 вопросов.",
@@ -2493,7 +2871,7 @@
         {
           "id": "restaurant-guide",
           "status": "available",
-          "category": "Изучение языка",
+          "category": "Польский для жизни",
           "questionSource": "https://expres-polish.pl/scripts/restaurant-data.js",
           "title": "Как заказать еду в ресторане на польском: меню, диалоги и полезные фразы",
           "description": "Учимся заказывать еду в Польше: польские фразы для ресторана, меню, общение с официантом, оплата счёта и тест из 10 вопросов.",
@@ -2515,7 +2893,7 @@
         {
           "id": "office-visit",
           "status": "available",
-          "category": "Изучение языка",
+          "category": "Польский для жизни",
           "questionSource": "https://expres-polish.pl/scripts/office-data.js",
           "title": "Как общаться в польском ужонде: PESEL, meldunek, документы и полезные фразы",
           "description": "Учим польский для посещения ужонда: PESEL, meldunek, документы, заявления, полезные диалоги и тест из 10 вопросов от Expres Polish.",
@@ -2537,7 +2915,7 @@
         {
           "id": "doctor-appointment",
           "status": "available",
-          "category": "Изучение языка",
+          "category": "Польский для жизни",
           "questionSource": "https://expres-polish.pl/scripts/doctor-data.js",
           "title": "Как записаться к врачу в Польше: полезные польские фразы и диалоги",
           "description": "Учимся записываться к врачу на польском языке. Полезные слова, диалоги, запись через NFZ, описание симптомов и тест из 10 вопросов.",
@@ -2559,7 +2937,7 @@
         {
           "id": "self-introduction-v1",
           "status": "available",
-          "category": "Изучение языка",
+          "category": "Разговорный польский",
           "questionSource": "https://expres-polish.pl/scripts/introduction-data.js",
           "title": "Как рассказать о себе на польском языке: фразы, примеры и тест",
           "description": "Фразы и примеры самопрезентации на польском, типичные ошибки, тест из 10 вопросов и конструктор собственного рассказа.",
@@ -2713,9 +3091,31 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "b25021c38857b8213de2172887abc246799a7b175dec621c18fdf6253a99078a",
+      "content_sha256": "438f80ab74ae3314b44fc97b3ecabed40fcb1660081aa0ffd7a466ba36fcb2db",
       "bankQuestionCount": 320,
       "tests": [
+        {
+          "id": "polish-shopping",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/polish-shopping-data.js",
+          "title": "Польська мова в магазині та супермаркеті",
+          "description": "Перевірте знання польської лексики для покупок, цін, акцій, ваги продуктів та спілкування з продавцями.",
+          "url": "https://expres-polish.pl/testuvannia/#topic-polish-shopping",
+          "article": "https://expres-polish.pl/blog/polska-mova-v-mahazyni/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 10,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A0–A2"
+        },
         {
           "id": "polish-phone-conversations",
           "status": "available",
@@ -2807,7 +3207,7 @@
         {
           "id": "job-interview",
           "status": "available",
-          "category": "Практична польська мова",
+          "category": "Польська для життя",
           "questionSource": "https://expres-polish.pl/scripts/job-interview-data.js",
           "title": "Як пройти співбесіду польською мовою",
           "description": "Підготуйтеся до співбесіди в Польщі: 25 запитань роботодавця, приклади відповідей, корисні фрази та інтерактивний тест.",
@@ -2829,7 +3229,7 @@
         {
           "id": "false-friends",
           "status": "available",
-          "category": "Польська мова",
+          "category": "Лексика та граматика",
           "questionSource": "https://expres-polish.pl/scripts/false-friends-data.js",
           "title": "Фальшиві друзі перекладача: 30 польських слів",
           "description": "Чому owoce означає фрукти, pensja — зарплату, а dywan — килим? Вивчайте польські слова, які легко зрозуміти неправильно, та перевірте свої знання за допомогою інтерактивного тесту.",
@@ -2851,7 +3251,7 @@
         {
           "id": "geographical-names",
           "status": "available",
-          "category": "Польська мова",
+          "category": "Лексика та граматика",
           "questionSource": "https://expres-polish.pl/scripts/geography-data.js",
           "title": "Країни та міста польською мовою: назви, відмінювання і тест",
           "description": "Чому Італія польською Włochy, а Німеччина Niemcy? Вивчайте географічні назви, правильне відмінювання та прийменники. Закріпіть знання за допомогою інтерактивного тесту з 10 запитань.",
@@ -2873,7 +3273,7 @@
         {
           "id": "restaurant-guide",
           "status": "available",
-          "category": "Вивчення мови",
+          "category": "Польська для життя",
           "questionSource": "https://expres-polish.pl/scripts/restaurant-data.js",
           "title": "Як замовити їжу в ресторані польською: меню, діалоги та корисні фрази",
           "description": "Вчимося замовляти їжу в Польщі: польські фрази для ресторану, меню, спілкування з офіціантом, оплата рахунку та тест із 10 запитань.",
@@ -2895,7 +3295,7 @@
         {
           "id": "office-visit",
           "status": "available",
-          "category": "Вивчення мови",
+          "category": "Польська для життя",
           "questionSource": "https://expres-polish.pl/scripts/office-data.js",
           "title": "Як спілкуватися в ужонді польською: PESEL, meldunek, документи та корисні фрази",
           "description": "Вчимо польську для візиту до ужонду: PESEL, meldunek, документи, заяви, корисні діалоги та тест із 10 запитань від Expres Polish.",
@@ -2917,7 +3317,7 @@
         {
           "id": "doctor-appointment",
           "status": "available",
-          "category": "Вивчення мови",
+          "category": "Польська для життя",
           "questionSource": "https://expres-polish.pl/scripts/doctor-data.js",
           "title": "Як записатися до лікаря в Польщі: корисні польські фрази та діалоги",
           "description": "Вчимося записуватися до лікаря польською. Корисні слова, діалоги в реєстратурі, NFZ, опис симптомів і тест із 10 запитань.",
@@ -2939,7 +3339,7 @@
         {
           "id": "self-introduction-v1",
           "status": "available",
-          "category": "Вивчення мови",
+          "category": "Розмовна польська",
           "questionSource": "https://expres-polish.pl/scripts/introduction-data.js",
           "title": "Як розповісти про себе польською мовою: фрази, приклади та тест",
           "description": "Фрази та приклади самопрезентації польською, типові помилки, тест із 10 запитань і конструктор власної розповіді.",

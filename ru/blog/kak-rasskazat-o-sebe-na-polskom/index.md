@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-po
 
 Издатель: Expres Polish
 
+Категория: Разговорный польский
+Category ID: `spoken-polish`
+
 Обновлено: 2026-11-03
 
 Автор: [Светлана Загвоздкина](https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina)

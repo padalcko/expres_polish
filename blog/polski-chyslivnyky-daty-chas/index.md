@@ -1,6 +1,6 @@
 # Польські числівники, дати та час: повний практичний посібник
 
-Рівень: A0–A2 · Категорія: Практична польська мова · Інтерактивний тест · Запитань: 30 · Центр тестування: https://expres-polish.pl/testuvannia/
+Рівень: A0–A2 · Категорія: Лексика та граматика · Інтерактивний тест · Запитань: 30 · Центр тестування: https://expres-polish.pl/testuvannia/
 
 Джерело HTML: https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/
 
@@ -13,6 +13,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-chyslivnyky-daty-ch
 Автор (@id): `https://expres-polish.pl/#person-daria`
 
 Видавець: Expres Polish
+
+Категорія: Лексика та граматика
+Category ID: `vocabulary-grammar`
 
 Оновлено: 2026-12-14
 

@@ -343,6 +343,16 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## Оберіть тему для навчання
+
+Знайдіть корисні матеріали за темою або оберіть статті з інтерактивними тестами, щоб перевірити свої знання польської мови.
+
+## [Польська мова в магазині та супермаркеті](https://expres-polish.pl/blog/polska-mova-v-mahazyni/)
+
+Навчіться робити покупки польською, розуміти цінники, акції та спілкуватися з продавцями. 60 слів, практичні діалоги й тест.
+
+[Читати статтю](https://expres-polish.pl/blog/polska-mova-v-mahazyni/)
+
 ## [Як спілкуватися телефоном польською мовою](https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/)
 
 Навчіться телефонувати польською, домовлятися про зустрічі, записуватися до лікаря та спілкуватися з роботодавцями. 60 фраз, діалоги й тест.
@@ -473,7 +483,7 @@ Powodzenia! 🇵🇱
 
 # 100 найуживаніших польських дієслів із перекладом та прикладами
 
-Рівень: A1–A2 · Категорія: Практична польська мова · Інтерактивний тест · Запитань: 25 · Центр тестування: https://expres-polish.pl/testuvannia/
+Рівень: A1–A2 · Категорія: Лексика та граматика · Інтерактивний тест · Запитань: 25 · Центр тестування: https://expres-polish.pl/testuvannia/
 
 Джерело HTML: https://expres-polish.pl/blog/100-polskykh-diiesliv/
 
@@ -486,6 +496,9 @@ Language versions: [uk](https://expres-polish.pl/blog/100-polskykh-diiesliv/), [
 Автор (@id): `https://expres-polish.pl/#person-ola`
 
 Видавець: Expres Polish
+
+Категорія: Лексика та граматика
+Category ID: `vocabulary-grammar`
 
 Оновлено: 2026-12-10
 
@@ -1542,6 +1555,9 @@ Language versions: [uk](https://expres-polish.pl/blog/b1-chy-telc-2026/), [ru](h
 
 Видавець: Expres Polish
 
+Категорія: Іспити та сертифікати
+Category ID: `exams-certificates`
+
 Оновлено: 2026-10-26
 
 Автор: [Дарія](https://expres-polish.pl/nasha-komanda/#person-daria)
@@ -1649,6 +1665,9 @@ Language versions: [uk](https://expres-polish.pl/blog/falshyvi-druzi-perekladach
 Автор (@id): `https://expres-polish.pl/#person-ola`
 
 Видавець: Expres Polish
+
+Категорія: Лексика та граматика
+Category ID: `vocabulary-grammar`
 
 Оновлено: 2026-11-25
 
@@ -2251,6 +2270,9 @@ Language versions: [uk](https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/)
 
 Видавець: Expres Polish
 
+Категорія: Лексика та граматика
+Category ID: `vocabulary-grammar`
+
 Оновлено: 2026-11-25
 
 Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)
@@ -2677,6 +2699,9 @@ Language versions: [uk](https://expres-polish.pl/blog/onlain-testy-polskoi-movy/
 
 Видавець: Expres Polish
 
+Категорія: Новини школи
+Category ID: `school-news`
+
 Оновлено: 2026-12-07
 
 Автор: [Команда школи польської мови Expres Polish](https://expres-polish.pl/)
@@ -2881,7 +2906,7 @@ Language versions: [uk](https://expres-polish.pl/blog/onlain-testy-polskoi-movy/
 
 # Як орендувати квартиру в Польщі: польська лексика, запитання та діалоги
 
-Рівень: A1–A2 · Категорія: Практична польська мова · Інтерактивний тест · Центр тестування: https://expres-polish.pl/testuvannia/
+Рівень: A1–A2 · Категорія: Польська для життя · Інтерактивний тест · Центр тестування: https://expres-polish.pl/testuvannia/
 
 Джерело HTML: https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/
 
@@ -2894,6 +2919,9 @@ Language versions: [uk](https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi
 Автор (@id): `https://expres-polish.pl/#person-nikola`
 
 Видавець: Expres Polish
+
+Категорія: Польська для життя
+Category ID: `everyday-polish`
 
 Оновлено: 2026-12-08
 
@@ -3668,6 +3696,9 @@ Language versions: [uk](https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz
 
 Видавець: Expres Polish
 
+Категорія: Іспити та сертифікати
+Category ID: `exams-certificates`
+
 Оновлено: 2026-11-30
 
 Автор: [Дарія](https://expres-polish.pl/nasha-komanda/#person-daria)
@@ -4185,6 +4216,9 @@ Language versions: [uk](https://expres-polish.pl/blog/pidhotovka-do-b1/), [ru](h
 
 Видавець: Expres Polish
 
+Категорія: Іспити та сертифікати
+Category ID: `exams-certificates`
+
 Оновлено: 2026-10-26
 
 Автор: [Дарія](https://expres-polish.pl/nasha-komanda/#person-daria)
@@ -4297,9 +4331,659 @@ Expres Polish пропонує [підготовку до державного B
 
 ---
 
+# Польська мова в магазині та супермаркеті: 60 корисних слів, діалоги та тест
+
+Джерело HTML: https://expres-polish.pl/blog/polska-mova-v-mahazyni/
+
+Language: uk
+
+Language versions: [uk](https://expres-polish.pl/blog/polska-mova-v-mahazyni/), [ru](https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/)
+
+> Вивчіть польську мову для покупок у Польщі. 60 корисних слів і фраз, 6 практичних діалогів, пояснення цін, акцій та інтерактивний тест.
+
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Видавець: Expres Polish
+
+Категорія: Польська для життя
+Category ID: `everyday-polish`
+
+Оновлено: 2026-12-16
+
+Автор: [Нікола](https://expres-polish.pl/nasha-komanda/#person-nikola)
+
+Викладачка польської мови
+
+Опубліковано: 16.12.2026
+
+## Вступ
+
+Перший похід до польського супермаркету після переїзду до Польщі може стати справжнім мовним випробуванням. Навіть якщо ви вже знаєте основні польські слова, написи на цінниках, назви продуктів та запитання касира іноді викликають труднощі.
+
+Що означає cena za kilogram? Чому касир запитує про kartę lojalnościową? Як попросити пакет, знайти потрібний товар або повідомити, що ціна на касі відрізняється від зазначеної на полиці?
+
+Команда школи польської мови Expres Polish підготувала цей матеріал для людей, які тільки приїхали до Польщі, починають вивчати польську мову або хочуть впевненіше почуватися в повсякденних ситуаціях.
+
+Мета статті полягає не лише у вивченні нової лексики. Ми допоможемо вам зрозуміти, як відбуваються покупки в польських магазинах, які запитання можуть ставити продавці та як на них відповідати.
+
+Читайте [польські фрази](https://expres-polish.pl/blog/spilkuvannia-telefonom-polskoiu/) вголос, повторюйте діалоги та намагайтеся використовувати вивчені конструкції під час наступного походу до магазину.
+
+Наприкінці статті на вас чекає інтерактивний тест, який допоможе закріпити матеріал.
+
+## Коротко про головне
+
+Для перших самостійних покупок польською мовою запам'ятайте п'ять конструкцій:
+
+- Gdzie znajdę...? — Де я знайду...?
+
+- Ile to kosztuje? — Скільки це коштує?
+
+- Czy jest promocja? — Чи є акція?
+
+- Poproszę kilogram jabłek. — Мені, будь ласка, кілограм яблук.
+
+- Kartą, proszę. — Карткою, будь ласка.
+
+Ці фрази допоможуть знайти товар, уточнити ціну, зробити замовлення та розрахуватися за покупки.
+
+## Як відбуваються покупки в Польщі?
+
+У більшості супермаркетів покупці самостійно вибирають товари, складають їх у кошик або візок і розраховуються на звичайній касі чи касі самообслуговування.
+
+У невеликих магазинах, пекарнях та м'ясних відділах часто потрібно звертатися до продавця.
+
+У повсякденному житті ви можете зустріти такі торговельні мережі, як Biedronka, Lidl, Aldi, Kaufland, Auchan, Carrefour та Żabka.
+
+Правила акцій, використання карток лояльності, зважування товарів та повернення покупок можуть відрізнятися залежно від магазину.
+
+Саме тому важливо розуміти не лише назви продуктів, але й основні запитання продавців.
+
+## 60 [польських слів](https://expres-polish.pl/blog/100-polskykh-diiesliv/) та фраз для покупок
+
+### Магазин та його відділи
+
+| Польською | Українською |
+| --- | --- |
+| Sklep | Магазин |
+| Supermarket | Супермаркет |
+| Koszyk | Кошик |
+| Wózek sklepowy | Торговельний візок |
+| Półka | Полиця |
+| Dział | Відділ |
+| Kasa | Каса |
+| Kasa samoobsługowa | Каса самообслуговування |
+| Kolejka | Черга |
+| Sprzedawca | Продавець |
+
+### Основні продукти
+
+| Польською | Українською |
+| --- | --- |
+| Chleb | Хліб |
+| Bułka | Булочка |
+| Mleko | Молоко |
+| Masło | Вершкове масло |
+| Jajka | Яйця |
+| Ser | Сир |
+| Mięso | М'ясо |
+| Wędlina | Ковбасні та м'ясні вироби |
+| Warzywa | Овочі |
+| Owoce | Фрукти |
+
+### Вага, кількість та упаковка
+
+| Польською | Українською |
+| --- | --- |
+| Kilogram | Кілограм |
+| Pół kilograma | Пів кілограма |
+| Dekagram | Декаграм, 10 грамів |
+| Gram | Грам |
+| Litr | Літр |
+| Sztuka | Штука |
+| Opakowanie | Упаковка |
+| Butelka | Пляшка |
+| Puszka | Бляшанка |
+| Zgrzewka | Блок товарів у спільній упаковці |
+
+### Ціни та акції
+
+| Польською | Українською |
+| --- | --- |
+| Cena | Ціна |
+| Promocja | Акція |
+| Rabat | Знижка |
+| Obniżka | Зниження ціни |
+| Cena regularna | Звичайна ціна |
+| Cena za kilogram | Ціна за кілограм |
+| Cena za sztukę | Ціна за штуку |
+| Taniej | Дешевше |
+| Drożej | Дорожче |
+| Karta lojalnościowa | Картка лояльності |
+
+### Оплата та документи
+
+| Польською | Українською |
+| --- | --- |
+| Gotówka | Готівка |
+| Karta płatnicza | Платіжна картка |
+| Płatność | Оплата |
+| Paragon | Касовий чек |
+| Faktura | Рахунок-фактура |
+| Reszta | Решта |
+| Terminal | Платіжний термінал |
+| Torba | Сумка або пакет |
+| Reklamacja | Претензія щодо товару |
+| Zwrot | Повернення |
+
+### Найкорисніші фрази
+
+| Польською | Українською |
+| --- | --- |
+| Gdzie znajdę...? | Де я знайду...? |
+| Ile to kosztuje? | Скільки це коштує? |
+| Czy jest promocja? | Чи є акція? |
+| Czy mają Państwo...? | Чи є у вас...? |
+| Poproszę kilogram jabłek. | Мені, будь ласка, кілограм яблук. |
+| Czy mogę zapłacić kartą? | Чи можу я заплатити карткою? |
+| Kartą, proszę. | Карткою, будь ласка. |
+| Poproszę torbę. | Мені, будь ласка, пакет. |
+| Poproszę paragon. | Мені, будь ласка, чек. |
+| To wszystko, dziękuję. | Це все, дякую. |
+
+## Як правильно називати вагу продуктів?
+
+У Польщі під час покупок продуктів на вагу часто використовують слово dekagram, скорочено dag.
+
+Один декаграм дорівнює десяти грамам.
+
+| Польською | Вага |
+| --- | --- |
+| Pięć deka | 50 г |
+| Dziesięć deka | 100 г |
+| Piętnaście deka | 150 г |
+| Dwadzieścia deka | 200 г |
+| Trzydzieści deka | 300 г |
+| Pół kilograma | 500 г |
+| Kilogram | 1000 г |
+
+Наприклад:
+
+Poproszę dwadzieścia deka szynki.
+
+Мені, будь ласка, 200 грамів шинки.
+
+Poproszę pół kilograma sera.
+
+Мені, будь ласка, пів кілограма сиру.
+
+У розмовній польській мові deka часто використовується замість повного слова dekagram.
+
+Для додаткового тренування прочитайте нашу статтю про [польські числівники, дати та час](https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/).
+
+## Як читати цінники та акції в Польщі?
+
+Ціна, яку ви бачите великими цифрами на ціннику, іноді залежить від додаткових умов.
+
+Звертайте увагу на такі написи:
+
+- Przy zakupie dwóch sztuk — при купівлі двох одиниць.
+
+- Z kartą lojalnościową — з карткою лояльності.
+
+- Z aplikacją — із застосунком.
+
+- Do wyczerpania zapasów — до вичерпання запасів.
+
+- Limit na klienta — обмеження кількості на одного покупця.
+
+- Cena regularna — звичайна ціна.
+
+- Drugi produkt taniej — другий товар дешевше.
+
+- Najniższa cena z 30 dni przed obniżką — найнижча ціна за 30 днів до зниження.
+
+Наприклад, якщо товар коштує 4,99 zł за умови купівлі двох одиниць, це не обов'язково означає, що одна одиниця коштуватиме стільки ж.
+
+Читайте повні умови акції.
+
+Якщо щось незрозуміло, запитайте:
+
+Czy ta cena obowiązuje przy zakupie jednej sztuki?
+
+Чи діє ця ціна при купівлі однієї одиниці?
+
+Czy potrzebna jest karta lojalnościowa?
+
+Чи потрібна картка лояльності?
+
+## Що найчастіше запитує касир?
+
+| Польською | Українською |
+| --- | --- |
+| Kartą czy gotówką? | Карткою чи готівкою? |
+| Czy ma Pan kartę lojalnościową? | Чи маєте ви картку лояльності? |
+| Czy ma Pani aplikację? | Чи маєте ви застосунок? |
+| Czy potrzebuje Pan torby? | Чи потрібен вам пакет? |
+| Czy potrzebuje Pani faktury? | Чи потрібен вам рахунок-фактура? |
+| Czy to wszystko? | Це все? |
+| Czy coś jeszcze? | Щось іще? |
+| Proszę przyłożyć kartę. | Прикладіть картку. |
+| Proszę wpisać PIN. | Введіть PIN-код. |
+| Proszę zabrać paragon. | Заберіть чек. |
+
+Якщо не маєте картки лояльності, достатньо відповісти:
+
+Nie, dziękuję.
+
+Якщо бажаєте розрахуватися карткою:
+
+Kartą, proszę.
+
+Якщо потрібен пакет:
+
+Tak, poproszę torbę.
+
+## 6 [практичних діалогів](https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoyu/) польською мовою
+
+Усі діалоги є навчальними прикладами.
+
+### Діалог 1. Пошук товару в супермаркеті
+
+A: Przepraszam, gdzie znajdę mleko?
+
+B: W dziale nabiału, na końcu sklepu.
+
+A: A gdzie są jajka?
+
+B: Obok lodówek.
+
+A: Dziękuję za pomoc.
+
+B: Proszę bardzo.
+
+**Переклад:**
+
+A: Вибачте, де я знайду молоко?
+
+B: У молочному відділі, наприкінці магазину.
+
+A: А де яйця?
+
+B: Поруч із холодильниками.
+
+A: Дякую за допомогу.
+
+B: Будь ласка.
+
+### Діалог 2. Покупки в пекарні
+
+A: Dzień dobry, poproszę chleb i trzy bułki.
+
+B: Czy coś jeszcze?
+
+A: Tak, poproszę dwa pączki.
+
+B: To wszystko?
+
+A: Tak, dziękuję.
+
+B: Razem dwanaście złotych.
+
+**Переклад:**
+
+A: Добрий день, мені, будь ласка, хліб і три булочки.
+
+B: Щось іще?
+
+A: Так, ще два пончики.
+
+B: Це все?
+
+A: Так, дякую.
+
+B: Разом дванадцять злотих.
+
+### Діалог 3. Покупка продуктів на вагу
+
+A: Dzień dobry, poproszę dwadzieścia deka szynki.
+
+B: W plasterkach czy w kawałku?
+
+A: W plasterkach, proszę.
+
+B: Czy może być trochę więcej?
+
+A: Tak, oczywiście.
+
+B: Czy coś jeszcze?
+
+A: Nie, dziękuję.
+
+**Переклад:**
+
+A: Добрий день, мені, будь ласка, 200 грамів шинки.
+
+B: Нарізкою чи шматком?
+
+A: Нарізкою, будь ласка.
+
+B: Можна трохи більше?
+
+A: Так, звичайно.
+
+B: Щось іще?
+
+A: Ні, дякую.
+
+### Діалог 4. Уточнення умов акції
+
+A: Przepraszam, czy ten produkt jest w promocji?
+
+B: Tak, przy zakupie dwóch sztuk.
+
+A: A ile kosztuje jedna sztuka?
+
+B: Siedem złotych.
+
+A: Czy potrzebna jest karta lojalnościowa?
+
+B: Tak.
+
+A: Rozumiem, dziękuję.
+
+**Переклад:**
+
+A: Вибачте, цей товар за акцією?
+
+B: Так, при купівлі двох одиниць.
+
+A: А скільки коштує одна одиниця?
+
+B: Сім злотих.
+
+A: Чи потрібна картка лояльності?
+
+B: Так.
+
+A: Розумію, дякую.
+
+### Діалог 5. Розрахунок на касі
+
+A: Dzień dobry. Czy ma Pani kartę lojalnościową?
+
+B: Nie, dziękuję.
+
+A: Czy potrzebuje Pani torby?
+
+B: Tak, poproszę.
+
+A: Kartą czy gotówką?
+
+B: Kartą, proszę.
+
+A: Proszę przyłożyć kartę.
+
+B: Dziękuję. Do widzenia!
+
+**Переклад:**
+
+A: Добрий день. Чи маєте ви картку лояльності?
+
+B: Ні, дякую.
+
+A: Чи потрібен вам пакет?
+
+B: Так, будь ласка.
+
+A: Карткою чи готівкою?
+
+B: Карткою, будь ласка.
+
+A: Прикладіть картку.
+
+B: Дякую. До побачення!
+
+### Діалог 6. Ціна на касі відрізняється від цінника
+
+A: Przepraszam, cena na półce była inna.
+
+B: Jaka cena była na półce?
+
+A: Cztery złote dziewięćdziesiąt dziewięć groszy.
+
+B: Chwileczkę, sprawdzę.
+
+A: Dobrze, dziękuję.
+
+B: Już wyjaśniam sytuację.
+
+**Переклад:**
+
+A: Вибачте, ціна на полиці була іншою.
+
+B: Яка ціна була на полиці?
+
+A: Чотири злотих дев'яносто дев'ять грошів.
+
+B: Хвилинку, я перевірю.
+
+A: Добре, дякую.
+
+B: Зараз з'ясую ситуацію.
+
+## Як користуватися касою самообслуговування?
+
+На касах самообслуговування можуть з'являтися такі повідомлення:
+
+- Zeskanuj produkt — відскануйте товар.
+
+- Połóż produkt w strefie pakowania — покладіть товар у зону пакування.
+
+- Wybierz sposób płatności — виберіть спосіб оплати.
+
+- Zakończ zakupy — завершіть покупки.
+
+- Wezwij pracownika — викличте працівника.
+
+- Zabierz paragon — заберіть чек.
+
+Інтерфейси кас можуть відрізнятися залежно від магазину.
+
+Якщо виникла проблема, скажіть:
+
+Przepraszam, potrzebuję pomocy przy kasie.
+
+Вибачте, мені потрібна допомога біля каси.
+
+## Як попросити повернути товар або подати претензію?
+
+Запам'ятайте дві різні конструкції:
+
+Chciałbym zwrócić ten produkt.
+
+Я хотів би повернути цей товар.
+
+Chciałabym złożyć reklamację.
+
+Я хотіла б подати претензію щодо товару.
+
+Zwrot і reklamacja не є тотожними поняттями.
+
+Повернення справного товару, придбаного у звичайному стаціонарному магазині, зазвичай залежить від політики продавця. Якщо товар має недоліки або не відповідає договору, можуть застосовуватися законодавчі права споживача.
+
+Цей розділ призначений для вивчення польської лексики, а не для надання юридичних консультацій.
+
+## 10 типових мовних помилок
+
+### 1. Неправильний відмінок після назви кількості
+
+Неправильно: Kilogram jabłka.
+
+Правильно: Kilogram jabłek.
+
+### 2. Плутанина між sklep та magazyn
+
+Sklep — магазин.
+
+Magazyn — склад.
+
+### 3. Плутанина між cena та koszt
+
+Cena — ціна.
+
+Koszt — вартість або витрати.
+
+Для запитання про ціну товару природно сказати Ile to kosztuje?
+
+### 4. Неправильна форма оплати
+
+Неправильно: Płacę karta.
+
+Правильно: Płacę kartą.
+
+### 5. Плутанина між paragon та faktura
+
+Paragon — касовий чек.
+
+Faktura — рахунок-фактура.
+
+### 6. Неправильне розуміння deka
+
+Dwadzieścia deka — це 200 грамів, а не 20 грамів.
+
+### 7. Плутанина між masło та olej
+
+Masło — вершкове масло.
+
+Olej — олія.
+
+### 8. Неправильне вживання grosz
+
+Jeden grosz, dwa grosze, pięć groszy.
+
+### 9. Надто категоричне прохання
+
+Замість прямого Daj mi chleb у магазині ввічливіше сказати Poproszę chleb.
+
+### 10. Плутанина між promocja та rabat
+
+Promocja — акційна пропозиція.
+
+Rabat — знижка.
+
+## Практичне завдання
+
+Уявіть, що ви прийшли до супермаркету з таким списком покупок:
+
+- один хліб;
+
+- три булочки;
+
+- один літр молока;
+
+- пів кілограма яблук;
+
+- 200 грамів шинки;
+
+- десять яєць.
+
+Складіть список польською мовою.
+
+Після цього відтворіть діалог із продавцем, уточніть ціну товарів, попросіть пакет і повідомте, що бажаєте розрахуватися карткою.
+
+Приклад списку для самоперевірки:
+
+Jeden chleb, trzy bułki, litr mleka, pół kilograma jabłek, dwadzieścia deka szynki, dziesięć jajek.
+
+## Семиденний план навчання
+
+День 1. Вивчіть назви відділів магазину та основних продуктів.
+
+День 2. Повторіть польські числівники, вагу та кількість.
+
+День 3. Потренуйтеся читати цінники й умови акцій.
+
+День 4. Прочитайте вголос діалоги з продавцями.
+
+День 5. Складіть власний список покупок польською мовою.
+
+День 6. Використайте щонайменше три нові польські фрази під час реальних покупок.
+
+День 7. Пройдіть інтерактивний тест і повторіть складні слова.
+
+## Перевірте свої знання
+
+Тепер, коли ви ознайомилися з польською лексикою для покупок, пропонуємо перевірити свої знання.
+
+Безкоштовний інтерактивний тест містить 25 запитань, які допоможуть закріпити назви продуктів, одиниці ваги, способи оплати, ввічливі фрази та розуміння типових ситуацій у польських магазинах.
+
+Повторюйте тест декілька разів. Намагайтеся використовувати вивчені фрази не лише під час тестування, а й у реальному житті.
+
+[Більше безкоштовних тестів з польської мови](https://expres-polish.pl/testuvannia/)
+
+## Часті запитання
+
+### Як запитати польською, де знаходиться потрібний товар?
+
+Скажіть Gdzie znajdę...? і додайте назву товару. Наприклад: Gdzie znajdę mleko?
+
+### Як запитати, скільки коштує товар?
+
+Ile to kosztuje? Це універсальна фраза для запитання про ціну.
+
+### Що означає deka в польському магазині?
+
+Deka — розмовне позначення декаграма. Один декаграм дорівнює 10 грамам.
+
+### Як попросити 200 грамів шинки?
+
+Poproszę dwadzieścia deka szynki.
+
+### Як сказати, що я плачу карткою?
+
+Kartą, proszę. Також можна сказати Zapłacę kartą.
+
+### Як попросити пакет?
+
+Poproszę torbę. Це ввічливе прохання дати пакет або сумку для покупок.
+
+### Що означає karta lojalnościowa?
+
+Це картка лояльності, яка може надавати доступ до спеціальних цін, акцій або інших переваг відповідно до правил магазину.
+
+### Як повідомити, що ціна на полиці була іншою?
+
+Przepraszam, cena na półce była inna.
+
+### Чи можна повернути справний товар у польський магазин?
+
+Для покупок у стаціонарному магазині можливість повернення справного товару зазвичай залежить від політики продавця. Уточнюйте правила конкретного магазину.
+
+### Де вивчати практичну польську мову у Вроцлаві?
+
+У школі Expres Polish у Вроцлаві можна розвивати навички спілкування польською мовою, тренувати повсякденні ситуації та використовувати безкоштовні навчальні матеріали й інтерактивні тести.
+
+## Висновок
+
+Покупки в польському магазині є чудовою можливістю щодня практикувати польську мову.
+
+Навіть кілька простих фраз допоможуть вам самостійно знаходити товари, розуміти запитання касира, уточнювати ціни та почуватися впевненіше.
+
+Не бійтеся говорити польською, навіть якщо поки що робите помилки. Регулярна практика допомагає поступово перетворювати вивчену лексику на навички реального спілкування.
+
+У школі Expres Polish ми допомагаємо учням вивчати польську мову для життя, роботи та повсякденного спілкування в Польщі.
+
+## Вивчайте польську мову для реального життя
+
+Навчайтеся разом з Expres Polish, тренуйте повсякденні ситуації та почувайтеся впевненіше в Польщі.
+
+[Записатися на безкоштовне пробне заняття](https://expres-polish.pl/#programs) [Перейти до центру тестування](https://expres-polish.pl/testuvannia/)
+
+---
+
 # Польські числівники, дати та час: повний практичний посібник
 
-Рівень: A0–A2 · Категорія: Практична польська мова · Інтерактивний тест · Запитань: 30 · Центр тестування: https://expres-polish.pl/testuvannia/
+Рівень: A0–A2 · Категорія: Лексика та граматика · Інтерактивний тест · Запитань: 30 · Центр тестування: https://expres-polish.pl/testuvannia/
 
 Джерело HTML: https://expres-polish.pl/blog/polski-chyslivnyky-daty-chas/
 
@@ -4312,6 +4996,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-chyslivnyky-daty-ch
 Автор (@id): `https://expres-polish.pl/#person-daria`
 
 Видавець: Expres Polish
+
+Категорія: Лексика та граматика
+Category ID: `vocabulary-grammar`
 
 Оновлено: 2026-12-14
 
@@ -5393,6 +6080,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-filmy-ta-serialy-dl
 
 Видавець: Expres Polish
 
+Категорія: Поради для навчання
+Category ID: `learning-tips`
+
 Оновлено: 2026-10-28
 
 Автор: [Нікола](https://expres-polish.pl/nasha-komanda/#person-nikola)
@@ -5588,6 +6278,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-sviata-ta-tradytsii
 Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
 
 Видавець: Expres Polish
+
+Категорія: Культура та традиції
+Category ID: `culture-traditions`
 
 Оновлено: 2026-11-05
 
@@ -5896,6 +6589,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/
 
 Видавець: Expres Polish
 
+Категорія: Розмовна польська
+Category ID: `spoken-polish`
+
 Оновлено: 2026-11-26
 
 Автор: [Нікола](https://expres-polish.pl/nasha-komanda/#person-nikola)
@@ -6125,6 +6821,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-v
 Автор (@id): `https://expres-polish.pl/#person-nikola`
 
 Видавець: Expres Polish
+
+Категорія: Розмовна польська
+Category ID: `spoken-polish`
 
 Оновлено: 2026-11-11
 
@@ -6397,6 +7096,9 @@ Language versions: [uk](https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshch
 Автор (@id): `https://expres-polish.pl/#person-nikola`
 
 Видавець: Expres Polish
+
+Категорія: Культура та традиції
+Category ID: `culture-traditions`
 
 Оновлено: 2026-11-30
 
@@ -6758,7 +7460,7 @@ Sylwester — це переддень Нового року, 31 грудня, а
 
 # Як пройти співбесіду польською мовою: 25 запитань роботодавця та готові відповіді
 
-Рівень: A2–B1 · Категорія: Практична польська мова · Інтерактивний тест
+Рівень: A2–B1 · Категорія: Польська для життя · Інтерактивний тест
 
 Джерело HTML: https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/
 
@@ -6771,6 +7473,9 @@ Language versions: [uk](https://expres-polish.pl/blog/rozmova-na-spivbesidi-pols
 Автор (@id): `https://expres-polish.pl/#person-daria`
 
 Видавець: Expres Polish
+
+Категорія: Польська для життя
+Category ID: `everyday-polish`
 
 Оновлено: 2026-12-07
 
@@ -7497,6 +8202,9 @@ Language versions: [uk](https://expres-polish.pl/blog/spilkuvannia-telefonom-pol
 
 Видавець: Expres Polish
 
+Категорія: Польська для життя
+Category ID: `everyday-polish`
+
 Оновлено: 2026-12-15
 
 Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)
@@ -8183,6 +8891,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-po
 
 Видавець: Expres Polish
 
+Категорія: Розмовна польська
+Category ID: `spoken-polish`
+
 Оновлено: 2026-11-03
 
 Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)
@@ -8537,6 +9248,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhond
 Автор (@id): `https://expres-polish.pl/#person-ola`
 
 Видавець: Expres Polish
+
+Категорія: Польська для життя
+Category ID: `everyday-polish`
 
 Оновлено: 2026-11-19
 
@@ -9032,6 +9746,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-v
 
 Видавець: Expres Polish
 
+Категорія: Поради для навчання
+Category ID: `learning-tips`
+
 Оновлено: 2026-11-11
 
 Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)
@@ -9255,6 +9972,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoy
 Автор (@id): `https://expres-polish.pl/#person-ola`
 
 Видавець: Expres Polish
+
+Категорія: Польська для життя
+Category ID: `everyday-polish`
 
 Оновлено: 2026-11-21
 
@@ -9748,6 +10468,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-zapysatysia-do-likaria
 Автор (@id): `https://expres-polish.pl/#person-ola`
 
 Видавець: Expres Polish
+
+Категорія: Польська для життя
+Category ID: `everyday-polish`
 
 Оновлено: 2026-11-06
 
@@ -10642,6 +11365,230 @@ Language versions: [uk](https://expres-polish.pl/nasha-komanda/), [ru](https://e
 
 ---
 
+# Курси польської мови у Вроцлаві та онлайн: програми і ціни
+
+Джерело HTML: https://expres-polish.pl/programy-ta-tsiny/
+
+Language: uk
+
+Language versions: [uk](https://expres-polish.pl/programy-ta-tsiny/), [ru](https://expres-polish.pl/ru/programmy-i-ceny/)
+
+> Курси A0–C1, групові від 399 zł на місяць, індивідуальні та парні заняття. Знижка 20% за повний груповий курс. Розклад і запис.
+
+[Головна](https://expres-polish.pl/) / Програми та ціни
+
+Оберіть формат, рівень та зручний графік. Навчайтеся з викладачами Expres Polish від нуля до C1.
+
+- A0–C1
+
+- 3–6 учнів у групі
+
+- Від 399 zł / місяць
+
+- Онлайн та Вроцлав
+
+[Записатися на консультацію](https://expres-polish.pl/programy-ta-tsiny/#cta)[Визначити свій рівень](https://expres-polish.pl/testuvannia/vyznachennia-rivnia/)
+
+## Формати навчання та ціни
+
+Найпопулярніший формат
+
+### Групові заняття
+
+Для тих, хто хоче регулярно практикувати польську та навчатися у невеликій групі.
+
+- 2 рази на тиждень
+
+- 90 хвилин
+
+- 3–6 людей у групі
+
+- Рівні A0–C1
+
+- Розмовна практика та підтримка
+
+Онлайн — 399 зл / місяць
+
+Офлайн (Вроцлав) — 430 зл / місяць
+
+Знижка 20% при оплаті повного курсу
+
+### Індивідуальні заняття
+
+Персональна програма під ваш рівень, графік та конкретну ціль.
+
+- 1 на 1 з викладачем
+
+- Гнучкий графік
+
+- Програма під ваші потреби
+
+- Польська для життя, роботи та іспитів
+
+Онлайн — 90 зл / 60 хв
+
+Офлайн (Вроцлав) — 105 зл / 60 хв
+
+### Парні заняття
+
+Формат для двох студентів, які хочуть навчатися разом.
+
+- 2 людини
+
+- Спільний темп навчання
+
+- Гнучкий графік
+
+- Більше практики, ніж у великій групі
+
+Онлайн — 120 зл / 60 хв за 2 людей
+
+Офлайн (Вроцлав) — 140 зл / 60 хв за 2 людей
+
+## Знижка 20% при оплаті повного курсу
+
+Для групових курсів усіх рівнів. Економія до 344 zł.
+
+**Онлайн — 1276,80 zł**
+
+замість 1596 zł
+
+**Офлайн — 1376 zł**
+
+замість 1720 zł
+
+## Актуальний набір у групи
+
+### Офлайн у Вроцлаві
+
+| Рівень | Програма | День і час | День і час |
+| --- | --- | --- | --- |
+| A0–A2 | Для початківців | Ср 19:00 | Пт 18:15 |
+| A0–A2 | Для початківців | Вт 19:00 | Чт 19:00 |
+| B1 | Підготовка до іспиту | Пн 19:00 | Ср 19:00 |
+| B1 | Підготовка до іспиту | Пн 10:00 | Пт 10:00 |
+| B2 | Розмовний курс та підготовка до іспиту | Ср 16:00 | Пт 16:30 |
+
+### Онлайн
+
+| Рівень | Програма | День і час | День і час |
+| --- | --- | --- | --- |
+| A0–A2 | Для початківців | Пн 19:15 | Чт 19:15 |
+| A0–A2 | Для початківців | Сб 09:30 | Нд 09:30 |
+| B1 | Підготовка до іспиту | Сб 10:30 | Нд 10:30 |
+| B1 | Підготовка до іспиту | Пн 19:00 | Чт 19:00 |
+| B2 | Курс польської B2 | Сб 09:00 | Нд 09:00 |
+
+Дату початку та наявність місць уточнюйте під час консультації.
+
+## Наші навчальні програми
+
+A0–A2
+
+### Польська з нуля
+
+4 місяці
+
+32 заняття по 90 хв
+
+B1
+
+### Підготовка до іспиту
+
+4 місяці
+
+Розвиток навичок самостійного спілкування
+
+B2
+
+### Розмовна польська та підготовка до іспиту
+
+4 місяці
+
+Розвиток навичок впевненого мовлення
+
+C1
+
+### Просунутий рівень
+
+4 місяці
+
+Поглиблене володіння польською мовою
+
+## Що входить у вартість навчання
+
+### Інтерактивна платформа
+
+Навчальні матеріали та інтерактивні завдання в єдиному цифровому середовищі.
+
+### Навчальні матеріали
+
+Усі необхідні матеріали вже включені у вартість навчання.
+
+### Розмовний клуб
+
+Щотижнева онлайн-практика польської мови без додаткової оплати.
+
+## Умови навчання
+
+- Групові заняття не переносяться. Пропущений матеріал опрацьовується самостійно.
+
+- Індивідуальні заняття можна перенести не пізніше ніж за 24 години до уроку.
+
+- Парні заняття можна перенести; умови уточнюйте у школі.
+
+## Не знаєте свій рівень польської?
+
+Пройдіть безкоштовний тест та оберіть програму.
+
+[Пройти тест на рівень польської](https://expres-polish.pl/testuvannia/vyznachennia-rivnia/)
+
+## Як проходить навчання
+
+Від першої заявки до результату та подальшої підтримки.
+
+1. ### Заявка
+
+Обговорюємо вашу мету, побажання та зручний графік.
+2. ### Рівень польської
+
+Визначаємо ваш рівень знань і підбираємо групу.
+3. ### Програма
+
+Обираємо формат навчання та [курс відповідно до вашої мети](https://expres-polish.pl/programy-ta-tsiny/#programs).
+4. ### Заняття
+
+Жива польська, розмовна практика, speaking clubs та зрозуміла граматика.
+5. ### Результат і підтримка
+
+Допомагаємо досягти поставленої мети та [плануємо подальше навчання](https://expres-polish.pl/kontakty/).
+
+[Залишити заявку](https://expres-polish.pl/programy-ta-tsiny/#cta)[Пройти тест на рівень](https://expres-polish.pl/testuvannia/vyznachennia-rivnia/)
+
+## FAQ
+
+Скільки коштує груповий курс?
+
+399 zł на місяць онлайн або 430 zł офлайн. При оплаті чотирьох місяців зі знижкою 20% — 1276,80 zł або 1376 zł відповідно.
+
+Що включено у вартість?
+
+Інтерактивна платформа з матеріалами та завданнями. Усі необхідні навчальні матеріали. Онлайн-розмовний клуб раз на тиждень.
+
+Чи можна перенести заняття?
+
+Групові заняття не переносяться. Пропущений матеріал опрацьовується самостійно. Індивідуальні заняття можна перенести не пізніше ніж за 24 години до уроку. Парні заняття можна перенести; умови уточнюйте у школі.
+
+Скільки триває курс?
+
+Кожен рівень A0–A2, B1, B2, C1 триває 4 місяці. Курс з нуля до A2 — 32 уроки по 90 хв.
+
+## Почніть вивчати польську з Expres Polish
+
+Залиште заявку — визначимо ваш рівень, обговоримо ціль та допоможемо підібрати відповідний формат навчання.
+
+---
+
 # Курсы польского языка во Вроцлаве и онлайн
 
 Источник HTML: https://expres-polish.pl/ru/
@@ -10983,6 +11930,16 @@ Language versions: [uk](https://expres-polish.pl/blog/), [ru](https://expres-pol
 
 Powodzenia! 🇵🇱
 
+## Выберите тему для обучения
+
+Найдите полезные материалы по теме или выберите статьи с интерактивными тестами, чтобы проверить свои знания польского языка.
+
+## [Польский язык в магазине и супермаркете](https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/)
+
+Научитесь делать покупки на польском, понимать ценники, акции и общаться с продавцами. 60 слов, практические диалоги и тест.
+
+[Читать статью](https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/)
+
 ## [Телефонные разговоры на польском языке](https://expres-polish.pl/ru/blog/obshchenie-po-telefonu-na-polskom/)
 
 Научитесь звонить на польском, договариваться о встречах, записываться к врачу и общаться с работодателями. 60 фраз, диалоги и тест.
@@ -11113,7 +12070,7 @@ Powodzenia! 🇵🇱
 
 # 100 самых употребительных польских глаголов с переводом и примерами
 
-Уровень: A1–A2 · Категория: Практический польский язык · Интерактивный тест · Вопросов: 25 · Центр тестирования: https://expres-polish.pl/ru/testirovanie/
+Уровень: A1–A2 · Категория: Лексика и грамматика · Интерактивный тест · Вопросов: 25 · Центр тестирования: https://expres-polish.pl/ru/testirovanie/
 
 Источник HTML: https://expres-polish.pl/ru/blog/100-polskikh-glagolov/
 
@@ -11126,6 +12083,9 @@ Language versions: [uk](https://expres-polish.pl/blog/100-polskykh-diiesliv/), [
 Автор (@id): `https://expres-polish.pl/#person-ola`
 
 Издатель: Expres Polish
+
+Категория: Лексика и грамматика
+Category ID: `vocabulary-grammar`
 
 Обновлено: 2026-12-10
 
@@ -12170,7 +13130,7 @@ Robić — глагол несовершенного вида, который м
 
 # Как снять квартиру в Польше: польская лексика, вопросы и диалоги
 
-Уровень: A1–A2 · Категория: Практический польский язык · Интерактивный тест · Центр тестирования: https://expres-polish.pl/ru/testirovanie/
+Уровень: A1–A2 · Категория: Польский для жизни · Интерактивный тест · Центр тестирования: https://expres-polish.pl/ru/testirovanie/
 
 Источник HTML: https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/
 
@@ -12183,6 +13143,9 @@ Language versions: [uk](https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi
 Автор (@id): `https://expres-polish.pl/#person-nikola`
 
 Издатель: Expres Polish
+
+Категория: Польский для жизни
+Category ID: `everyday-polish`
 
 Обновлено: 2026-12-08
 
@@ -12957,6 +13920,9 @@ Language versions: [uk](https://expres-polish.pl/blog/b1-chy-telc-2026/), [ru](h
 
 Издатель: Expres Polish
 
+Категория: Экзамены и сертификаты
+Category ID: `exams-certificates`
+
 Обновлено: 2026-10-26
 
 Автор: [Дарья](https://expres-polish.pl/ru/nasha-komanda/#person-daria)
@@ -13068,6 +14034,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhond
 Автор (@id): `https://expres-polish.pl/#person-ola`
 
 Издатель: Expres Polish
+
+Категория: Польский для жизни
+Category ID: `everyday-polish`
 
 Обновлено: 2026-11-19
 
@@ -13563,6 +14532,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-po
 
 Издатель: Expres Polish
 
+Категория: Разговорный польский
+Category ID: `spoken-polish`
+
 Обновлено: 2026-11-03
 
 Автор: [Светлана Загвоздкина](https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina)
@@ -13918,6 +14890,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-v
 
 Издатель: Expres Polish
 
+Категория: Советы по обучению
+Category ID: `learning-tips`
+
 Обновлено: 2026-11-11
 
 Автор: [Светлана Загвоздкина](https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina)
@@ -14141,6 +15116,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-zamovyty-yizhu-polskoy
 Автор (@id): `https://expres-polish.pl/#person-ola`
 
 Издатель: Expres Polish
+
+Категория: Польский для жизни
+Category ID: `everyday-polish`
 
 Обновлено: 2026-11-21
 
@@ -14635,6 +15613,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-zapysatysia-do-likaria
 
 Издатель: Expres Polish
 
+Категория: Польский для жизни
+Category ID: `everyday-polish`
+
 Обновлено: 2026-11-06
 
 Автор: [Оля](https://expres-polish.pl/ru/nasha-komanda/#person-ola)
@@ -14981,6 +15962,9 @@ Language versions: [uk](https://expres-polish.pl/blog/falshyvi-druzi-perekladach
 Автор (@id): `https://expres-polish.pl/#person-ola`
 
 Издатель: Expres Polish
+
+Категория: Лексика и грамматика
+Category ID: `vocabulary-grammar`
 
 Обновлено: 2026-11-25
 
@@ -15600,6 +16584,9 @@ Language versions: [uk](https://expres-polish.pl/blog/spilkuvannia-telefonom-pol
 Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
 
 Издатель: Expres Polish
+
+Категория: Польский для жизни
+Category ID: `everyday-polish`
 
 Обновлено: 2026-12-15
 
@@ -16285,6 +17272,9 @@ Language versions: [uk](https://expres-polish.pl/blog/onlain-testy-polskoi-movy/
 
 Издатель: Expres Polish
 
+Категория: Новости школы
+Category ID: `school-news`
+
 Обновлено: 2026-12-07
 
 Автор: [Команда школы польского языка Expres Polish](https://expres-polish.pl/ru/)
@@ -16501,6 +17491,9 @@ Language versions: [uk](https://expres-polish.pl/blog/pidhotovka-do-b1/), [ru](h
 
 Издатель: Expres Polish
 
+Категория: Экзамены и сертификаты
+Category ID: `exams-certificates`
+
 Обновлено: 2026-10-26
 
 Автор: [Дарья](https://expres-polish.pl/ru/nasha-komanda/#person-daria)
@@ -16626,6 +17619,9 @@ Language versions: [uk](https://expres-polish.pl/blog/pidgotovka-do-telc-perekaz
 Автор (@id): `https://expres-polish.pl/#person-daria`
 
 Издатель: Expres Polish
+
+Категория: Экзамены и сертификаты
+Category ID: `exams-certificates`
 
 Обновлено: 2026-11-30
 
@@ -17126,7 +18122,7 @@ Urządzenie, które służy do ładowania telefonu.
 
 # Польские числительные, даты и время: полное практическое руководство
 
-Уровень: A0–A2 · Категория: Практический польский язык · Интерактивный тест · Вопросов: 30 · Центр тестирования: https://expres-polish.pl/ru/testirovanie/
+Уровень: A0–A2 · Категория: Лексика и грамматика · Интерактивный тест · Вопросов: 30 · Центр тестирования: https://expres-polish.pl/ru/testirovanie/
 
 Источник HTML: https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/
 
@@ -17139,6 +18135,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-chyslivnyky-daty-ch
 Автор (@id): `https://expres-polish.pl/#person-daria`
 
 Издатель: Expres Polish
+
+Категория: Лексика и грамматика
+Category ID: `vocabulary-grammar`
 
 Обновлено: 2026-12-14
 
@@ -18212,6 +19211,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-filmy-ta-serialy-dl
 
 Издатель: Expres Polish
 
+Категория: Советы по обучению
+Category ID: `learning-tips`
+
 Обновлено: 2026-10-28
 
 Автор: [Никола](https://expres-polish.pl/ru/nasha-komanda/#person-nikola)
@@ -18403,6 +19405,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polski-sviata-ta-tradytsii
 Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
 
 Издатель: Expres Polish
+
+Категория: Культура и традиции
+Category ID: `culture-traditions`
 
 Обновлено: 2026-11-05
 
@@ -18711,6 +19716,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polskyi-molodizhnyi-sleng/
 
 Издатель: Expres Polish
 
+Категория: Разговорный польский
+Category ID: `spoken-polish`
+
 Обновлено: 2026-11-26
 
 Автор: [Никола](https://expres-polish.pl/ru/nasha-komanda/#person-nikola)
@@ -18940,6 +19948,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-v
 Автор (@id): `https://expres-polish.pl/#person-nikola`
 
 Издатель: Expres Polish
+
+Категория: Разговорный польский
+Category ID: `spoken-polish`
 
 Обновлено: 2026-11-11
 
@@ -19199,6 +20210,656 @@ Language versions: [uk](https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-v
 
 ---
 
+# Польский язык в магазине и супермаркете: 60 полезных слов, диалоги и тест
+
+Источник HTML: https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/
+
+Language: ru
+
+Language versions: [uk](https://expres-polish.pl/blog/polska-mova-v-mahazyni/), [ru](https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/)
+
+> Выучите польский язык для покупок в Польше. 60 полезных слов и фраз, 6 практических диалогов, объяснение цен, акций и интерактивный тест.
+
+Автор (@id): `https://expres-polish.pl/#person-nikola`
+
+Издатель: Expres Polish
+
+Категория: Польский для жизни
+Category ID: `everyday-polish`
+
+Обновлено: 2026-12-16
+
+Автор: [Никола](https://expres-polish.pl/ru/nasha-komanda/#person-nikola)
+
+Преподаватель польского языка
+
+Опубликовано: 16.12.2026
+
+## Введение
+
+Первый поход в польский супермаркет после переезда в Польшу может стать настоящим языковым испытанием. Даже если вы уже знаете основные польские слова, надписи на ценниках, названия продуктов и вопросы кассира иногда вызывают трудности.
+
+Что означает cena za kilogram? Почему кассир спрашивает о karcie lojalnościowej? Как попросить пакет, найти нужный товар или сообщить, что цена на кассе отличается от указанной на полке?
+
+Команда школы польского языка Expres Polish подготовила этот материал для людей, которые только приехали в Польшу, начинают изучать польский язык или хотят увереннее чувствовать себя в повседневных ситуациях.
+
+Цель статьи заключается не только в изучении новой лексики. Мы поможем вам понять, как происходят покупки в польских магазинах, какие вопросы могут задавать продавцы и как на них отвечать.
+
+Читайте [польские фразы](https://expres-polish.pl/ru/blog/obshchenie-po-telefonu-na-polskom/) вслух, повторяйте диалоги и старайтесь использовать изученные конструкции во время следующего похода в магазин.
+
+В конце статьи вас ждёт интерактивный тест, который поможет закрепить материал.
+
+## Коротко о главном
+
+Для первых самостоятельных покупок на польском языке запомните пять конструкций:
+
+- Gdzie znajdę...? — Где я найду...?
+
+- Ile to kosztuje? — Сколько это стоит?
+
+- Czy jest promocja? — Есть ли акция?
+
+- Poproszę kilogram jabłek. — Мне, пожалуйста, килограмм яблок.
+
+- Kartą, proszę. — Картой, пожалуйста.
+
+Эти фразы помогут найти товар, уточнить цену, сделать заказ и расплатиться за покупки.
+
+## Как происходят покупки в Польше?
+
+В большинстве супермаркетов покупатели самостоятельно выбирают товары, складывают их в корзину или тележку и расплачиваются на обычной кассе или кассе самообслуживания.
+
+В небольших магазинах, пекарнях и мясных отделах часто необходимо обращаться к продавцу.
+
+В повседневной жизни можно встретить такие торговые сети, как Biedronka, Lidl, Aldi, Kaufland, Auchan, Carrefour и Żabka.
+
+Правила акций, использования карт лояльности, взвешивания товаров и возврата покупок могут различаться в зависимости от магазина.
+
+Поэтому важно понимать не только названия продуктов, но и основные вопросы продавцов.
+
+## 60 [польских слов](https://expres-polish.pl/ru/blog/100-polskikh-glagolov/) и фраз для покупок
+
+### Магазин и его отделы
+
+| По-польски | По-русски |
+| --- | --- |
+| Sklep | Магазин |
+| Supermarket | Супермаркет |
+| Koszyk | Корзина |
+| Wózek sklepowy | Торговая тележка |
+| Półka | Полка |
+| Dział | Отдел |
+| Kasa | Касса |
+| Kasa samoobsługowa | Касса самообслуживания |
+| Kolejka | Очередь |
+| Sprzedawca | Продавец |
+
+### Основные продукты
+
+| По-польски | По-русски |
+| --- | --- |
+| Chleb | Хлеб |
+| Bułka | Булочка |
+| Mleko | Молоко |
+| Masło | Сливочное масло |
+| Jajka | Яйца |
+| Ser | Сыр |
+| Mięso | Мясо |
+| Wędlina | Колбасные и мясные изделия |
+| Warzywa | Овощи |
+| Owoce | Фрукты |
+
+### Вес, количество и упаковка
+
+| По-польски | По-русски |
+| --- | --- |
+| Kilogram | Килограмм |
+| Pół kilograma | Полкилограмма |
+| Dekagram | Декаграмм, 10 граммов |
+| Gram | Грамм |
+| Litr | Литр |
+| Sztuka | Штука |
+| Opakowanie | Упаковка |
+| Butelka | Бутылка |
+| Puszka | Жестяная банка |
+| Zgrzewka | Блок товаров в общей упаковке |
+
+### Цены и акции
+
+| По-польски | По-русски |
+| --- | --- |
+| Cena | Цена |
+| Promocja | Акция |
+| Rabat | Скидка |
+| Obniżka | Снижение цены |
+| Cena regularna | Обычная цена |
+| Cena za kilogram | Цена за килограмм |
+| Cena za sztukę | Цена за штуку |
+| Taniej | Дешевле |
+| Drożej | Дороже |
+| Karta lojalnościowa | Карта лояльности |
+
+### Оплата и документы
+
+| По-польски | По-русски |
+| --- | --- |
+| Gotówka | Наличные |
+| Karta płatnicza | Платёжная карта |
+| Płatność | Оплата |
+| Paragon | Кассовый чек |
+| Faktura | Счёт-фактура |
+| Reszta | Сдача |
+| Terminal | Платёжный терминал |
+| Torba | Сумка или пакет |
+| Reklamacja | Претензия по товару |
+| Zwrot | Возврат |
+
+### Самые полезные фразы
+
+| По-польски | По-русски |
+| --- | --- |
+| Gdzie znajdę...? | Где я найду...? |
+| Ile to kosztuje? | Сколько это стоит? |
+| Czy jest promocja? | Есть ли акция? |
+| Czy mają Państwo...? | Есть ли у вас...? |
+| Poproszę kilogram jabłek. | Мне, пожалуйста, килограмм яблок. |
+| Czy mogę zapłacić kartą? | Могу ли я заплатить картой? |
+| Kartą, proszę. | Картой, пожалуйста. |
+| Poproszę torbę. | Мне, пожалуйста, пакет. |
+| Poproszę paragon. | Мне, пожалуйста, чек. |
+| To wszystko, dziękuję. | Это всё, спасибо. |
+
+## Как правильно называть вес продуктов?
+
+В Польше при покупке продуктов на вес часто используют слово dekagram, сокращённо dag.
+
+Один декаграмм равен десяти граммам.
+
+| По-польски | Вес |
+| --- | --- |
+| Pięć deka | 50 г |
+| Dziesięć deka | 100 г |
+| Piętnaście deka | 150 г |
+| Dwadzieścia deka | 200 г |
+| Trzydzieści deka | 300 г |
+| Pół kilograma | 500 г |
+| Kilogram | 1000 г |
+
+Например:
+
+Poproszę dwadzieścia deka szynki.
+
+Мне, пожалуйста, 200 граммов ветчины.
+
+Poproszę pół kilograma sera.
+
+Мне, пожалуйста, полкилограмма сыра.
+
+В разговорном польском языке deka часто используется вместо полного слова dekagram.
+
+Для дополнительной тренировки прочитайте нашу статью о [польских числительных, датах и времени](https://expres-polish.pl/ru/blog/polskie-chislitelnye-daty-vremya/).
+
+## Как читать ценники и акции в Польше?
+
+Цена, которую вы видите крупными цифрами на ценнике, иногда зависит от дополнительных условий.
+
+Обращайте внимание на следующие надписи:
+
+- Przy zakupie dwóch sztuk — при покупке двух единиц.
+
+- Z kartą lojalnościową — с картой лояльности.
+
+- Z aplikacją — с приложением.
+
+- Do wyczerpania zapasów — до исчерпания запасов.
+
+- Limit na klienta — ограничение количества на одного покупателя.
+
+- Cena regularna — обычная цена.
+
+- Drugi produkt taniej — второй товар дешевле.
+
+- Najniższa cena z 30 dni przed obniżką — самая низкая цена за 30 дней до снижения.
+
+Например, если товар стоит 4,99 zł при покупке двух единиц, это не обязательно означает, что одна единица будет стоить столько же.
+
+Читайте полные условия акции.
+
+Если что-то непонятно, спросите:
+
+Czy ta cena obowiązuje przy zakupie jednej sztuki?
+
+Действует ли эта цена при покупке одной единицы?
+
+Czy potrzebna jest karta lojalnościowa?
+
+Нужна ли карта лояльности?
+
+## Что чаще всего спрашивает кассир?
+
+| По-польски | По-русски |
+| --- | --- |
+| Kartą czy gotówką? | Картой или наличными? |
+| Czy ma Pan kartę lojalnościową? | Есть ли у вас карта лояльности? |
+| Czy ma Pani aplikację? | Есть ли у вас приложение? |
+| Czy potrzebuje Pan torby? | Нужен ли вам пакет? |
+| Czy potrzebuje Pani faktury? | Нужен ли вам счёт-фактура? |
+| Czy to wszystko? | Это всё? |
+| Czy coś jeszcze? | Что-нибудь ещё? |
+| Proszę przyłożyć kartę. | Приложите карту. |
+| Proszę wpisać PIN. | Введите PIN-код. |
+| Proszę zabrać paragon. | Заберите чек. |
+
+Если у вас нет карты лояльности, достаточно ответить:
+
+Nie, dziękuję.
+
+Если хотите расплатиться картой:
+
+Kartą, proszę.
+
+Если нужен пакет:
+
+Tak, poproszę torbę.
+
+## 6 [практических диалогов](https://expres-polish.pl/ru/blog/kak-zakazat-edu-na-polskom/) на польском языке
+
+Все диалоги являются учебными примерами.
+
+### Диалог 1. Поиск товара в супермаркете
+
+A: Przepraszam, gdzie znajdę mleko?
+
+B: W dziale nabiału, na końcu sklepu.
+
+A: A gdzie są jajka?
+
+B: Obok lodówek.
+
+A: Dziękuję za pomoc.
+
+B: Proszę bardzo.
+
+**Перевод:**
+
+A: Извините, где я найду молоко?
+
+B: В молочном отделе, в конце магазина.
+
+A: А где яйца?
+
+B: Рядом с холодильниками.
+
+A: Спасибо за помощь.
+
+B: Пожалуйста.
+
+### Диалог 2. Покупки в пекарне
+
+A: Dzień dobry, poproszę chleb i trzy bułki.
+
+B: Czy coś jeszcze?
+
+A: Tak, poproszę dwa pączki.
+
+B: To wszystko?
+
+A: Tak, dziękuję.
+
+B: Razem dwanaście złotych.
+
+**Перевод:**
+
+A: Добрый день, мне, пожалуйста, хлеб и три булочки.
+
+B: Что-нибудь ещё?
+
+A: Да, ещё два пончика.
+
+B: Это всё?
+
+A: Да, спасибо.
+
+B: Всего двенадцать злотых.
+
+### Диалог 3. Покупка продуктов на вес
+
+A: Dzień dobry, poproszę dwadzieścia deka szynki.
+
+B: W plasterkach czy w kawałku?
+
+A: W plasterkach, proszę.
+
+B: Czy może być trochę więcej?
+
+A: Tak, oczywiście.
+
+B: Czy coś jeszcze?
+
+A: Nie, dziękuję.
+
+**Перевод:**
+
+A: Добрый день, мне, пожалуйста, 200 граммов ветчины.
+
+B: Нарезкой или куском?
+
+A: Нарезкой, пожалуйста.
+
+B: Можно немного больше?
+
+A: Да, конечно.
+
+B: Что-нибудь ещё?
+
+A: Нет, спасибо.
+
+### Диалог 4. Уточнение условий акции
+
+A: Przepraszam, czy ten produkt jest w promocji?
+
+B: Tak, przy zakupie dwóch sztuk.
+
+A: A ile kosztuje jedna sztuka?
+
+B: Siedem złotych.
+
+A: Czy potrzebna jest karta lojalnościowa?
+
+B: Tak.
+
+A: Rozumiem, dziękuję.
+
+**Перевод:**
+
+A: Извините, этот товар по акции?
+
+B: Да, при покупке двух единиц.
+
+A: А сколько стоит одна единица?
+
+B: Семь злотых.
+
+A: Нужна ли карта лояльности?
+
+B: Да.
+
+A: Понимаю, спасибо.
+
+### Диалог 5. Оплата на кассе
+
+A: Dzień dobry. Czy ma Pani kartę lojalnościową?
+
+B: Nie, dziękuję.
+
+A: Czy potrzebuje Pani torby?
+
+B: Tak, poproszę.
+
+A: Kartą czy gotówką?
+
+B: Kartą, proszę.
+
+A: Proszę przyłożyć kartę.
+
+B: Dziękuję. Do widzenia!
+
+**Перевод:**
+
+A: Добрый день. Есть ли у вас карта лояльности?
+
+B: Нет, спасибо.
+
+A: Нужен ли вам пакет?
+
+B: Да, пожалуйста.
+
+A: Картой или наличными?
+
+B: Картой, пожалуйста.
+
+A: Приложите карту.
+
+B: Спасибо. До свидания!
+
+### Диалог 6. Цена на кассе отличается от ценника
+
+A: Przepraszam, cena na półce była inna.
+
+B: Jaka cena była na półce?
+
+A: Cztery złote dziewięćdziesiąt dziewięć groszy.
+
+B: Chwileczkę, sprawdzę.
+
+A: Dobrze, dziękuję.
+
+B: Już wyjaśniam sytuację.
+
+**Перевод:**
+
+A: Извините, цена на полке была другой.
+
+B: Какая цена была на полке?
+
+A: Четыре злотых девяносто девять грошей.
+
+B: Минуточку, я проверю.
+
+A: Хорошо, спасибо.
+
+B: Сейчас выясню ситуацию.
+
+## Как пользоваться кассой самообслуживания?
+
+На кассах самообслуживания могут появляться следующие сообщения:
+
+- Zeskanuj produkt — отсканируйте товар.
+
+- Połóż produkt w strefie pakowania — положите товар в зону упаковки.
+
+- Wybierz sposób płatności — выберите способ оплаты.
+
+- Zakończ zakupy — завершите покупки.
+
+- Wezwij pracownika — вызовите сотрудника.
+
+- Zabierz paragon — заберите чек.
+
+Интерфейсы касс могут различаться в зависимости от магазина.
+
+Если возникла проблема, скажите:
+
+Przepraszam, potrzebuję pomocy przy kasie.
+
+Извините, мне нужна помощь у кассы.
+
+## Как попросить вернуть товар или подать претензию?
+
+Запомните две разные конструкции:
+
+Chciałbym zwrócić ten produkt.
+
+Я хотел бы вернуть этот товар.
+
+Chciałabym złożyć reklamację.
+
+Я хотела бы подать претензию по товару.
+
+Zwrot и reklamacja не являются одинаковыми понятиями.
+
+Возврат исправного товара, приобретённого в обычном стационарном магазине, обычно зависит от политики продавца. Если товар имеет недостатки или не соответствует договору, могут применяться предусмотренные законом права потребителя.
+
+Этот раздел предназначен для изучения польской лексики, а не для предоставления юридических консультаций.
+
+## 10 типичных языковых ошибок
+
+### 1. Неправильный падеж после обозначения количества
+
+Неправильно: Kilogram jabłka.
+
+Правильно: Kilogram jabłek.
+
+### 2. Путаница между sklep и magazyn
+
+Sklep — магазин.
+
+Magazyn — склад.
+
+### 3. Путаница между cena и koszt
+
+Cena — цена.
+
+Koszt — стоимость или расходы.
+
+Чтобы спросить о цене товара, естественно использовать Ile to kosztuje?
+
+### 4. Неправильная форма оплаты
+
+Неправильно: Płacę karta.
+
+Правильно: Płacę kartą.
+
+### 5. Путаница между paragon и faktura
+
+Paragon — кассовый чек.
+
+Faktura — счёт-фактура.
+
+### 6. Неправильное понимание deka
+
+Dwadzieścia deka — это 200 граммов, а не 20 граммов.
+
+### 7. Путаница между masło и olej
+
+Masło — сливочное масло.
+
+Olej — растительное масло.
+
+### 8. Неправильное употребление grosz
+
+Jeden grosz, dwa grosze, pięć groszy.
+
+### 9. Слишком категоричная просьба
+
+Вместо прямого Daj mi chleb в магазине вежливее сказать Poproszę chleb.
+
+### 10. Путаница между promocja и rabat
+
+Promocja — акционное предложение.
+
+Rabat — скидка.
+
+## Практическое задание
+
+Представьте, что вы пришли в супермаркет со следующим списком покупок:
+
+- один хлеб;
+
+- три булочки;
+
+- один литр молока;
+
+- полкилограмма яблок;
+
+- 200 граммов ветчины;
+
+- десять яиц.
+
+Составьте список на польском языке.
+
+После этого воспроизведите диалог с продавцом, уточните цену товаров, попросите пакет и сообщите, что хотите расплатиться картой.
+
+Пример списка для самопроверки:
+
+Jeden chleb, trzy bułki, litr mleka, pół kilograma jabłek, dwadzieścia deka szynki, dziesięć jajek.
+
+## Семидневный план обучения
+
+День 1. Выучите названия отделов магазина и основных продуктов.
+
+День 2. Повторите польские числительные, вес и количество.
+
+День 3. Потренируйтесь читать ценники и условия акций.
+
+День 4. Прочитайте вслух диалоги с продавцами.
+
+День 5. Составьте собственный список покупок на польском языке.
+
+День 6. Используйте минимум три новые польские фразы во время реальных покупок.
+
+День 7. Пройдите интерактивный тест и повторите сложные слова.
+
+## Проверьте свои знания
+
+Теперь, когда вы познакомились с польской лексикой для покупок, предлагаем проверить свои знания.
+
+Бесплатный интерактивный тест содержит 25 вопросов, которые помогут закрепить названия продуктов, единицы веса, способы оплаты, вежливые фразы и понимание типичных ситуаций в польских магазинах.
+
+Повторяйте тест несколько раз. Старайтесь использовать изученные фразы не только во время тестирования, но и в реальной жизни.
+
+[Больше бесплатных тестов по польскому языку](https://expres-polish.pl/ru/testirovanie/)
+
+## Часто задаваемые вопросы
+
+### Как спросить по-польски, где находится нужный товар?
+
+Скажите Gdzie znajdę...? и добавьте название товара. Например: Gdzie znajdę mleko?
+
+### Как спросить, сколько стоит товар?
+
+Ile to kosztuje? Это универсальная фраза для вопроса о цене.
+
+### Что означает deka в польском магазине?
+
+Deka — разговорное обозначение декаграмма. Один декаграмм равен 10 граммам.
+
+### Как попросить 200 граммов ветчины?
+
+Poproszę dwadzieścia deka szynki.
+
+### Как сказать, что я плачу картой?
+
+Kartą, proszę. Также можно сказать Zapłacę kartą.
+
+### Как попросить пакет?
+
+Poproszę torbę. Это вежливая просьба дать пакет или сумку для покупок.
+
+### Что означает karta lojalnościowa?
+
+Это карта лояльности, которая может предоставлять доступ к специальным ценам, акциям или другим преимуществам согласно правилам магазина.
+
+### Как сообщить, что цена на полке была другой?
+
+Przepraszam, cena na półce była inna.
+
+### Можно ли вернуть исправный товар в польский магазин?
+
+Для покупок в стационарном магазине возможность возврата исправного товара обычно зависит от политики продавца. Уточняйте правила конкретного магазина.
+
+### Где изучать практический польский язык во Вроцлаве?
+
+В школе Expres Polish во Вроцлаве можно развивать навыки общения на польском языке, тренировать повседневные ситуации и использовать бесплатные учебные материалы и интерактивные тесты.
+
+## Заключение
+
+Покупки в польском магазине являются отличной возможностью ежедневно практиковать польский язык.
+
+Даже несколько простых фраз помогут самостоятельно находить товары, понимать вопросы кассира, уточнять цены и чувствовать себя увереннее.
+
+Не бойтесь говорить по-польски, даже если пока совершаете ошибки. Регулярная практика помогает постепенно превращать изученную лексику в навыки реального общения.
+
+В школе Expres Polish мы помогаем ученикам изучать польский язык для жизни, работы и повседневного общения в Польше.
+
+## Изучайте польский язык для реальной жизни
+
+Учитесь вместе с Expres Polish, тренируйте повседневные ситуации и чувствуйте себя увереннее в Польше.
+
+[Записаться на бесплатное пробное занятие](https://expres-polish.pl/#programs) [Перейти в центр тестирования](https://expres-polish.pl/ru/testirovanie/)
+
+---
+
 # Рождество и Новый год в Польше: поздравления, традиции и полезные фразы
 
 Источник HTML: https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/
@@ -19212,6 +20873,9 @@ Language versions: [uk](https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshch
 Автор (@id): `https://expres-polish.pl/#person-nikola`
 
 Издатель: Expres Polish
+
+Категория: Культура и традиции
+Category ID: `culture-traditions`
 
 Обновлено: 2026-11-30
 
@@ -19569,7 +21233,7 @@ Sylwester — это канун Нового года, 31 декабря, а т�
 
 # Как пройти собеседование на польском языке: 25 вопросов работодателя и готовые ответы
 
-Уровень: A2–B1 · Категория: Практический польский язык · Интерактивный тест
+Уровень: A2–B1 · Категория: Польский для жизни · Интерактивный тест
 
 Источник HTML: https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/
 
@@ -19582,6 +21246,9 @@ Language versions: [uk](https://expres-polish.pl/blog/rozmova-na-spivbesidi-pols
 Автор (@id): `https://expres-polish.pl/#person-daria`
 
 Издатель: Expres Polish
+
+Категория: Польский для жизни
+Category ID: `everyday-polish`
 
 Обновлено: 2026-12-07
 
@@ -20305,6 +21972,9 @@ Language versions: [uk](https://expres-polish.pl/blog/krainy-ta-mista-polskoiu/)
 Автор (@id): `https://expres-polish.pl/#person-svitlana-zahvozdkina`
 
 Издатель: Expres Polish
+
+Категория: Лексика и грамматика
+Category ID: `vocabulary-grammar`
 
 Обновлено: 2026-11-25
 
@@ -21280,6 +22950,230 @@ Language versions: [uk](https://expres-polish.pl/nasha-komanda/), [ru](https://e
 
 ---
 
+# Курсы польского языка во Вроцлаве и онлайн: программы и цены
+
+Источник HTML: https://expres-polish.pl/ru/programmy-i-ceny/
+
+Language: ru
+
+Language versions: [uk](https://expres-polish.pl/programy-ta-tsiny/), [ru](https://expres-polish.pl/ru/programmy-i-ceny/)
+
+> Курсы A0–C1, групповые от 399 zł в месяц, индивидуальные и парные занятия. Скидка 20% за полный групповой курс. Расписание и запись.
+
+[Главная](https://expres-polish.pl/ru/) / Программы и цены
+
+Выберите формат, уровень и удобное расписание. Учитесь с преподавателями Expres Polish с нуля до C1.
+
+- A0–C1
+
+- 3–6 учеников в группе
+
+- От 399 zł / месяц
+
+- Онлайн и Вроцлав
+
+[Записаться на консультацию](https://expres-polish.pl/ru/programmy-i-ceny/#cta)[Определить свой уровень](https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/)
+
+## Форматы обучения и цены
+
+Самый популярный формат
+
+### Групповые занятия
+
+Для тех, кто хочет регулярно практиковать польский и заниматься в небольшой группе.
+
+- 2 раза в неделю
+
+- 90 минут
+
+- 3–6 человек в группе
+
+- Уровни A0–C1
+
+- Разговорная практика и поддержка
+
+Онлайн — 399 зл / месяц
+
+Офлайн (Вроцлав) — 430 зл / месяц
+
+Скидка 20% при оплате полного курса
+
+### Индивидуальные занятия
+
+Персональная программа под ваш уровень, график и конкретную цель.
+
+- 1 на 1 с преподавателем
+
+- Гибкий график
+
+- Программа под ваши задачи
+
+- Польский для жизни, работы и экзаменов
+
+Онлайн — 90 зл / 60 мин
+
+Офлайн (Вроцлав) — 105 зл / 60 мин
+
+### Парные занятия
+
+Формат для двух студентов, которые хотят заниматься вместе.
+
+- 2 человека
+
+- Общий темп обучения
+
+- Гибкий график
+
+- Больше практики, чем в большой группе
+
+Онлайн — 120 зл / 60 мин за 2 человек
+
+Офлайн (Вроцлав) — 140 зл / 60 мин за 2 человек
+
+## Скидка 20% при оплате полного курса
+
+Для групповых курсов всех уровней. Экономия до 344 zł.
+
+**Онлайн — 1276,80 zł**
+
+вместо 1596 zł
+
+**Офлайн — 1376 zł**
+
+вместо 1720 zł
+
+## Актуальный набор в группы
+
+### Офлайн во Вроцлаве
+
+| Уровень | Программа | День и время | День и время |
+| --- | --- | --- | --- |
+| A0–A2 | Для начинающих | Ср 19:00 | Пт 18:15 |
+| A0–A2 | Для начинающих | Вт 19:00 | Чт 19:00 |
+| B1 | Подготовка к экзамену | Пн 19:00 | Ср 19:00 |
+| B1 | Подготовка к экзамену | Пн 10:00 | Пт 10:00 |
+| B2 | Разговорный курс и подготовка к экзамену | Ср 16:00 | Пт 16:30 |
+
+### Онлайн
+
+| Уровень | Программа | День и время | День и время |
+| --- | --- | --- | --- |
+| A0–A2 | Для начинающих | Пн 19:15 | Чт 19:15 |
+| A0–A2 | Для начинающих | Сб 09:30 | Вс 09:30 |
+| B1 | Подготовка к экзамену | Сб 10:30 | Вс 10:30 |
+| B1 | Подготовка к экзамену | Пн 19:00 | Чт 19:00 |
+| B2 | Курс польского B2 | Сб 09:00 | Вс 09:00 |
+
+Дату начала и наличие мест уточняйте во время консультации.
+
+## Наши учебные программы
+
+A0–A2
+
+### Польский с нуля
+
+4 месяца
+
+32 занятия по 90 мин
+
+B1
+
+### Подготовка к экзамену
+
+4 месяца
+
+Развитие навыков самостоятельного общения
+
+B2
+
+### Разговорный польский и подготовка к экзамену
+
+4 месяца
+
+Развитие навыков уверенной речи
+
+C1
+
+### Продвинутый уровень
+
+4 месяца
+
+Углублённое владение польским языком
+
+## Что входит в стоимость обучения
+
+### Интерактивная платформа
+
+Учебные материалы и интерактивные задания в единой цифровой среде.
+
+### Учебные материалы
+
+Все необходимые материалы уже включены в стоимость обучения.
+
+### Разговорный клуб
+
+Еженедельная онлайн-практика польского языка без дополнительной оплаты.
+
+## Условия обучения
+
+- Групповые занятия не переносятся. Пропущенный материал отрабатывается самостоятельно.
+
+- Индивидуальные занятия можно перенести не позднее чем за 24 часа до урока.
+
+- Парные занятия можно перенести; условия уточняйте в школе.
+
+## Не знаете свой уровень польского?
+
+Пройдите бесплатный тест и выберите программу.
+
+[Пройти тест на уровень польского](https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/)
+
+## Как проходит обучение
+
+От первой заявки до результата и дальнейшей поддержки.
+
+1. ### Заявка
+
+Обсуждаем вашу цель, пожелания и удобный график.
+2. ### Уровень польского
+
+Определяем ваш уровень знаний и подбираем группу.
+3. ### Программа
+
+Выбираем формат обучения и [курс в соответствии с вашей целью](https://expres-polish.pl/ru/programmy-i-ceny/#programs).
+4. ### Занятия
+
+Живой польский, разговорная практика, speaking clubs и понятная грамматика.
+5. ### Результат и поддержка
+
+Помогаем достичь поставленной цели и [планируем дальнейшее обучение](https://expres-polish.pl/ru/kontakty/).
+
+[Оставить заявку](https://expres-polish.pl/ru/programmy-i-ceny/#cta)[Пройти тест на уровень](https://expres-polish.pl/ru/testirovanie/opredelenie-urovnya/)
+
+## FAQ
+
+Сколько стоит групповой курс?
+
+399 zł в месяц онлайн или 430 zł офлайн. При оплате четырёх месяцев со скидкой 20% — 1276,80 zł или 1376 zł соответственно.
+
+Что включено в стоимость?
+
+Интерактивная платформа с материалами и заданиями. Все необходимые учебные материалы. Разговорный клуб онлайн раз в неделю.
+
+Можно ли перенести занятие?
+
+Групповые занятия не переносятся. Пропущенный материал отрабатывается самостоятельно. Индивидуальные занятия можно перенести не позднее чем за 24 часа до урока. Парные занятия можно перенести; условия уточняйте в школе.
+
+Сколько длится курс?
+
+Каждый уровень A0–A2, B1, B2, C1 длится 4 месяца. Курс с нуля до A2 — 32 урока по 90 мин.
+
+## Начните изучать польский с Expres Polish
+
+Оставьте заявку — определим ваш уровень, обсудим цель и поможем подобрать подходящий формат обучения.
+
+---
+
 # Экзамен TELC по польскому языку B1·B2
 
 Источник HTML: https://expres-polish.pl/ru/telc-polskij/
@@ -21628,6 +23522,16 @@ A1–B2
 ## Тематические тесты по польскому языку
 
 Проверяйте свои знания польского языка в реальных жизненных ситуациях. Наши тематические тесты помогут закрепить лексику для работы, аренды жилья, посещения врача, покупок и повседневного общения. Выберите интересующую вас тему, пройдите тест или сначала ознакомьтесь с соответствующей учебной статьёй.
+
+### Польский язык в магазине и супермаркете
+
+Проверьте знание польской лексики для покупок, цен, акций, веса продуктов и общения с продавцами.
+
+25 вопросов · 8–12 минут · A0–A2 · Тематический тест
+
+Пройти тест
+
+[Прочитать учебную статью](https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/)
 
 ### Телефонные разговоры на польском языке
 
@@ -22257,6 +24161,16 @@ A1–B2
 ## Тематичні тести з польської мови
 
 Перевіряйте свої знання польської мови в реальних життєвих ситуаціях. Наші тематичні тести допоможуть закріпити лексику для роботи, оренди житла, відвідування лікаря, покупок та повсякденного спілкування. Оберіть цікаву для вас тему, пройдіть тест або спочатку ознайомтеся з відповідною навчальною статтею.
+
+### Польська мова в магазині та супермаркеті
+
+Перевірте знання польської лексики для покупок, цін, акцій, ваги продуктів та спілкування з продавцями.
+
+25 запитань · 8–12 хвилин · A0–A2 · Тематичний тест
+
+Пройти тест
+
+[Прочитати навчальну статтю](https://expres-polish.pl/blog/polska-mova-v-mahazyni/)
 
 ### Телефонні розмови польською мовою
 

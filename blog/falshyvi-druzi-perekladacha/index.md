@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/falshyvi-druzi-perekladach
 
 Видавець: Expres Polish
 
+Категорія: Лексика та граматика
+Category ID: `vocabulary-grammar`
+
 Оновлено: 2026-11-25
 
 Автор: [Оля](https://expres-polish.pl/nasha-komanda/#person-ola)

@@ -371,16 +371,18 @@
         <!-- DESKTOP NAV -->
 
         <nav class="header__nav" aria-label="Главная навигация">
-          <a href="/ru/">Главная</a>
-          <a href="/ru/ekzameny/">Экзамены</a>
-          <a href="#exam-structure">Структура</a>
-          <a href="#preparation">Подготовка</a>
-          <a href="#location">Контакты</a>
-          <a href="#faq">FAQ</a>
+          <a href="/ru/"> Главная </a>
+
+          <a href="/ru/programmy-i-ceny/"> Программы и цены </a>
+          <a href="/ru/nasha-komanda/"> Учителя </a>
+
+          <a href="/ru/ekzameny/"> Экзамены </a>
 
           <a href="/ru/blog/"> Блог </a>
 
-        <div class="language-switcher" aria-label="Выбор языка">
+          <a href="/ru/kontakty/"> Контакты </a>
+
+          <div class="language-switcher" aria-label="Выбор языка">
             <a href="/telc-polskyi/" lang="uk"> UA </a>
 
             <a href="/ru/telc-polskij/" lang="ru" aria-current="page">
@@ -412,14 +414,16 @@
       <!-- MOBILE NAV -->
 
       <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация">
-          <a href="/ru/">Главная</a>
-          <a href="/ru/ekzameny/">Экзамены</a>
-          <a href="#exam-structure">Структура</a>
-          <a href="#preparation">Подготовка</a>
-          <a href="#location">Контакты</a>
-          <a href="#faq">FAQ</a>
+        <a href="/ru/"> Главная </a>
 
-          <a href="/ru/blog/"> Блог </a>
+        <a href="/ru/programmy-i-ceny/"> Программы и цены </a>
+          <a href="/ru/nasha-komanda/"> Учителя </a>
+
+        <a href="/ru/ekzameny/"> Экзамены </a>
+
+        <a href="/ru/blog/"> Блог </a>
+
+        <a href="/ru/kontakty/"> Контакты </a>
 
         <div class="language-switcher" aria-label="Выбор языка">
           <a href="/telc-polskyi/" lang="uk"> UA </a>
@@ -1161,27 +1165,17 @@
             <input type="hidden" name="goal" value="exam_telc">
             <div class="form__field">
               <label for="name"> Имя </label>
-              <input type="text" id="name" autocomplete="name" name="name" placeholder="Ваше имя" required>
+              <input id="name" name="name" placeholder="Ваше имя" type="text" autocomplete="name" required>
             </div>
             <div class="form__field">
               <label for="phone"> Телефон или WhatsApp </label>
-              <input type="tel" id="phone" autocomplete="tel" name="phone" placeholder="+48 ..." required>
+              <input id="phone" name="phone" placeholder="+48 ..." type="tel" autocomplete="tel" required>
             </div>
             <div class="form__field">
               <label for="email"> Email </label>
-              <input type="email" id="email" autocomplete="email" name="email" placeholder="your@email.com" required>
+              <input id="email" name="email" placeholder="your@email.com" type="email" autocomplete="email">
             </div>
-            <div class="form__field">
-              <label for="level"> Ваш текущий уровень польского </label>
-              <select id="level" name="level">
-                <option value="">Выберите уровень</option>
-                <option value="A0">С нуля</option>
-                <option value="A1">A1</option>
-                <option value="A2">A2</option>
-                <option value="B1">B1</option>
-                <option value="unknown">Не знаю</option>
-              </select>
-            </div>
+
             <button type="submit" class="btn btn--primary form__btn">
               Записаться на консультацию
             </button>

@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/polskyi-sleng-i-rozmovni-v
 
 Видавець: Expres Polish
 
+Категорія: Розмовна польська
+Category ID: `spoken-polish`
+
 Оновлено: 2026-11-11
 
 Автор: [Нікола](https://expres-polish.pl/nasha-komanda/#person-nikola)

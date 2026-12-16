@@ -244,6 +244,7 @@
         <nav class="header__nav" aria-label="Главная навигация">
           <a href="/ru/"> Главная </a>
 
+          <a href="/ru/programmy-i-ceny/"> Программы и цены </a>
           <a href="/ru/nasha-komanda/"> Учителя </a>
 
           <a href="/ru/ekzameny/" aria-current="page"> Экзамены </a>
@@ -284,7 +285,8 @@
       <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация">
         <a href="/ru/"> Главная </a>
 
-        <a href="/ru/nasha-komanda/"> Учителя </a>
+        <a href="/ru/programmy-i-ceny/"> Программы и цены </a>
+          <a href="/ru/nasha-komanda/"> Учителя </a>
 
         <a href="/ru/ekzameny/" aria-current="page"> Экзамены </a>
 
@@ -649,55 +651,33 @@
               <label for="name"> Имя </label>
 
               <input
-                type="text"
                 id="name"
                 name="name"
                 placeholder="Ваше имя"
-                required
-              />
+              / type="text" autocomplete="name" required>
             </div>
 
             <div class="form__field">
               <label for="phone"> Телефон или WhatsApp </label>
 
               <input
-                type="tel"
                 id="phone"
                 name="phone"
                 placeholder="+48 ..."
-                required
-              />
+              / type="tel" autocomplete="tel" required>
             </div>
 
             <div class="form__field">
               <label for="email"> Email </label>
 
               <input
-                type="email"
                 id="email"
                 name="email"
                 placeholder="your@email.com"
-                required
-              />
+              / type="email" autocomplete="email">
             </div>
 
-            <div class="form__field">
-              <label for="level"> Ваш текущий уровень польского </label>
 
-              <select id="level" name="level">
-                <option value="">Выберите уровень</option>
-
-                <option value="A0">С нуля</option>
-
-                <option value="A1">A1</option>
-
-                <option value="A2">A2</option>
-
-                <option value="B1">B1</option>
-
-                <option value="unknown">Не знаю</option>
-              </select>
-            </div>
 
             <button type="submit" class="btn btn--primary form__btn">
               Записаться на консультацию

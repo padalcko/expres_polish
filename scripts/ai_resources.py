@@ -146,9 +146,12 @@ def discover():
         alternates = {n.attrs['hreflang']:n.attrs['href'] for n in tags if n.tag=='link' and n.attrs.get('hreflang')}
         schemas = [json.loads(n.text_raw()) for n in tags if n.tag=='script' and n.attrs.get('type')=='application/ld+json']
         article = next((schema for schema in schemas if schema.get('@type') in ('BlogPosting', 'Article')), {})
+        category_id = meta.get('ep:category-id')
         testing = next((json.loads(n.text_raw()) for n in tags
                         if n.tag=='script' and n.attrs.get('id')=='testing-discovery'), None)
-        pages.append(dict(path=path,canonical=url,source=source,main=main[0],tags=tags,title=h1[0].text(),lang=lang,meta=meta,alternates=alternates,schemas=schemas,article=article,testing=testing,md=BASE+'/'+md_path(path).as_posix()))
+        if article.get('@type') == 'BlogPosting' and not category_id:
+            raise ValueError(f'{path}: blog article missing ep:category-id metadata')
+        pages.append(dict(path=path,canonical=url,source=source,main=main[0],tags=tags,title=h1[0].text(),lang=lang,meta=meta,alternates=alternates,schemas=schemas,article=article,categoryId=category_id,testing=testing,md=BASE+'/'+md_path(path).as_posix()))
     lookup={p['canonical']:p for p in pages}
     for p in pages:
         assert set(p['alternates'])=={'uk','ru','x-default'}, p['path']
@@ -203,6 +206,9 @@ def markdown(p):
     if publisher := article.get('publisher'):
         if article.get('author') or article.get('editor'):
             out += f'{ARTICLE_LABELS[p["lang"]]["publisher"]}: {publisher["name"]}\n\n'
+    if category_id := p.get('categoryId'):
+        category_label = 'Категорія' if p['lang'] == 'uk' else 'Категория'
+        out += f'{category_label}: {article.get("articleSection", "")}\nCategory ID: `{category_id}`\n\n'
     if (modified := article.get('dateModified')) and modified == article.get('datePublished'):
         out += f'{ARTICLE_LABELS[p["lang"]]["dateModified"]}: {modified}\n\n'
     out += clean(render(p['main'],p))+'\n'
@@ -485,11 +491,13 @@ def outputs():
                 'faq': faq['mainEntity'],
             }
         catalog.append({'url':p['canonical'],'markdown':p['md'],'language':p['lang'],'title':p['title'],'description':description,'alternates':p['alternates'],'content_sha256':hashlib.sha256(md.encode()).hexdigest(),
+                        **({'categoryId':p['categoryId'],'articleSection':p['article'].get('articleSection')} if p.get('categoryId') else {}),
                         **{key: p['article'][key] for key in ARTICLE_FIELDS if key in p['article']}, **learning,
                         **article_details,
                         **(p['testing'] or {}),
                         **({'homeNavigation': navigation[p['canonical']]} if navigation[p['canonical']] else {}),
-                        **(home_content(p) if p['canonical'] in (BASE + '/', BASE + '/ru/') else {})})
+                        **(home_content(p) if p['canonical'] in (BASE + '/', BASE + '/ru/') else {}),
+                        **(course_programs(p) if p['canonical'] in (BASE + '/programy-ta-tsiny/', BASE + '/ru/programmy-i-ceny/') else {})})
     llms='# Expres Polish\n\n> Polish language school in Wrocław and online. Website languages: Ukrainian and Russian.\n\nCanonical HTML pages are the source of truth. Markdown preserves their language and public text; navigation, forms and interactive controls are omitted. Course enrolment is not exam registration.\n\n'
     for lang,label in [('uk','Українською'),('ru','На русском')]:
         llms+='## '+label+'\n\n'
@@ -506,6 +514,12 @@ def outputs():
                     value = f'[{name}]({value["url"]}) (`{value["@id"]}`)' if value['@type'] == 'Person' else name
                 article_info.append(f'{ARTICLE_LABELS[lang][key]}: {value}')
             article_info.extend(learning_summary(p, learning_metadata(p)))
+            if p.get('categoryId'):
+                if not any(item.startswith(('Категорія:', 'Категория:')) for item in article_info):
+                    category_label = 'Категорія' if lang == 'uk' else 'Категория'
+                    article_info.append(f'{category_label}: {p["article"].get("articleSection", "")}')
+                category_id_label = 'ID категорії' if lang == 'uk' else 'ID категории'
+                article_info.append(f'{category_id_label}: {p["categoryId"]}')
             article_info.extend(f'[{section["title"]}]({section["url"]})'
                                 for section in navigation[p['canonical']])
             article_info.extend(f'[{section["title"]}]({section["url"]})'

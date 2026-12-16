@@ -1,0 +1,57 @@
+/* Scoped landing page; reuse site typography, palette and CTA. */
+.cp-page .cp-crumb{padding-block:18px;font-size:14px;color:#6b7280}
+.cp-page .cp-hero{padding-block:24px 48px}
+.cp-page .cp-section{padding-block:44px}
+.cp-page .section__title{text-align:left;margin-bottom:24px}
+.cp-page .cp-facts{display:flex;flex-wrap:wrap;gap:12px 20px;list-style:none;padding:0;margin:20px 0;color:#0a4d8c;font-weight:600}
+.cp-page .cp-facts li::before{content:'✓';color:#00a4b3;margin-right:8px}
+.cp-page .pricing__card{display:flex;flex-direction:column;align-items:flex-start;padding:28px;gap:0}
+.cp-page .pricing__card h3{min-height:2.4em;margin:0 0 12px}
+.cp-page .pricing__tagline{margin:0 0 16px}
+.cp-page .pricing__list{margin:0 0 20px}
+.cp-page .pricing__list li{margin-bottom:8px}
+.cp-page .pricing__prices{margin-top:auto;margin-bottom:12px}
+.cp-page .pricing__note{margin:0 0 16px}
+.cp-page .pricing__card>.btn{margin-top:auto;max-width:100%;white-space:normal}
+.cp-page .cp-discount{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:#e4f8fa;border-radius:22px;padding:24px 30px;margin-block:16px;color:#0a4d8c}
+.cp-page .cp-discount h2{font-size:clamp(20px,2.4vw,30px);margin:0 0 6px}
+.cp-page .cp-discount p{margin:0}
+.cp-page .cp-schedule{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.cp-page .cp-schedule-table{min-width:0;background:#fff;border:1px solid #d5e9ef;border-radius:16px;padding:16px;box-shadow:0 4px 18px rgba(10,77,140,.06)}
+.cp-page .cp-schedule-table h3{color:#0a4d8c;margin:0 0 12px;font-size:18px}
+.cp-page .cp-table-wrap{min-width:0}
+.cp-page .cp-table{width:100%;border-collapse:collapse;table-layout:fixed;color:#19344f;font-size:14px;line-height:1.35}
+.cp-page .cp-table th:nth-child(1),.cp-page .cp-table td:nth-child(1){width:14%}
+.cp-page .cp-table th:nth-child(2),.cp-page .cp-table td:nth-child(2){width:34%}
+.cp-page .cp-table th:nth-child(3),.cp-page .cp-table td:nth-child(3),.cp-page .cp-table th:nth-child(4),.cp-page .cp-table td:nth-child(4){width:26%}
+.cp-page .cp-table th,.cp-page .cp-table td{text-align:left;vertical-align:middle;padding:8px 6px;border-bottom:1px solid #e4edf2;overflow-wrap:anywhere}
+.cp-page .cp-table th{color:#0a4d8c;font-size:12px;font-weight:700}
+.cp-page .cp-table tbody tr{height:56px}
+.cp-page .cp-table tbody tr:last-child td{border-bottom:0}
+.cp-page .cp-table .cp-table-time{white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
+.cp-page .cp-badge{display:inline-block;background:#d1f6f7;color:#0a4d8c;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700;white-space:nowrap}
+.cp-page .cp-muted{color:#6b7280;margin:18px 0 0}
+.cp-page .cp-schedule-cta{text-align:center;margin-top:20px}
+.cp-page .cp-schedule-cta .btn{white-space:normal}
+.cp-page .cp-levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+.cp-page .cp-tile{background:#f3fafb;border:1px solid #d5e9ef;border-radius:18px;padding:18px;min-width:0}
+.cp-page .cp-level-card{display:flex;flex-direction:column;align-items:flex-start}
+.cp-page .cp-level-top{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:64px}
+.cp-page .cp-level-top svg{width:56px;height:56px;flex:none;color:#00a4b3}
+.cp-page .cp-level-card h3{color:#0a4d8c;margin:16px 0 12px;min-height:3.6em}
+.cp-page .cp-level-card p{margin:0}
+.cp-page .cp-level-card .cp-duration{font-weight:700;color:#0a4d8c;margin-bottom:8px}
+.cp-page .cp-level-card .cp-level-detail{line-height:1.5}
+.cp-page .cp-included{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.cp-page .cp-included-card{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:142px}
+.cp-page .cp-included-card h3{margin:0 0 8px;color:#0a4d8c;font-size:18px}
+.cp-page .cp-included-card p{margin:0;line-height:1.5}
+.cp-page .cp-included-card svg{width:60px;height:60px;flex:none;color:#00a4b3}
+.cp-page .cp-check{padding-left:22px}
+.cp-page .cp-check li{margin-bottom:12px}
+.cp-page .cp-faq{border-bottom:1px solid #e6eef7;padding:16px 0}
+.cp-page .cp-faq summary{cursor:pointer;color:#0a4d8c;font-weight:600}
+.cp-page .cp-faq p{margin:12px 0 0}
+@media(max-width:1100px){.cp-page .pricing__card h3{min-height:0}.cp-page .cp-schedule{grid-template-columns:1fr}.cp-page .cp-levels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.cp-page .cp-section{padding-block:30px}.cp-page .cp-schedule{gap:14px}.cp-page .cp-schedule-table{padding:12px}.cp-page .cp-table{font-size:13px}.cp-page .cp-table th,.cp-page .cp-table td{padding:7px 4px}.cp-page .cp-table th{font-size:11px}.cp-page .cp-table tbody tr{height:52px}.cp-page .cp-levels,.cp-page .cp-included{grid-template-columns:1fr}.cp-page .cp-level-card h3{min-height:0}.cp-page .cp-included-card{min-height:0}.cp-page .cp-discount{width:calc(100% - 32px);padding:20px}.cp-page .cp-discount .btn{white-space:normal}.cp-page .pricing__card{padding:24px}}
+@media(max-width:430px){.cp-page .cp-table,.cp-page .cp-table tbody,.cp-page .cp-table tr,.cp-page .cp-table td{display:block;width:100%}.cp-page .cp-table thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.cp-page .cp-table tbody tr{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:0 10px;padding:8px 0;border-bottom:1px solid #e4edf2}.cp-page .cp-table tbody tr:last-child{border-bottom:0}.cp-page .cp-table td{border:0;padding:4px 2px;white-space:normal}.cp-page .cp-table td::before{content:attr(data-label);display:block;color:#6b7280;font-size:11px;font-weight:600;margin-bottom:2px}.cp-page .cp-table .cp-table-time{white-space:nowrap;font-size:13px}}

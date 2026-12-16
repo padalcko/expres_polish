@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/spilkuvannia-telefonom-pol
 
 Видавець: Expres Polish
 
+Категорія: Польська для життя
+Category ID: `everyday-polish`
+
 Оновлено: 2026-12-15
 
 Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)

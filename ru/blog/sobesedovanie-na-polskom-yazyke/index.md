@@ -1,6 +1,6 @@
 # Как пройти собеседование на польском языке: 25 вопросов работодателя и готовые ответы
 
-Уровень: A2–B1 · Категория: Практический польский язык · Интерактивный тест
+Уровень: A2–B1 · Категория: Польский для жизни · Интерактивный тест
 
 Источник HTML: https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/
 
@@ -13,6 +13,9 @@ Language versions: [uk](https://expres-polish.pl/blog/rozmova-na-spivbesidi-pols
 Автор (@id): `https://expres-polish.pl/#person-daria`
 
 Издатель: Expres Polish
+
+Категория: Польский для жизни
+Category ID: `everyday-polish`
 
 Обновлено: 2026-12-07
 

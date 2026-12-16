@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshch
 
 Издатель: Expres Polish
 
+Категория: Культура и традиции
+Category ID: `culture-traditions`
+
 Обновлено: 2026-11-30
 
 Автор: [Никола](https://expres-polish.pl/ru/nasha-komanda/#person-nikola)

@@ -12,6 +12,9 @@ Language versions: [uk](https://expres-polish.pl/blog/yak-vyvchyty-polsku-movu-v
 
 Видавець: Expres Polish
 
+Категорія: Поради для навчання
+Category ID: `learning-tips`
+
 Оновлено: 2026-11-11
 
 Автор: [Світлана Загвоздкіна](https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina)

@@ -1,6 +1,6 @@
 # Як пройти співбесіду польською мовою: 25 запитань роботодавця та готові відповіді
 
-Рівень: A2–B1 · Категорія: Практична польська мова · Інтерактивний тест
+Рівень: A2–B1 · Категорія: Польська для життя · Інтерактивний тест
 
 Джерело HTML: https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/
 
@@ -13,6 +13,9 @@ Language versions: [uk](https://expres-polish.pl/blog/rozmova-na-spivbesidi-pols
 Автор (@id): `https://expres-polish.pl/#person-daria`
 
 Видавець: Expres Polish
+
+Категорія: Польська для життя
+Category ID: `everyday-polish`
 
 Оновлено: 2026-12-07
 
