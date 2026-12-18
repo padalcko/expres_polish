@@ -366,3 +366,5 @@ Sylwester — это канун Нового года, 31 декабря, а т�
 Команда Expres Polish.
 
 [Начать изучать польский](https://expres-polish.pl/ru/#programs)
+
+Читайте также: [Рождество в Польше: больше чем праздник. Семья, традиции и польская культура](https://expres-polish.pl/ru/blog/rozhdestvo-v-polshe-semejnye-tradicii/).

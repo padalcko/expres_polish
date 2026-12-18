@@ -370,3 +370,5 @@ Sylwester — це переддень Нового року, 31 грудня, а
 Команда Expres Polish.
 
 [Почати вивчати польську](https://expres-polish.pl/#programs)
+
+Читайте також: [Різдво в Польщі: більше ніж свято. Родина, традиції та польська культура](https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/).

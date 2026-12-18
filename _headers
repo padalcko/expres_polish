@@ -65,6 +65,16 @@
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/blog/pidhotovka-do-b1/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
+/blog/polska-mova-v-aptetsi/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/blog/polska-mova-v-aptetsi/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/blog/polska-mova-v-banku/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/blog/polska-mova-v-banku/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /blog/polska-mova-v-mahazyni/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -99,6 +109,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/blog/rizdvo-v-polshchi-rodynni-tradytsii/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
 /blog/rozmova-na-spivbesidi-polskoiu/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -268,6 +283,16 @@
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
+/ru/blog/polskij-yazyk-v-apteke/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/blog/polskij-yazyk-v-banke/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/blog/polskij-yazyk-v-banke/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /ru/blog/polskij-yazyk-v-magazine/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -277,6 +302,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/blog/rozhdestvo-v-polshe-semejnye-tradicii/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/blog/rozhdestvo-v-polshe-semejnye-tradicii/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
 /ru/blog/sobesedovanie-na-polskom-yazyke/index.md
   Content-Type: text/markdown; charset=utf-8

@@ -360,6 +360,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/" />
   </url>
   <url>
+    <loc>https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/rozhdestvo-v-polshe-semejnye-tradicii/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/rozhdestvo-v-polshe-semejnye-tradicii/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/rozhdestvo-v-polshe-semejnye-tradicii/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/polska-mova-v-aptetsi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-aptetsi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-v-aptetsi/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-aptetsi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-v-aptetsi/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/polska-mova-v-banku/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-banku/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-v-banke/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-v-banku/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/polskij-yazyk-v-banke/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-banku/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-v-banke/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-v-banku/" />
+  </url>
+  <url>
     <loc>https://expres-polish.pl/blog/polska-mova-v-mahazyni/</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-mahazyni/" />

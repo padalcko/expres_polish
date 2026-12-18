@@ -345,3 +345,5 @@ Category ID: `everyday-polish`
 **Expres Polish — польська мова, яка потрібна вам щодня.**
 
 [Як розповісти про себе польською мовою: фрази, приклади та тест](https://expres-polish.pl/blog/yak-rozpovisty-pro-sebe-polskoyu/)
+
+Читайте також: [Польська мова в аптеці: корисні слова, фрази та діалоги](https://expres-polish.pl/blog/polska-mova-v-aptetsi/).

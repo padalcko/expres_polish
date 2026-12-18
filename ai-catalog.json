@@ -307,7 +307,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "60fddd928c9552a26ef7a5618040a01de5349209ef9d862f310b28164b14e46d"
+      "content_sha256": "f57ab46a4f2e70dd02a9b7a69eb1375790e12678967c73ae5ef2b8857af229d1"
     },
     {
       "url": "https://expres-polish.pl/blog/100-polskykh-diiesliv/",
@@ -601,7 +601,7 @@
         "ru": "https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/"
       },
-      "content_sha256": "b81b3aeb6e928ecd5ac631b707d1f4c153ef785c38cf43904b38c5cca19b6a99",
+      "content_sha256": "0d49ad0fe70b45fd0fc54431a9285ab72c24c7075f8f0186a15e9a07dce01bbd",
       "categoryId": "everyday-polish",
       "articleSection": "Польська для життя",
       "author": {
@@ -696,6 +696,74 @@
       "dateModified": "2026-10-26"
     },
     {
+      "url": "https://expres-polish.pl/blog/polska-mova-v-aptetsi/",
+      "markdown": "https://expres-polish.pl/blog/polska-mova-v-aptetsi/index.md",
+      "language": "uk",
+      "title": "Польська мова в аптеці: корисні слова, фрази та діалоги",
+      "description": "Вивчіть польську мову для відвідування аптеки. 60 корисних слів і фраз, 6 практичних діалогів, електронний рецепт та інтерактивний тест.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polska-mova-v-aptetsi/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/",
+        "x-default": "https://expres-polish.pl/blog/polska-mova-v-aptetsi/"
+      },
+      "content_sha256": "3eea08e4f6c8acec3b95c2e5fca38a0a4c87f7794af4330c0bd9c4afa5d5ec4a",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польська для життя",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-ola",
+        "name": "Оля",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Ola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-ola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/polska-mova-v-banku/",
+      "markdown": "https://expres-polish.pl/blog/polska-mova-v-banku/index.md",
+      "language": "uk",
+      "title": "Польська мова в банку: як відкрити рахунок, оформити картку та спілкуватися з працівником",
+      "description": "Як спілкуватися в польському банку? 60 слів і фраз, відкриття рахунку, банківська картка, перекази, 6 діалогів та інтерактивний тест.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polska-mova-v-banku/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-banke/",
+        "x-default": "https://expres-polish.pl/blog/polska-mova-v-banku/"
+      },
+      "content_sha256": "3d42671a780bcbc09a19153a9a5641150e9289f095b4376089ed039a681082dd",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польська для життя",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарія",
+        "jobTitle": "Засновниця школи та викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
+    },
+    {
       "url": "https://expres-polish.pl/blog/polska-mova-v-mahazyni/",
       "markdown": "https://expres-polish.pl/blog/polska-mova-v-mahazyni/index.md",
       "language": "uk",
@@ -706,7 +774,7 @@
         "ru": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/",
         "x-default": "https://expres-polish.pl/blog/polska-mova-v-mahazyni/"
       },
-      "content_sha256": "1552027c8c3772b48e226ce9700a7587d22f594016159ca039091ccb6fbf06f9",
+      "content_sha256": "ccee99c544a881351466ba96b174c33764d79c8938ccc7c7a2d5cb4ec45afa0a",
       "categoryId": "everyday-polish",
       "articleSection": "Польська для життя",
       "author": {
@@ -812,7 +880,7 @@
         "ru": "https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/",
         "x-default": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/"
       },
-      "content_sha256": "249ba52146c475ab4e425c93df67825a1a79cfb60183f8eeeea6338747494ce3",
+      "content_sha256": "3ed7d7b6adfee8bd10c286d0b6fc08d32b3a0a452b9d87db140f11c17168a6b3",
       "categoryId": "culture-traditions",
       "articleSection": "Культура та традиції",
       "author": {
@@ -914,7 +982,7 @@
         "ru": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/"
       },
-      "content_sha256": "723a0e17f761936677127175df8f75bc9a5eee735d347939fe130bbaffe3a4e2",
+      "content_sha256": "8df1c62c2f77d698b5ef414ee7472944a173bdb624ef1cefe59cec70a9004701",
       "categoryId": "culture-traditions",
       "articleSection": "Культура та традиції",
       "author": {
@@ -936,6 +1004,40 @@
       },
       "datePublished": "2026-11-30",
       "dateModified": "2026-11-30"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/",
+      "markdown": "https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/index.md",
+      "language": "uk",
+      "title": "Різдво в Польщі: більше ніж свято. Родина, традиції та польська культура",
+      "description": "Як поляки святкують Різдво? Дізнайтеся про Святвечір, облатку, 12 страв, родинні цінності та вивчіть 35 польських слів і фраз. Стаття з аудіо.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/",
+        "ru": "https://expres-polish.pl/ru/blog/rozhdestvo-v-polshe-semejnye-tradicii/",
+        "x-default": "https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/"
+      },
+      "content_sha256": "8e01d204d2315ca56beceda965548aebe3ef8929b5e51da2ca61841728ae2ede",
+      "categoryId": "culture-traditions",
+      "articleSection": "Культура та традиції",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Нікола",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
     },
     {
       "url": "https://expres-polish.pl/blog/rozmova-na-spivbesidi-polskoiu/",
@@ -1052,7 +1154,7 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/"
       },
-      "content_sha256": "46f4093ab1547dd4763fec56b2651a496f5b5baa4ad3f67c5853a578c9889e91",
+      "content_sha256": "b9001be21969e752fdde9fe75399020f197f45d613c82510fd02b72aefe03153",
       "categoryId": "everyday-polish",
       "articleSection": "Польська для життя",
       "author": {
@@ -1154,7 +1256,7 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/"
       },
-      "content_sha256": "32640f5ac0c7e5eb2010519c08234ecc20dfc5aac20f14de4a99645cd7d6963f",
+      "content_sha256": "609c4dd0608aa1fc21ef9590858461da655f1eb9989b528592655c4e4f52ed16",
       "categoryId": "everyday-polish",
       "articleSection": "Польська для життя",
       "author": {
@@ -1636,7 +1738,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "ecd0a29d57c9244b2890d308d80b27240ce46305b282b1532d8b016a8832af93"
+      "content_sha256": "31969942d2d687f2c73bb54bb8ff83eee8f361a566121192a8ad8dc8931ddeb1"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/100-polskikh-glagolov/",
@@ -1687,7 +1789,7 @@
         "ru": "https://expres-polish.pl/ru/blog/arenda-kvartiry-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/orenda-kvartyry-v-polshchi/"
       },
-      "content_sha256": "526955ec9ede08cf04459cc53331dcc84b4e146bfce84545e661920f5fd86262",
+      "content_sha256": "fbbbb1f7ee35b70028711b7c5f95b8c4bc291699ddc112852548029234b0f090",
       "categoryId": "everyday-polish",
       "articleSection": "Польский для жизни",
       "author": {
@@ -1758,7 +1860,7 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-obshchatsya-v-uzhonde-na-polskom/",
         "x-default": "https://expres-polish.pl/blog/yak-spilkuvatysia-v-uzhondi-polskoyu/"
       },
-      "content_sha256": "8ba088155f10ab2b61d849630dccfe16cc332b074d64ffc45166c5bef3bb6ce3",
+      "content_sha256": "4f0bdfd1cb886545867f5d7e10dfcfe007c44e08b65a92a88a0b0902e03e6f3f",
       "categoryId": "everyday-polish",
       "articleSection": "Польский для жизни",
       "author": {
@@ -1894,7 +1996,7 @@
         "ru": "https://expres-polish.pl/ru/blog/kak-zapisatsya-k-vrachu-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/yak-zapysatysia-do-likaria-v-polshchi/"
       },
-      "content_sha256": "956bae3f56702d03a146841ac5da233ea4b1821862bb2424253b2e14d497d139",
+      "content_sha256": "4a907516852f6a39c4a94bbc466ed91811e0c01439861c438f22442c733ef196",
       "categoryId": "everyday-polish",
       "articleSection": "Польский для жизни",
       "author": {
@@ -2277,7 +2379,7 @@
         "ru": "https://expres-polish.pl/ru/blog/polskie-prazdniki-i-tradicii/",
         "x-default": "https://expres-polish.pl/blog/polski-sviata-ta-tradytsii/"
       },
-      "content_sha256": "864c043dbc05072cf35b07e427ffac6a19143e68b0cdd78cd3814ac656713867",
+      "content_sha256": "0893e1f12f3b70edc89dfa452812c571706a342286763d9ddbde30de84e6efae",
       "categoryId": "culture-traditions",
       "articleSection": "Культура и традиции",
       "author": {
@@ -2369,6 +2471,74 @@
       "dateModified": "2026-11-11"
     },
     {
+      "url": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/",
+      "markdown": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/index.md",
+      "language": "ru",
+      "title": "Польский язык в аптеке: полезные слова, фразы и диалоги",
+      "description": "Изучите польский язык для посещения аптеки. 60 полезных слов и фраз, 6 практических диалогов, электронный рецепт и интерактивный тест.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polska-mova-v-aptetsi/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/",
+        "x-default": "https://expres-polish.pl/blog/polska-mova-v-aptetsi/"
+      },
+      "content_sha256": "40e070dad44b4f597302e5e524e1054d07b7da5a2a9529f0b18f3dc2ab517a82",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польский для жизни",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-ola",
+        "name": "Оля",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Ola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-ola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-banke/",
+      "markdown": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-banke/index.md",
+      "language": "ru",
+      "title": "Польский язык в банке: как открыть счёт, оформить карту и общаться с сотрудником",
+      "description": "Как общаться в польском банке? 60 слов и фраз, открытие счёта, банковская карта, переводы, 6 диалогов и интерактивный тест.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polska-mova-v-banku/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-banke/",
+        "x-default": "https://expres-polish.pl/blog/polska-mova-v-banku/"
+      },
+      "content_sha256": "b6456e87c5c044c8b6e5a70ac3a8ca69b6d50d2a20f18eb97e4f906dcd854d9b",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польский для жизни",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарья",
+        "jobTitle": "Основательница школы и преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
+    },
+    {
       "url": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/",
       "markdown": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/index.md",
       "language": "ru",
@@ -2379,7 +2549,7 @@
         "ru": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-magazine/",
         "x-default": "https://expres-polish.pl/blog/polska-mova-v-mahazyni/"
       },
-      "content_sha256": "c260ffcdd3c0a3a1b7e98c55cc49cb549ba53b783feaf5c5a0a1399898f26eea",
+      "content_sha256": "3ffdc403e4c5051802005df2755d9431c72e855a75e2957a28bf0de809b8b431",
       "categoryId": "everyday-polish",
       "articleSection": "Польский для жизни",
       "author": {
@@ -2413,7 +2583,7 @@
         "ru": "https://expres-polish.pl/ru/blog/rozhdestvo-novyy-god-v-polshe/",
         "x-default": "https://expres-polish.pl/blog/rizdvo-novyi-rik-u-polshchi/"
       },
-      "content_sha256": "957fab270496f0e9f96c61cf6b7c4e06f2a03e6fec42a4d6194c2938ec7f7090",
+      "content_sha256": "b61cabe90513e3d363bd9f4b476053a26737fb82934387352d1b51c4f610a8db",
       "categoryId": "culture-traditions",
       "articleSection": "Культура и традиции",
       "author": {
@@ -2435,6 +2605,40 @@
       },
       "datePublished": "2026-11-30",
       "dateModified": "2026-11-30"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/rozhdestvo-v-polshe-semejnye-tradicii/",
+      "markdown": "https://expres-polish.pl/ru/blog/rozhdestvo-v-polshe-semejnye-tradicii/index.md",
+      "language": "ru",
+      "title": "Рождество в Польше: больше чем праздник. Семья, традиции и польская культура",
+      "description": "Как поляки празднуют Рождество? Сочельник, облатка, 12 блюд, семейные ценности и 35 полезных польских слов и фраз. Статья с аудио.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/",
+        "ru": "https://expres-polish.pl/ru/blog/rozhdestvo-v-polshe-semejnye-tradicii/",
+        "x-default": "https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/"
+      },
+      "content_sha256": "11884d48197ef878332dd17d21e15e9548157096005581195b5de89f675db959",
+      "categoryId": "culture-traditions",
+      "articleSection": "Культура и традиции",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-nikola",
+        "name": "Никола",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Nikola.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-nikola"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/sobesedovanie-na-polskom-yazyke/",
@@ -2689,9 +2893,53 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "7e9664c40a513cc0a1c12f6c1e9c9727c3ee398b10590f71b539f4f461894d5f",
+      "content_sha256": "fcb11b2beffa5bbfbe06b21b41a6735b641893280bf5351baa08dbc2b2501a86",
       "bankQuestionCount": 320,
       "tests": [
+        {
+          "id": "pharmacy-polish",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/pharmacy-polish-data.js",
+          "title": "Польский язык в аптеке",
+          "description": "Проверьте польские слова и фразы для посещения аптеки.",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-pharmacy-polish",
+          "article": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 10,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A1–A2"
+        },
+        {
+          "id": "banking-polish",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/banking-polish-data.js",
+          "title": "Польский язык в банке",
+          "description": "Проверьте польские слова и фразы для посещения банка.",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-banking-polish",
+          "article": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-banke/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 10,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A2–B1"
+        },
         {
           "id": "polish-shopping",
           "status": "available",
@@ -3091,9 +3339,53 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "438f80ab74ae3314b44fc97b3ecabed40fcb1660081aa0ffd7a466ba36fcb2db",
+      "content_sha256": "ecde39baf8519bba8525f0e592b699a58a323e522d78fbf82e8fc85d256bcbf2",
       "bankQuestionCount": 320,
       "tests": [
+        {
+          "id": "pharmacy-polish",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/pharmacy-polish-data.js",
+          "title": "Польська мова в аптеці",
+          "description": "Перевірте польські слова та фрази для відвідування аптеки.",
+          "url": "https://expres-polish.pl/testuvannia/#topic-pharmacy-polish",
+          "article": "https://expres-polish.pl/blog/polska-mova-v-aptetsi/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 10,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A1–A2"
+        },
+        {
+          "id": "banking-polish",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/banking-polish-data.js",
+          "title": "Польська мова в банку",
+          "description": "Перевірте польські слова та фрази для відвідування банку.",
+          "url": "https://expres-polish.pl/testuvannia/#topic-banking-polish",
+          "article": "https://expres-polish.pl/blog/polska-mova-v-banku/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 10,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A2–B1"
+        },
         {
           "id": "polish-shopping",
           "status": "available",
