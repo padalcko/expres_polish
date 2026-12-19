@@ -360,6 +360,34 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/" />
   </url>
   <url>
+    <loc>https://expres-polish.pl/blog/polska-mova-v-aptetsi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-aptetsi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-v-aptetsi/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-aptetsi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-v-aptetsi/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/blog/polska-mova-v-avtoservisi/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-avtoservisi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-v-avtoservise/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-v-avtoservisi/" />
+  </url>
+  <url>
+    <loc>https://expres-polish.pl/ru/blog/polskij-yazyk-v-avtoservise/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-avtoservisi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-v-avtoservise/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-v-avtoservisi/" />
+  </url>
+  <url>
     <loc>https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/</loc>
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/" />
@@ -374,18 +402,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/rizdvo-v-polshchi-rodynni-tradytsii/" />
   </url>
   <url>
-    <loc>https://expres-polish.pl/blog/polska-mova-v-aptetsi/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-aptetsi/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-v-aptetsi/" />
+    <loc>https://expres-polish.pl/blog/polska-mova-na-poshti/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-na-poshti/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-na-pochte/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-na-poshti/" />
   </url>
   <url>
-    <loc>https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-v-aptetsi/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-v-aptetsi/" />
+    <loc>https://expres-polish.pl/ru/blog/polskij-yazyk-na-pochte/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://expres-polish.pl/blog/polska-mova-na-poshti/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://expres-polish.pl/ru/blog/polskij-yazyk-na-pochte/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expres-polish.pl/blog/polska-mova-na-poshti/" />
   </url>
   <url>
     <loc>https://expres-polish.pl/blog/polska-mova-v-banku/</loc>

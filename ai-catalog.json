@@ -307,7 +307,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "f57ab46a4f2e70dd02a9b7a69eb1375790e12678967c73ae5ef2b8857af229d1"
+      "content_sha256": "908ffe35f63e5cf3b53982d0b4400522795ce2157fc766bd136c928147bfb9be"
     },
     {
       "url": "https://expres-polish.pl/blog/100-polskykh-diiesliv/",
@@ -696,6 +696,40 @@
       "dateModified": "2026-10-26"
     },
     {
+      "url": "https://expres-polish.pl/blog/polska-mova-na-poshti/",
+      "markdown": "https://expres-polish.pl/blog/polska-mova-na-poshti/index.md",
+      "language": "uk",
+      "title": "Пошта в Польщі: як відправити та отримати посилку польською мовою",
+      "description": "Як відправити та отримати посилку в Польщі? 60 польських слів і фраз, пошта, кур’єри, поштомати, 6 діалогів та інтерактивний тест із 25 запитань.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polska-mova-na-poshti/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-yazyk-na-pochte/",
+        "x-default": "https://expres-polish.pl/blog/polska-mova-na-poshti/"
+      },
+      "content_sha256": "e128e89f076da26cdb3af0d71a4a411a247cf30c8a3a1236397f0b2a4b4730b9",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польська для життя",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарія",
+        "jobTitle": "Засновниця школи та викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19"
+    },
+    {
       "url": "https://expres-polish.pl/blog/polska-mova-v-aptetsi/",
       "markdown": "https://expres-polish.pl/blog/polska-mova-v-aptetsi/index.md",
       "language": "uk",
@@ -728,6 +762,40 @@
       },
       "datePublished": "2026-12-18",
       "dateModified": "2026-12-18"
+    },
+    {
+      "url": "https://expres-polish.pl/blog/polska-mova-v-avtoservisi/",
+      "markdown": "https://expres-polish.pl/blog/polska-mova-v-avtoservisi/index.md",
+      "language": "uk",
+      "title": "Польська мова на СТО та в автосервісі: як пояснити несправність автомобіля",
+      "description": "Як спілкуватися з автомеханіком у Польщі? 60 польських слів і фраз, 6 практичних діалогів, автомобільна лексика та інтерактивний тест із 25 запитань.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polska-mova-v-avtoservisi/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-avtoservise/",
+        "x-default": "https://expres-polish.pl/blog/polska-mova-v-avtoservisi/"
+      },
+      "content_sha256": "e080ad5aa1ab749a6c6bfe1be5af46bed6e3848b5445acb911c3a86b8f38c235",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польська для життя",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
+        "name": "Світлана Загвоздкіна",
+        "jobTitle": "Викладачка польської мови",
+        "image": "https://expres-polish.pl/img/nasha-komanda/svitlana-zahvozdkina.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/nasha-komanda/#person-svitlana-zahvozdkina"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19"
     },
     {
       "url": "https://expres-polish.pl/blog/polska-mova-v-banku/",
@@ -1738,7 +1806,7 @@
         "ru": "https://expres-polish.pl/ru/blog/",
         "x-default": "https://expres-polish.pl/blog/"
       },
-      "content_sha256": "31969942d2d687f2c73bb54bb8ff83eee8f361a566121192a8ad8dc8931ddeb1"
+      "content_sha256": "0cbba77b164bd99619d63def6329f110a08738c0468d9dfe60989e79f3defe1f"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/100-polskikh-glagolov/",
@@ -2471,6 +2539,40 @@
       "dateModified": "2026-11-11"
     },
     {
+      "url": "https://expres-polish.pl/ru/blog/polskij-yazyk-na-pochte/",
+      "markdown": "https://expres-polish.pl/ru/blog/polskij-yazyk-na-pochte/index.md",
+      "language": "ru",
+      "title": "Почта в Польше: как отправить и получить посылку на польском языке",
+      "description": "Как отправить и получить посылку в Польше? 60 польских слов и фраз, почта, курьеры, почтоматы, 6 диалогов и интерактивный тест из 25 вопросов.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polska-mova-na-poshti/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-yazyk-na-pochte/",
+        "x-default": "https://expres-polish.pl/blog/polska-mova-na-poshti/"
+      },
+      "content_sha256": "6348bf549a88eb04d5747c9c45c7991a1ed937be57db60a3879c98e73d2129a6",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польский для жизни",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-daria",
+        "name": "Дарья",
+        "jobTitle": "Основательница школы и преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/Daria.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-daria"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19"
+    },
+    {
       "url": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/",
       "markdown": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/index.md",
       "language": "ru",
@@ -2503,6 +2605,40 @@
       },
       "datePublished": "2026-12-18",
       "dateModified": "2026-12-18"
+    },
+    {
+      "url": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-avtoservise/",
+      "markdown": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-avtoservise/index.md",
+      "language": "ru",
+      "title": "Польский язык на СТО и в автосервисе: как объяснить неисправность автомобиля",
+      "description": "Как общаться с автомехаником в Польше? 60 польских слов и фраз, 6 практических диалогов, автомобильная лексика и интерактивный тест из 25 вопросов.",
+      "alternates": {
+        "uk": "https://expres-polish.pl/blog/polska-mova-v-avtoservisi/",
+        "ru": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-avtoservise/",
+        "x-default": "https://expres-polish.pl/blog/polska-mova-v-avtoservisi/"
+      },
+      "content_sha256": "2c0e3a0e238c86e708a4a6a9c17a2eb0e54596d316b34a601202368455706da1",
+      "categoryId": "everyday-polish",
+      "articleSection": "Польский для жизни",
+      "author": {
+        "@type": "Person",
+        "@id": "https://expres-polish.pl/#person-svitlana-zahvozdkina",
+        "name": "Светлана Загвоздкина",
+        "jobTitle": "Преподаватель польского языка",
+        "image": "https://expres-polish.pl/img/nasha-komanda/svitlana-zahvozdkina.jpg",
+        "worksFor": {
+          "@id": "https://expres-polish.pl/#organization"
+        },
+        "url": "https://expres-polish.pl/ru/nasha-komanda/#person-svitlana-zahvozdkina"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://expres-polish.pl/#organization",
+        "name": "Expres Polish",
+        "url": "https://expres-polish.pl/"
+      },
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19"
     },
     {
       "url": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-banke/",
@@ -2893,7 +3029,7 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "fcb11b2beffa5bbfbe06b21b41a6735b641893280bf5351baa08dbc2b2501a86",
+      "content_sha256": "15f0db8c590438ddd4c23a0674fd48786433c8f27c858cbbd8b583e61a1c48f5",
       "bankQuestionCount": 320,
       "tests": [
         {
@@ -2917,6 +3053,50 @@
           "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
           "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
           "level": "A1–A2"
+        },
+        {
+          "id": "car-service-polish",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/car-service-polish-data.js",
+          "title": "Польский язык в автосервисе — проверьте свои знания",
+          "description": "Польский язык в автосервисе — проверьте свои знания",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-car-service-polish",
+          "article": "https://expres-polish.pl/ru/blog/polskij-yazyk-v-avtoservise/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 10,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A2–B1"
+        },
+        {
+          "id": "postal-services-polish",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/postal-services-polish-data.js",
+          "title": "Польский язык на почте — проверьте свои знания",
+          "description": "Польский язык на почте — проверьте свои знания",
+          "url": "https://expres-polish.pl/ru/testirovanie/#topic-postal-services-polish",
+          "article": "https://expres-polish.pl/ru/blog/polskij-yazyk-na-pochte/",
+          "questionLanguage": "ru",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 10,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "После проверки ответа тест показывает правильный вариант и объяснение.",
+          "limitations": "Этот тест является учебным инструментом Expres Polish. Он помогает оценить отдельные навыки владения польским языком, но не заменяет официальный сертификационный экзамен.",
+          "level": "A1–B1"
         },
         {
           "id": "banking-polish",
@@ -3339,7 +3519,7 @@
         "ru": "https://expres-polish.pl/ru/testirovanie/",
         "x-default": "https://expres-polish.pl/testuvannia/"
       },
-      "content_sha256": "ecde39baf8519bba8525f0e592b699a58a323e522d78fbf82e8fc85d256bcbf2",
+      "content_sha256": "b3a9af78bfab903a89e97f477356e84dc4d49c20b7408f3f4c20fea8500e67a8",
       "bankQuestionCount": 320,
       "tests": [
         {
@@ -3363,6 +3543,50 @@
           "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
           "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
           "level": "A1–A2"
+        },
+        {
+          "id": "car-service-polish",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/car-service-polish-data.js",
+          "title": "Польська мова в автосервісі — перевірте свої знання",
+          "description": "Польська мова в автосервісі — перевірте свої знання",
+          "url": "https://expres-polish.pl/testuvannia/#topic-car-service-polish",
+          "article": "https://expres-polish.pl/blog/polska-mova-v-avtoservisi/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 10,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A2–B1"
+        },
+        {
+          "id": "postal-services-polish",
+          "status": "available",
+          "category": "everyday-polish",
+          "questionSource": "https://expres-polish.pl/scripts/postal-services-polish-data.js",
+          "title": "Польська мова на пошті — перевірте свої знання",
+          "description": "Польська мова на пошті — перевірте свої знання",
+          "url": "https://expres-polish.pl/testuvannia/#topic-postal-services-polish",
+          "article": "https://expres-polish.pl/blog/polska-mova-na-poshti/",
+          "questionLanguage": "uk",
+          "type": "topic",
+          "questionCount": 25,
+          "estimatedMinutes": 10,
+          "modes": [
+            "learn"
+          ],
+          "isAccessibleForFree": true,
+          "registrationRequired": false,
+          "methodology": "Після перевірки відповіді тест показує правильний варіант і пояснення.",
+          "limitations": "Цей тест є навчальним інструментом Expres Polish. Він допомагає оцінити окремі навички володіння польською мовою, але не замінює офіційний сертифікаційний іспит.",
+          "level": "A1–B1"
         },
         {
           "id": "banking-polish",

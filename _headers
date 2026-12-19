@@ -65,10 +65,20 @@
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/blog/pidhotovka-do-b1/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
+/blog/polska-mova-na-poshti/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/blog/polska-mova-na-poshti/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /blog/polska-mova-v-aptetsi/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/blog/polska-mova-v-aptetsi/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/blog/polska-mova-v-avtoservisi/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/blog/polska-mova-v-avtoservisi/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
 /blog/polska-mova-v-banku/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -283,10 +293,20 @@
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/ru/blog/polskij-sleng-i-razgovornye-vyrazheniya/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
+/ru/blog/polskij-yazyk-na-pochte/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/blog/polskij-yazyk-na-pochte/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
 /ru/blog/polskij-yazyk-v-apteke/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://expres-polish.pl/ru/blog/polskij-yazyk-v-apteke/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
+
+/ru/blog/polskij-yazyk-v-avtoservise/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://expres-polish.pl/ru/blog/polskij-yazyk-v-avtoservise/>; rel="canonical", <https://expres-polish.pl/llms.txt>; rel="describedby"
 
 /ru/blog/polskij-yazyk-v-banke/index.md
   Content-Type: text/markdown; charset=utf-8
